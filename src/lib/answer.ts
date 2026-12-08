@@ -97,9 +97,12 @@ function canonical(normalized: string): string {
 
 const ELISION = /(?<![\p{L}])(je|ce|me|te|se|le|la) (?=[aeiouyhàâéèêëîïôûœ])/gu;
 
-/** The expected answer as it is said without "ne": "je n'ai pas" → "j'ai pas", "il n'y a personne" → "il y a personne" / "y a personne". */
+/**
+ * The expected answer as it is said without "ne": "je n'ai pas" → "j'ai pas", "il n'y a personne" → "il y a personne" / "y a personne",
+ * and the restriction "je ne bois que de l'eau" → "je bois que de l'eau".
+ */
 function withoutNe(expected: string): string[] {
-  if (!/(?<!\p{L})(ne |n')/u.test(expected) || !/(?<!\p{L})(pas|plus|jamais|rien|personne)(?!\p{L})/u.test(expected)) return [];
+  if (!/(?<!\p{L})(ne |n')/u.test(expected) || !/(?<!\p{L})(?:(pas|plus|jamais|rien|personne|que)(?!\p{L})|qu')/u.test(expected)) return [];
   const dropped = expected
     .replace(/(?<!\p{L})ne (?=\S)/gu, '')
     .replace(/(?<!\p{L})n'/gu, '')

@@ -66,6 +66,9 @@ describe('checkAnswer', () => {
     expect(spoken('y a personne', "il n'y a personne").correct).toBe(true);
     expect(spoken('je mange jamais', 'je ne mange jamais').correct).toBe(true);
     expect(spoken('personne est venu', "personne n'est venu").correct).toBe(true);
+    expect(spoken("je bois que de l'eau", "je ne bois que de l'eau").note).toBe('ne-dropped');
+    expect(spoken("il reste qu'une part", "il ne reste qu'une part").note).toBe('ne-dropped');
+    expect(spoken("j'en ai pas", "je n'en ai pas").note).toBe('ne-dropped');
     expect(spoken("j'ai", "je n'ai pas").correct).toBe(false);
     expect(spoken('je ai pas', "je n'ai pas").correct).toBe(false);
     expect(checkAnswer("j'ai pas", ["je n'ai pas"], [], { colloquial: false }).correct).toBe(false);
