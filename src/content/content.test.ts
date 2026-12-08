@@ -167,10 +167,14 @@ describe('content packs', () => {
     expect(outside).toEqual([]);
   });
 
+  // Unité 6 practises expressive intonation (p. 94), not a sound contrast, so it has no minimal pairs.
+  const noPairs = new Set(['edito-a2/unite-06']);
+
   it('Édito A2 units have at least 2 minimal pairs', () => {
     const few = disk.packs
       .find((p) => p.id === 'edito-a2')!
-      .unitList.filter((u) => u.exerciseIds.filter((id) => disk.exercises.get(id)?.type === 'paires-minimales').length < 2)
+      .unitList.filter((u) => !noPairs.has(u.key))
+      .filter((u) => u.exerciseIds.filter((id) => disk.exercises.get(id)?.type === 'paires-minimales').length < 2)
       .map((u) => u.key);
     expect(few).toEqual([]);
   });

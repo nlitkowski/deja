@@ -1,0 +1,1983 @@
+{
+  "id": "unite-06",
+  "title": "Unité 6 · En cuisine",
+  "icon": "🍳",
+  "entries": [
+    {
+      "id": "u06-poireau",
+      "fr": "un poireau",
+      "pl": "por",
+      "def": "un long légume blanc et vert, au goût d'oignon",
+      "examples": [
+        {
+          "fr": "Je fais une soupe aux poireaux et aux pommes de terre.",
+          "pl": "Robię zupę z porów i ziemniaków."
+        }
+      ],
+      "tip": {
+        "pl": "liczba mnoga: des poireaux (-eau → -eaux)",
+        "fr": "pluriel : des poireaux (-eau → -eaux)"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-betterave",
+      "fr": "une betterave",
+      "pl": "burak",
+      "def": "un légume rouge foncé, un peu sucré, qu'on mange cuit ou en salade",
+      "examples": [
+        {
+          "fr": "En Pologne, on fait une soupe rouge avec des betteraves.",
+          "pl": "W Polsce robi się czerwoną zupę z buraków."
+        }
+      ],
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-lentilles",
+      "fr": "les lentilles (f.)",
+      "pl": "soczewica",
+      "def": "de petits légumes secs ronds et plats, verts, rouges ou bruns",
+      "examples": [
+        {
+          "fr": "Ce soir, je prépare une soupe de lentilles.",
+          "pl": "Dziś wieczorem przygotowuję zupę z soczewicy."
+        }
+      ],
+      "tip": {
+        "pl": "po francusku zwykle w liczbie mnogiej: des lentilles",
+        "fr": "on l'utilise surtout au pluriel : des lentilles"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-pois-chiches",
+      "fr": "les pois chiches (m.)",
+      "pl": "ciecierzyca",
+      "def": "de gros légumes secs ronds et beiges",
+      "examples": [
+        {
+          "fr": "Le houmous est fait avec des pois chiches.",
+          "pl": "Hummus robi się z ciecierzycy."
+        }
+      ],
+      "tip": {
+        "pl": "rodzaj męski: des pois chiches; pisane bez łącznika",
+        "fr": "masculin : des pois chiches"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-semoule",
+      "fr": "la semoule",
+      "pl": "kasza (manna, kuskus)",
+      "def": "de petits grains de blé, pour le couscous ou pour des desserts",
+      "examples": [
+        {
+          "fr": "Pour le couscous, il faut de la semoule.",
+          "pl": "Do kuskusu potrzebna jest kasza."
+        }
+      ],
+      "tip": {
+        "pl": "kuskus to danie; kasza, z której się go robi, to la semoule",
+        "fr": "le couscous est le plat ; on le prépare avec de la semoule"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-myrtille",
+      "fr": "une myrtille",
+      "pl": "borówka, jagoda",
+      "def": "un petit fruit rond et bleu",
+      "examples": [
+        {
+          "fr": "J'ajoute des myrtilles dans mon yaourt.",
+          "pl": "Dodaję borówki do jogurtu."
+        }
+      ],
+      "tip": {
+        "pl": "inne drobne owoce z ramki: la framboise (malina), la mûre (jeżyna), la groseille (porzeczka)",
+        "fr": "d'autres petits fruits : la framboise, la mûre, la groseille"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-crevettes",
+      "fr": "les crevettes (f.)",
+      "pl": "krewetki",
+      "def": "de petits fruits de mer, roses quand ils sont cuits",
+      "examples": [
+        {
+          "fr": "Je voudrais une salade aux crevettes.",
+          "pl": "Poproszę sałatkę z krewetkami."
+        }
+      ],
+      "tip": {
+        "pl": "rodzaj żeński: une crevette",
+        "fr": "féminin : une crevette"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-pincee",
+      "fr": "une pincée de (sel)",
+      "pl": "szczypta (soli)",
+      "def": "une très petite quantité, qu'on prend entre deux doigts",
+      "examples": [
+        {
+          "fr": "Ajoutez une pincée de sel.",
+          "pl": "Dodajcie szczyptę soli."
+        }
+      ],
+      "tip": {
+        "pl": "po ilości zawsze de; inne ilości z ramki: une botte de (pęczek warzyw), une barquette de (opakowanie), un bouquet de (pęczek ziół), une feuille de (listek), une boule de glace (gałka lodów), une tablette de chocolat (tabliczka)",
+        "fr": "après une quantité, toujours de ; d'autres quantités : une botte de, une barquette de, un bouquet de, une feuille de, une boule de glace, une tablette de chocolat"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-prechauffer",
+      "fr": "préchauffer le four",
+      "pl": "nagrzać piekarnik",
+      "def": "allumer le four avant d'y mettre le plat",
+      "examples": [
+        {
+          "fr": "Préchauffez le four à 180 degrés.",
+          "pl": "Nagrzejcie piekarnik do 180 stopni."
+        }
+      ],
+      "tip": {
+        "pl": "pré- = przed: grzać, zanim włoży się danie",
+        "fr": "pré- = avant : chauffer le four avant d'y mettre le plat"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-enfourner",
+      "fr": "mettre au four = enfourner",
+      "pl": "wstawić do piekarnika",
+      "def": "mettre un plat dans le four pour le faire cuire",
+      "examples": [
+        {
+          "fr": "Enfournez le gratin pour trente minutes.",
+          "pl": "Wstawcie zapiekankę do piekarnika na trzydzieści minut."
+        }
+      ],
+      "tip": {
+        "pl": "odwrotnie: sortir du four = wyjąć z piekarnika",
+        "fr": "le contraire : sortir du four"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-traiteur",
+      "fr": "un traiteur",
+      "pl": "garmażeria; firma cateringowa",
+      "def": "un commerce qui vend des plats préparés à emporter, ou qui prépare les repas pour les fêtes",
+      "examples": [
+        {
+          "fr": "Pour la fête, nous avons commandé les plats chez un traiteur.",
+          "pl": "Na imprezę zamówiliśmy dania w firmie cateringowej."
+        }
+      ],
+      "tip": {
+        "pl": "chez le traiteur = w garmażerii (jak chez le boulanger)",
+        "fr": "chez le traiteur (comme chez le boulanger)"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-a-emporter",
+      "fr": "à emporter ≠ sur place",
+      "pl": "na wynos ≠ na miejscu",
+      "def": "pour manger ailleurs ≠ pour manger dans le restaurant",
+      "examples": [
+        {
+          "fr": "Un café à emporter, s'il vous plaît.",
+          "pl": "Poproszę kawę na wynos."
+        }
+      ],
+      "tip": {
+        "pl": "pytanie w barze: sur place ou à emporter ?",
+        "fr": "la question au comptoir : sur place ou à emporter ?"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-pourboire",
+      "fr": "le pourboire",
+      "pl": "napiwek",
+      "def": "l'argent qu'on donne en plus au serveur pour le remercier",
+      "examples": [
+        {
+          "fr": "Le service était parfait, j'ai laissé un bon pourboire.",
+          "pl": "Obsługa była doskonała, zostawiłem duży napiwek."
+        }
+      ],
+      "tip": {
+        "pl": "laisser un pourboire = zostawić napiwek",
+        "fr": "on laisse un pourboire"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-cuisson",
+      "fr": "à point, bien cuit(e), saignant(e)",
+      "pl": "średnio wysmażony, dobrze wysmażony, krwisty",
+      "def": "les façons de cuire la viande, du moins cuit au plus cuit : saignant, à point, bien cuit",
+      "examples": [
+        {
+          "fr": "Je voudrais mon steak à point, s'il vous plaît.",
+          "pl": "Poproszę średnio wysmażony stek."
+        }
+      ],
+      "tip": {
+        "pl": "saignant (krwisty) → à point (średnio) → bien cuit (dobrze wysmażony); à point się nie odmienia",
+        "fr": "saignant → à point → bien cuit ; à point ne s'accorde pas"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-epice",
+      "fr": "épicé(e) = pimenté(e)",
+      "pl": "ostry, pikantny",
+      "def": "qui a beaucoup d'épices, qui brûle un peu la bouche",
+      "examples": [
+        {
+          "fr": "Ce plat est trop épicé pour les enfants.",
+          "pl": "To danie jest za ostre dla dzieci."
+        }
+      ],
+      "tip": {
+        "pl": "inne smaki z ramki: acide (kwaśny), amer (gorzki), gras (tłusty), salé (słony), sucré (słodki), fade (mdły)",
+        "fr": "d'autres goûts : acide, amer, gras, salé, sucré, fade"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-se-regaler",
+      "fr": "se régaler",
+      "pl": "zajadać się, bardzo komuś smakować",
+      "def": "manger avec beaucoup de plaisir",
+      "examples": [
+        {
+          "fr": "Merci pour le dîner, on s'est régalés !",
+          "pl": "Dzięki za kolację, bardzo nam smakowało!"
+        }
+      ],
+      "tip": {
+        "pl": "czasownik zwrotny: passé composé z être (nous nous sommes régalés)",
+        "fr": "verbe pronominal : passé composé avec être"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-gourmand",
+      "fr": "gourmand(e) / gourmet",
+      "pl": "łakomczuch / smakosz",
+      "def": "gourmand : qui aime beaucoup manger ; gourmet : qui aime la bonne cuisine",
+      "examples": [
+        {
+          "fr": "Mon frère est très gourmand : il prend toujours deux desserts.",
+          "pl": "Mój brat to łakomczuch: zawsze bierze dwa desery."
+        }
+      ],
+      "tip": {
+        "pl": "gourmand = lubi dużo (zwłaszcza słodkie), gourmet = zna się na dobrej kuchni",
+        "fr": "gourmand aime manger beaucoup, gourmet aime manger bien"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u06-en-partitif",
+      "fr": "le pronom en (du, de la, des / un, une)",
+      "pl": "zaimek en zamiast du, de la, des / un, une",
+      "def": "en remplace un nom avec un partitif ou un article indéfini",
+      "examples": [
+        {
+          "fr": "— Tu veux du café ? — Oui, j'en veux bien.",
+          "pl": "— Chcesz kawy? — Tak, chętnie."
+        },
+        {
+          "fr": "— Tu as un vélo ? — Oui, j'en ai un.",
+          "pl": "— Masz rower? — Tak, mam."
+        }
+      ],
+      "tip": {
+        "pl": "przy un / une liczebnik zostaje na końcu: j'en ai un, j'en ai une",
+        "fr": "avec un / une, le nombre reste à la fin : j'en ai un, j'en ai une"
+      },
+      "confusables": [
+        "u06-en-quantite",
+        "u02-pronom-en-de",
+        "edito-a1/u03-partitifs"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-en-quantite",
+      "fr": "le pronom en + quantité (j'en ai deux, j'en mange beaucoup)",
+      "pl": "zaimek en z ilością",
+      "def": "en remplace un nom avec une quantité ; la quantité reste après le verbe",
+      "examples": [
+        {
+          "fr": "— Combien de pommes tu veux ? — J'en veux trois.",
+          "pl": "— Ile chcesz jabłek? — Chcę trzy."
+        },
+        {
+          "fr": "— Tu manges beaucoup de fruits ? — Oui, j'en mange beaucoup.",
+          "pl": "— Jesz dużo owoców? — Tak, jem dużo."
+        }
+      ],
+      "tip": {
+        "pl": "ilość zostaje po czasowniku, bez de: j'en prends deux kilos, j'en ai beaucoup",
+        "fr": "la quantité reste après le verbe, sans de : j'en prends deux kilos"
+      },
+      "confusables": [
+        "u06-en-partitif",
+        "edito-a1/u03-quantite"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-en-place",
+      "fr": "la place de en (j'en ai mangé, je n'en mange pas)",
+      "pl": "miejsce zaimka en",
+      "def": "en se place devant le verbe, ou devant l'auxiliaire au passé composé ; à la forme négative, entre ne et le verbe",
+      "examples": [
+        {
+          "fr": "J'en ai acheté hier au marché.",
+          "pl": "Kupiłem wczoraj na targu."
+        },
+        {
+          "fr": "Je n'en bois jamais le soir.",
+          "pl": "Nigdy nie piję tego wieczorem."
+        }
+      ],
+      "tip": {
+        "pl": "w passé composé en stoi przed posiłkowym: j'en ai pris; w przeczeniu: je n'en prends pas; w mowie często j'en ai pas",
+        "fr": "au passé composé, en avant l'auxiliaire : j'en ai pris ; à la forme négative : je n'en prends pas ; à l'oral, on entend souvent « j'en ai pas »"
+      },
+      "confusables": [
+        "u06-en-partitif"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-obligation",
+      "fr": "il est nécessaire / indispensable de, vous avez l'obligation de + infinitif",
+      "pl": "trzeba, należy, ma się obowiązek",
+      "def": "pour dire ce qu'on doit faire",
+      "examples": [
+        {
+          "fr": "Il est indispensable de laver les fruits avant de les manger.",
+          "pl": "Koniecznie trzeba umyć owoce przed jedzeniem."
+        },
+        {
+          "fr": "Vous avez l'obligation de porter un tablier en cuisine.",
+          "pl": "W kuchni macie obowiązek nosić fartuch."
+        }
+      ],
+      "tip": {
+        "pl": "il faut z A1 też wyraża obowiązek; po il est nécessaire / indispensable de i avoir l'obligation de zawsze bezokolicznik",
+        "fr": "il faut exprime aussi l'obligation ; après il est nécessaire / indispensable de et avoir l'obligation de, toujours l'infinitif"
+      },
+      "confusables": [
+        "u06-interdiction",
+        "edito-a1/u07-il-faut"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-interdiction",
+      "fr": "il est défendu de, vous ne devez pas + infinitif",
+      "pl": "nie wolno, zabrania się",
+      "def": "pour dire ce qu'on ne doit pas faire",
+      "examples": [
+        {
+          "fr": "Il est défendu de fumer dans le restaurant.",
+          "pl": "W restauracji nie wolno palić."
+        },
+        {
+          "fr": "Vous ne devez pas entrer dans la cuisine.",
+          "pl": "Nie mogą Państwo wchodzić do kuchni."
+        }
+      ],
+      "tip": {
+        "pl": "il ne faut pas i il est interdit de znasz z A1; il est défendu de = il est interdit de; zakaz to też tryb rozkazujący z przeczeniem: ne touchez pas !",
+        "fr": "il ne faut pas et il est interdit de : déjà en A1 ; il est défendu de = il est interdit de ; l'impératif négatif aussi : ne touchez pas !"
+      },
+      "confusables": [
+        "u06-obligation",
+        "edito-a1/u07-interdiction"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-imperatif-pronominal",
+      "fr": "l'impératif des verbes pronominaux (lavez-vous les mains)",
+      "pl": "tryb rozkazujący czasowników zwrotnych",
+      "def": "à l'impératif affirmatif, le pronom se place après le verbe, avec un trait d'union",
+      "examples": [
+        {
+          "fr": "Dépêche-toi, le film commence !",
+          "pl": "Pospiesz się, film się zaczyna!"
+        },
+        {
+          "fr": "Installez-vous, le dîner est prêt.",
+          "pl": "Siadajcie, kolacja gotowa."
+        }
+      ],
+      "tip": {
+        "pl": "te → toi: lave-toi; nous i vous bez zmian: lavons-nous, lavez-vous; zawsze z łącznikiem",
+        "fr": "te → toi : lave-toi ; nous et vous ne changent pas : lavons-nous, lavez-vous ; toujours avec un trait d'union"
+      },
+      "confusables": [
+        "edito-a1/u04-imperatif",
+        "edito-a1/u06-pronominaux"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-ne-que",
+      "fr": "ne… que (= seulement, juste, uniquement)",
+      "pl": "tylko, jedynie (ne… que)",
+      "def": "pour exprimer une restriction",
+      "examples": [
+        {
+          "fr": "Je ne bois que de l'eau.",
+          "pl": "Piję tylko wodę."
+        },
+        {
+          "fr": "Ce bistrot n'ouvre que le soir.",
+          "pl": "To bistro jest otwarte tylko wieczorem."
+        }
+      ],
+      "tip": {
+        "pl": "ne / n' przed czasownikiem, que / qu' przed tym, co ograniczamy; w mowie często bez ne: je bois que de l'eau",
+        "fr": "ne / n' avant le verbe, que / qu' devant ce qu'on limite ; à l'oral, souvent sans ne : je bois que de l'eau"
+      },
+      "confusables": [
+        "u06-ne-pas-que",
+        "edito-a1/u10-ne-plus"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u06-ne-pas-que",
+      "fr": "ne… pas que / ne… plus que",
+      "pl": "nie tylko / już tylko",
+      "def": "ne… pas que = pas seulement ; ne… plus que = avant, plus de choses, maintenant seulement celle-ci",
+      "examples": [
+        {
+          "fr": "Il ne mange pas que des légumes : il aime aussi la viande.",
+          "pl": "Je nie tylko warzywa: lubi też mięso."
+        },
+        {
+          "fr": "Depuis l'été, elle ne boit plus que du thé.",
+          "pl": "Od lata pije już tylko herbatę."
+        }
+      ],
+      "tip": {
+        "pl": "ne… pas que = nie tylko; ne… plus que = (kiedyś więcej, a) teraz już tylko",
+        "fr": "ne… pas que = pas seulement ; ne… plus que = maintenant, seulement"
+      },
+      "confusables": [
+        "u06-ne-que"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u06-poireau-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-poireau"
+      ],
+      "data": {
+        "sentence": "Pour la soupe, j'achète trois ___ et des pommes de terre.",
+        "answers": [
+          "poireaux"
+        ],
+        "pl": "Do zupy kupuję trzy pory i ziemniaki.",
+        "clue": "(longs légumes blancs et verts)"
+      }
+    },
+    {
+      "id": "u06-poireau-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-poireau"
+      ],
+      "data": {
+        "pl": "por",
+        "answers": [
+          "le poireau",
+          "un poireau"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-poireau-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-poireau"
+      ],
+      "data": {
+        "sentence": "Le ___ est blanc et vert, et il a un peu le goût de l'oignon.",
+        "answers": [
+          "poireau"
+        ],
+        "pl": "Por jest biało-zielony i smakuje trochę jak cebula."
+      }
+    },
+    {
+      "id": "u06-betterave-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-betterave"
+      ],
+      "data": {
+        "sentence": "Le barszcz est une soupe polonaise à la ___.",
+        "answers": [
+          "betterave"
+        ],
+        "pl": "Barszcz to polska zupa z buraków.",
+        "clue": "(légume rouge)"
+      }
+    },
+    {
+      "id": "u06-betterave-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-betterave"
+      ],
+      "data": {
+        "pl": "burak",
+        "answers": [
+          "la betterave",
+          "une betterave"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-betterave-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-betterave"
+      ],
+      "data": {
+        "sentence": "Cette salade de ___ est rouge et un peu sucrée.",
+        "answers": [
+          "betteraves",
+          "betterave"
+        ],
+        "pl": "Ta sałatka z buraków jest czerwona i trochę słodka."
+      }
+    },
+    {
+      "id": "u06-lentilles-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-lentilles"
+      ],
+      "data": {
+        "sentence": "Les ___ sont des légumes secs : il faut les faire cuire vingt minutes.",
+        "answers": [
+          "lentilles"
+        ],
+        "pl": "Soczewica to suche nasiona strączkowe: trzeba ją gotować dwadzieścia minut.",
+        "clue": "(petites, rondes et plates)"
+      }
+    },
+    {
+      "id": "u06-lentilles-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-lentilles"
+      ],
+      "data": {
+        "pl": "soczewica",
+        "answers": [
+          "les lentilles",
+          "des lentilles"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-lentilles-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-lentilles"
+      ],
+      "data": {
+        "sentence": "Je fais une soupe de ___ rouges avec des carottes.",
+        "answers": [
+          "lentilles"
+        ],
+        "pl": "Robię zupę z czerwonej soczewicy z marchewką."
+      }
+    },
+    {
+      "id": "u06-pois-chiches-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pois-chiches"
+      ],
+      "data": {
+        "sentence": "Dans mon couscous, je mets des légumes et des ___.",
+        "answers": [
+          "pois chiches"
+        ],
+        "pl": "Do kuskusu dodaję warzywa i ciecierzycę.",
+        "clue": "(légumes secs ronds et beiges)"
+      }
+    },
+    {
+      "id": "u06-pois-chiches-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-pois-chiches"
+      ],
+      "data": {
+        "pl": "ciecierzyca",
+        "answers": [
+          "les pois chiches",
+          "des pois chiches"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-pois-chiches-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pois-chiches"
+      ],
+      "data": {
+        "sentence": "On prépare le houmous avec des ___ et du citron.",
+        "answers": [
+          "pois chiches"
+        ],
+        "pl": "Hummus przygotowuje się z ciecierzycy i cytryny."
+      }
+    },
+    {
+      "id": "u06-semoule-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-semoule"
+      ],
+      "data": {
+        "sentence": "Pour faire un couscous, il faut de la ___, des légumes et de la viande.",
+        "answers": [
+          "semoule"
+        ],
+        "pl": "Żeby zrobić kuskus, potrzeba kaszy, warzyw i mięsa."
+      }
+    },
+    {
+      "id": "u06-semoule-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-semoule"
+      ],
+      "data": {
+        "pl": "kasza manna",
+        "answers": [
+          "la semoule",
+          "de la semoule"
+        ]
+      }
+    },
+    {
+      "id": "u06-semoule-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-semoule"
+      ],
+      "data": {
+        "sentence": "Ma grand-mère fait un gâteau de ___ au lait.",
+        "answers": [
+          "semoule"
+        ],
+        "pl": "Moja babcia robi ciasto z kaszy manny na mleku."
+      }
+    },
+    {
+      "id": "u06-myrtille-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-myrtille"
+      ],
+      "data": {
+        "sentence": "Ces petits fruits bleus, ce sont des ___.",
+        "answers": [
+          "myrtilles"
+        ],
+        "pl": "Te małe niebieskie owoce to borówki."
+      }
+    },
+    {
+      "id": "u06-myrtille-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-myrtille"
+      ],
+      "data": {
+        "pl": "borówki",
+        "answers": [
+          "les myrtilles",
+          "des myrtilles"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-myrtille-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-myrtille"
+      ],
+      "data": {
+        "sentence": "Le matin, je mange un yaourt avec des ___ et du miel.",
+        "answers": [
+          "myrtilles"
+        ],
+        "pl": "Rano jem jogurt z borówkami i miodem.",
+        "clue": "(petits fruits bleus)"
+      }
+    },
+    {
+      "id": "u06-crevettes-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-crevettes"
+      ],
+      "data": {
+        "sentence": "Au restaurant, j'ai pris une salade avec des ___ et de l'avocat.",
+        "answers": [
+          "crevettes"
+        ],
+        "pl": "W restauracji wziąłem sałatkę z krewetkami i awokado.",
+        "clue": "(fruits de mer roses)"
+      }
+    },
+    {
+      "id": "u06-crevettes-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-crevettes"
+      ],
+      "data": {
+        "pl": "krewetki",
+        "answers": [
+          "les crevettes",
+          "des crevettes"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-crevettes-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-crevettes"
+      ],
+      "data": {
+        "sentence": "Elle est allergique aux ___, elle ne mange jamais de fruits de mer.",
+        "answers": [
+          "crevettes"
+        ],
+        "pl": "Ma alergię na krewetki, nigdy nie je owoców morza."
+      }
+    },
+    {
+      "id": "u06-pincee-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pincee"
+      ],
+      "data": {
+        "sentence": "Ajoute une ___ de sel dans l'eau des pâtes.",
+        "answers": [
+          "pincée"
+        ],
+        "pl": "Dodaj szczyptę soli do wody na makaron."
+      }
+    },
+    {
+      "id": "u06-pincee-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-pincee"
+      ],
+      "data": {
+        "pl": "szczypta soli",
+        "answers": [
+          "une pincée de sel"
+        ]
+      }
+    },
+    {
+      "id": "u06-pincee-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pincee"
+      ],
+      "data": {
+        "sentence": "Il faut juste une ___ de cannelle sur le gâteau.",
+        "answers": [
+          "pincée"
+        ],
+        "pl": "Na ciasto wystarczy szczypta cynamonu."
+      }
+    },
+    {
+      "id": "u06-prechauffer-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-prechauffer"
+      ],
+      "data": {
+        "sentence": "D'abord, ___ le four à 200 degrés.",
+        "answers": [
+          "préchauffez"
+        ],
+        "pl": "Najpierw nagrzejcie piekarnik do 200 stopni.",
+        "hint": {
+          "pl": "forma vous",
+          "fr": "avec vous"
+        }
+      }
+    },
+    {
+      "id": "u06-prechauffer-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-prechauffer"
+      ],
+      "data": {
+        "pl": "nagrzać piekarnik",
+        "answers": [
+          "préchauffer le four"
+        ]
+      }
+    },
+    {
+      "id": "u06-prechauffer-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-prechauffer"
+      ],
+      "data": {
+        "sentence": "N'oublie pas de ___ le four avant de mettre le gâteau.",
+        "answers": [
+          "préchauffer"
+        ],
+        "pl": "Nie zapomnij nagrzać piekarnika, zanim włożysz ciasto."
+      }
+    },
+    {
+      "id": "u06-enfourner-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-enfourner"
+      ],
+      "data": {
+        "sentence": "Quand la pâte est prête, ___ le gâteau pour quarante minutes.",
+        "answers": [
+          "enfournez"
+        ],
+        "pl": "Kiedy ciasto jest gotowe, wstawcie je do piekarnika na czterdzieści minut.",
+        "hint": {
+          "pl": "forma vous",
+          "fr": "avec vous"
+        }
+      }
+    },
+    {
+      "id": "u06-enfourner-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-enfourner"
+      ],
+      "data": {
+        "pl": "wstaw pizzę do piekarnika",
+        "answers": [
+          "mets la pizza au four",
+          "enfourne la pizza"
+        ],
+        "hint": {
+          "pl": "forma tu",
+          "fr": "avec tu"
+        }
+      }
+    },
+    {
+      "id": "u06-enfourner-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-enfourner"
+      ],
+      "data": {
+        "sentence": "Mets le gratin au ___ pendant une demi-heure.",
+        "answers": [
+          "four"
+        ],
+        "pl": "Wstaw zapiekankę do piekarnika na pół godziny."
+      }
+    },
+    {
+      "id": "u06-traiteur-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-traiteur"
+      ],
+      "data": {
+        "sentence": "Je n'ai pas le temps de cuisiner, j'achète des plats chez le ___.",
+        "answers": [
+          "traiteur"
+        ],
+        "pl": "Nie mam czasu gotować, kupuję dania w garmażerii."
+      }
+    },
+    {
+      "id": "u06-traiteur-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-traiteur"
+      ],
+      "data": {
+        "pl": "garmażeria",
+        "answers": [
+          "le traiteur",
+          "un traiteur"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-traiteur-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-traiteur"
+      ],
+      "data": {
+        "sentence": "Pour l'anniversaire de mon père, un ___ a préparé tout le repas.",
+        "answers": [
+          "traiteur"
+        ],
+        "pl": "Na urodziny mojego taty firma cateringowa przygotowała cały posiłek."
+      }
+    },
+    {
+      "id": "u06-a-emporter-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-a-emporter"
+      ],
+      "data": {
+        "sentence": "C'est pour manger ici ou à ___ ?",
+        "answers": [
+          "emporter"
+        ],
+        "pl": "To do zjedzenia tutaj czy na wynos?"
+      }
+    },
+    {
+      "id": "u06-a-emporter-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-a-emporter"
+      ],
+      "data": {
+        "pl": "pizza na wynos",
+        "answers": [
+          "une pizza à emporter"
+        ]
+      }
+    },
+    {
+      "id": "u06-a-emporter-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-a-emporter"
+      ],
+      "data": {
+        "sentence": "Nous mangeons sur ___, nous avons le temps.",
+        "answers": [
+          "place"
+        ],
+        "pl": "Jemy na miejscu, mamy czas."
+      }
+    },
+    {
+      "id": "u06-pourboire-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pourboire"
+      ],
+      "data": {
+        "sentence": "Le serveur était très sympathique, on lui laisse un ___ ?",
+        "answers": [
+          "pourboire"
+        ],
+        "pl": "Kelner był bardzo miły, zostawimy mu napiwek?"
+      }
+    },
+    {
+      "id": "u06-pourboire-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-pourboire"
+      ],
+      "data": {
+        "pl": "napiwek",
+        "answers": [
+          "le pourboire",
+          "un pourboire"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-pourboire-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-pourboire"
+      ],
+      "data": {
+        "sentence": "En France, le service est compris, mais on peut laisser un petit ___.",
+        "answers": [
+          "pourboire"
+        ],
+        "pl": "We Francji obsługa jest wliczona, ale można zostawić mały napiwek."
+      }
+    },
+    {
+      "id": "u06-cuisson-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-cuisson"
+      ],
+      "data": {
+        "sentence": "Je n'aime pas la viande rouge, je prends mon steak bien ___.",
+        "answers": [
+          "cuit"
+        ],
+        "pl": "Nie lubię czerwonego mięsa, biorę stek dobrze wysmażony."
+      }
+    },
+    {
+      "id": "u06-cuisson-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-cuisson"
+      ],
+      "data": {
+        "pl": "krwisty stek",
+        "answers": [
+          "un steak saignant",
+          "le steak saignant"
+        ]
+      }
+    },
+    {
+      "id": "u06-cuisson-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-cuisson"
+      ],
+      "data": {
+        "sentence": "— Votre steak, vous le voulez comment ? — À ___, s'il vous plaît.",
+        "answers": [
+          "point"
+        ],
+        "pl": "— Jak ma być wysmażony stek? — Średnio, poproszę."
+      }
+    },
+    {
+      "id": "u06-epice-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-epice"
+      ],
+      "data": {
+        "sentence": "Attention, ce plat est très ___ : il y a beaucoup d'épices.",
+        "answers": [
+          "épicé",
+          "pimenté"
+        ],
+        "pl": "Uwaga, to danie jest bardzo ostre: jest w nim dużo przypraw."
+      }
+    },
+    {
+      "id": "u06-epice-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-epice"
+      ],
+      "data": {
+        "pl": "ostre danie",
+        "answers": [
+          "un plat épicé",
+          "un plat pimenté",
+          "le plat épicé",
+          "le plat pimenté"
+        ]
+      }
+    },
+    {
+      "id": "u06-epice-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-epice"
+      ],
+      "data": {
+        "sentence": "Je ne mange pas de cuisine ___, j'ai mal au ventre après.",
+        "answers": [
+          "épicée",
+          "pimentée"
+        ],
+        "pl": "Nie jem ostrej kuchni, potem boli mnie brzuch."
+      }
+    },
+    {
+      "id": "u06-se-regaler-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-se-regaler"
+      ],
+      "data": {
+        "sentence": "Merci pour ce repas, nous nous sommes bien ___ !",
+        "answers": [
+          "régalés",
+          "régalées"
+        ],
+        "pl": "Dziękujemy za posiłek, bardzo nam smakowało!"
+      }
+    },
+    {
+      "id": "u06-se-regaler-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-se-regaler"
+      ],
+      "data": {
+        "pl": "zajadałam się",
+        "answers": [
+          "je me suis régalée"
+        ]
+      }
+    },
+    {
+      "id": "u06-se-regaler-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-se-regaler"
+      ],
+      "data": {
+        "sentence": "Avec ce couscous, les enfants vont se ___.",
+        "answers": [
+          "régaler"
+        ],
+        "pl": "Dzieci będą zajadać się tym kuskusem."
+      }
+    },
+    {
+      "id": "u06-gourmand-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-gourmand"
+      ],
+      "data": {
+        "sentence": "Elle adore les gâteaux et le chocolat, elle est très ___.",
+        "answers": [
+          "gourmande"
+        ],
+        "pl": "Uwielbia ciasta i czekoladę, jest wielką łakomczuchą."
+      }
+    },
+    {
+      "id": "u06-gourmand-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-gourmand"
+      ],
+      "data": {
+        "pl": "smakosz",
+        "answers": [
+          "un gourmet",
+          "le gourmet"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u06-gourmand-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-gourmand"
+      ],
+      "data": {
+        "sentence": "Mon oncle va seulement dans des restaurants étoilés : c'est un vrai ___.",
+        "answers": [
+          "gourmet"
+        ],
+        "pl": "Mój wujek chodzi tylko do restauracji z gwiazdkami: to prawdziwy smakosz."
+      }
+    },
+    {
+      "id": "u06-en-partitif-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-partitif"
+      ],
+      "data": {
+        "sentence": "— Tu bois du thé le matin ? — Oui, j'___ bois tous les jours.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Pijesz rano herbatę? — Tak, piję codziennie.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-partitif-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-partitif"
+      ],
+      "data": {
+        "sentence": "— Il y a de la crème dans cette soupe ? — Oui, il y ___ a.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Czy w tej zupie jest śmietana? — Tak, jest.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-partitif-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-partitif"
+      ],
+      "data": {
+        "sentence": "— Vous avez une voiture ? — Oui, nous en avons ___, mais elle est vieille.",
+        "answers": [
+          "une"
+        ],
+        "pl": "— Macie samochód? — Tak, mamy, ale jest stary.",
+        "hint": {
+          "pl": "liczebnik na końcu",
+          "fr": "le nombre à la fin"
+        }
+      }
+    },
+    {
+      "id": "u06-en-partitif-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-partitif"
+      ],
+      "data": {
+        "sentence": "— Tu as des frères ? — Non, je n'___ ai pas.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Masz braci? — Nie, nie mam.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-partitif-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-en-partitif"
+      ],
+      "data": {
+        "pl": "tak, mam jeden (rower)",
+        "answers": [
+          "oui, j'en ai un",
+          "j'en ai un"
+        ],
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-quantite-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-quantite"
+      ],
+      "data": {
+        "sentence": "— Combien de tomates voulez-vous ? — J'___ veux un kilo.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Ile pomidorów Pan chce? — Poproszę kilogram.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-quantite-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-quantite"
+      ],
+      "data": {
+        "sentence": "— Tu mets beaucoup de sucre dans ton café ? — Non, j'en mets un ___.",
+        "answers": [
+          "peu"
+        ],
+        "pl": "— Wsypujesz dużo cukru do kawy? — Nie, trochę.",
+        "clue": "(une petite quantité)"
+      }
+    },
+    {
+      "id": "u06-en-quantite-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-quantite"
+      ],
+      "data": {
+        "sentence": "— Il y a assez de lait pour la recette ? — Oui, il y en a ___.",
+        "answers": [
+          "assez"
+        ],
+        "pl": "— Czy jest dość mleka do przepisu? — Tak, jest dość.",
+        "clue": "(la quantité nécessaire)"
+      }
+    },
+    {
+      "id": "u06-en-quantite-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-quantite"
+      ],
+      "data": {
+        "sentence": "— Combien de myrtilles faut-il ? — Il ___ faut deux barquettes.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Ile borówek potrzeba? — Potrzeba dwóch opakowań.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-quantite-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-en-quantite"
+      ],
+      "data": {
+        "pl": "jem ich dużo (owoców)",
+        "answers": [
+          "j'en mange beaucoup"
+        ],
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-place-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-place"
+      ],
+      "data": {
+        "sentence": "— Tu as acheté des poireaux ? — Oui, ___ trois.",
+        "answers": [
+          "j'en ai acheté"
+        ],
+        "pl": "— Kupiłeś pory? — Tak, kupiłem trzy.",
+        "hint": {
+          "pl": "en + passé composé",
+          "fr": "en + passé composé"
+        }
+      }
+    },
+    {
+      "id": "u06-en-place-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-place"
+      ],
+      "data": {
+        "sentence": "— Vous mangez de la viande ? — Non, je ___ mange jamais.",
+        "answers": [
+          "n'en"
+        ],
+        "pl": "— Jecie mięso? — Nie, nigdy nie jem.",
+        "hint": {
+          "pl": "przeczenie + en",
+          "fr": "négation + en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-place-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-place"
+      ],
+      "data": {
+        "sentence": "— Il reste du gâteau ? — Non, il n'___ reste plus.",
+        "answers": [
+          "en"
+        ],
+        "pl": "— Zostało jeszcze ciasto? — Nie, już nie zostało.",
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-en-place-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-en-place"
+      ],
+      "data": {
+        "sentence": "— Tu as pris du dessert ? — Non, je ___ pris.",
+        "answers": [
+          "n'en ai pas"
+        ],
+        "pl": "— Wziąłeś deser? — Nie, nie wziąłem.",
+        "hint": {
+          "pl": "przeczenie + en + passé composé",
+          "fr": "négation + en + passé composé"
+        }
+      }
+    },
+    {
+      "id": "u06-en-place-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-en-place"
+      ],
+      "data": {
+        "pl": "nigdy go nie jem (mięsa)",
+        "answers": [
+          "je n'en mange jamais"
+        ],
+        "hint": {
+          "pl": "zaimek en",
+          "fr": "le pronom en"
+        }
+      }
+    },
+    {
+      "id": "u06-obligation-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-obligation"
+      ],
+      "data": {
+        "sentence": "Il est ___ de laver les légumes avant de les couper.",
+        "answers": [
+          "nécessaire",
+          "indispensable"
+        ],
+        "pl": "Trzeba umyć warzywa przed pokrojeniem.",
+        "clue": "(obligation)"
+      }
+    },
+    {
+      "id": "u06-obligation-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-obligation"
+      ],
+      "data": {
+        "sentence": "Dans cette cuisine, vous avez l'___ de porter un tablier.",
+        "answers": [
+          "obligation"
+        ],
+        "pl": "W tej kuchni mają Państwo obowiązek noszenia fartucha."
+      }
+    },
+    {
+      "id": "u06-obligation-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-obligation"
+      ],
+      "data": {
+        "sentence": "Il est indispensable ___ réserver une table le samedi soir.",
+        "answers": [
+          "de"
+        ],
+        "pl": "W sobotę wieczorem koniecznie trzeba zarezerwować stolik."
+      }
+    },
+    {
+      "id": "u06-obligation-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-obligation"
+      ],
+      "data": {
+        "sentence": "Pour être serveur, il est ___ d'être poli avec les clients.",
+        "answers": [
+          "nécessaire",
+          "indispensable"
+        ],
+        "pl": "Żeby być kelnerem, trzeba być uprzejmym wobec klientów.",
+        "clue": "(obligation)"
+      }
+    },
+    {
+      "id": "u06-obligation-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-obligation"
+      ],
+      "data": {
+        "pl": "trzeba zarezerwować stolik",
+        "answers": [
+          "il faut réserver une table",
+          "il est nécessaire de réserver une table",
+          "il est indispensable de réserver une table",
+          "on doit réserver une table"
+        ]
+      }
+    },
+    {
+      "id": "u06-interdiction-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-interdiction"
+      ],
+      "data": {
+        "sentence": "Il est ___ de fumer dans les restaurants.",
+        "answers": [
+          "défendu",
+          "interdit"
+        ],
+        "pl": "W restauracjach nie wolno palić.",
+        "clue": "(interdiction)"
+      }
+    },
+    {
+      "id": "u06-interdiction-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-interdiction"
+      ],
+      "data": {
+        "sentence": "Vous ne ___ pas entrer dans la cuisine sans tablier.",
+        "answers": [
+          "devez"
+        ],
+        "pl": "Nie mogą Państwo wchodzić do kuchni bez fartucha.",
+        "hint": {
+          "pl": "devoir, forma vous",
+          "fr": "devoir, avec vous"
+        }
+      }
+    },
+    {
+      "id": "u06-interdiction-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-interdiction"
+      ],
+      "data": {
+        "sentence": "À la cantine, il est ___ d'apporter son propre repas.",
+        "answers": [
+          "défendu",
+          "interdit"
+        ],
+        "pl": "W stołówce nie wolno przynosić własnego posiłku.",
+        "clue": "(interdiction)"
+      }
+    },
+    {
+      "id": "u06-interdiction-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-interdiction"
+      ],
+      "data": {
+        "sentence": "Les enfants, ___ touchez pas le four, il est chaud !",
+        "answers": [
+          "ne"
+        ],
+        "pl": "Dzieci, nie dotykajcie piekarnika, jest gorący!"
+      }
+    },
+    {
+      "id": "u06-interdiction-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-interdiction"
+      ],
+      "data": {
+        "pl": "nie wolno tu palić",
+        "answers": [
+          "il est interdit de fumer ici",
+          "il est défendu de fumer ici",
+          "il ne faut pas fumer ici",
+          "on ne doit pas fumer ici",
+          "on ne peut pas fumer ici",
+          "défense de fumer ici",
+          "interdiction de fumer ici"
+        ]
+      }
+    },
+    {
+      "id": "u06-imperatif-pronominal-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-imperatif-pronominal"
+      ],
+      "data": {
+        "sentence": "Il est tard, ___ ! (se dépêcher – tu)",
+        "answers": [
+          "dépêche-toi"
+        ],
+        "pl": "Jest późno, pospiesz się!"
+      }
+    },
+    {
+      "id": "u06-imperatif-pronominal-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-imperatif-pronominal"
+      ],
+      "data": {
+        "sentence": "Le dîner est prêt, ___ à table ! (s'installer – vous)",
+        "answers": [
+          "installez-vous"
+        ],
+        "pl": "Kolacja gotowa, siadajcie do stołu!"
+      }
+    },
+    {
+      "id": "u06-imperatif-pronominal-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-imperatif-pronominal"
+      ],
+      "data": {
+        "sentence": "Avant de cuisiner, ___ les mains. (se laver – tu)",
+        "answers": [
+          "lave-toi"
+        ],
+        "pl": "Przed gotowaniem umyj ręce."
+      }
+    },
+    {
+      "id": "u06-imperatif-pronominal-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-imperatif-pronominal"
+      ],
+      "data": {
+        "sentence": "Il est sept heures, ___ ! (se lever – nous)",
+        "answers": [
+          "levons-nous"
+        ],
+        "pl": "Jest siódma, wstawajmy!"
+      }
+    },
+    {
+      "id": "u06-imperatif-pronominal-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-imperatif-pronominal"
+      ],
+      "data": {
+        "pl": "umyjcie ręce",
+        "answers": [
+          "lavez-vous les mains"
+        ]
+      }
+    },
+    {
+      "id": "u06-ne-que-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-que"
+      ],
+      "data": {
+        "sentence": "Je ___ des légumes, jamais de viande. (manger)",
+        "answers": [
+          "ne mange que"
+        ],
+        "pl": "Jem tylko warzywa, nigdy mięsa.",
+        "hint": {
+          "pl": "ne… que = tylko",
+          "fr": "ne… que = seulement"
+        }
+      }
+    },
+    {
+      "id": "u06-ne-que-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-que"
+      ],
+      "data": {
+        "sentence": "Ce restaurant n'ouvre ___ le midi.",
+        "answers": [
+          "que"
+        ],
+        "pl": "Ta restauracja jest otwarta tylko w południe.",
+        "hint": {
+          "pl": "ne… que = tylko",
+          "fr": "ne… que = seulement"
+        }
+      }
+    },
+    {
+      "id": "u06-ne-que-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-que"
+      ],
+      "data": {
+        "sentence": "Il ___ reste qu'une part de gâteau.",
+        "answers": [
+          "ne"
+        ],
+        "pl": "Został tylko jeden kawałek ciasta.",
+        "hint": {
+          "pl": "ne… que = tylko",
+          "fr": "ne… que = seulement"
+        }
+      }
+    },
+    {
+      "id": "u06-ne-que-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-que"
+      ],
+      "data": {
+        "sentence": "Nous n'avons ___ dix minutes pour déjeuner.",
+        "answers": [
+          "que"
+        ],
+        "pl": "Mamy tylko dziesięć minut na obiad.",
+        "hint": {
+          "pl": "ne… que = tylko",
+          "fr": "ne… que = seulement"
+        }
+      }
+    },
+    {
+      "id": "u06-ne-que-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-ne-que"
+      ],
+      "data": {
+        "pl": "piję tylko wodę",
+        "answers": [
+          "je ne bois que de l'eau",
+          "je bois seulement de l'eau",
+          "je bois uniquement de l'eau",
+          "je bois juste de l'eau"
+        ]
+      }
+    },
+    {
+      "id": "u06-ne-pas-que-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-pas-que"
+      ],
+      "data": {
+        "sentence": "Ce restaurant ne sert ___ que des pizzas : il y a aussi des salades.",
+        "answers": [
+          "pas"
+        ],
+        "pl": "Ta restauracja nie podaje tylko pizzy: są też sałatki."
+      }
+    },
+    {
+      "id": "u06-ne-pas-que-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-pas-que"
+      ],
+      "data": {
+        "sentence": "Avant, il buvait du café ; maintenant, il ne boit ___ que du thé.",
+        "answers": [
+          "plus"
+        ],
+        "pl": "Kiedyś pił kawę; teraz pije już tylko herbatę."
+      }
+    },
+    {
+      "id": "u06-ne-pas-que-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-pas-que"
+      ],
+      "data": {
+        "sentence": "Depuis son voyage en Inde, elle ne cuisine plus ___ des plats épicés.",
+        "answers": [
+          "que"
+        ],
+        "pl": "Od podróży do Indii gotuje już tylko ostre dania."
+      }
+    },
+    {
+      "id": "u06-ne-pas-que-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u06-ne-pas-que"
+      ],
+      "data": {
+        "sentence": "Ce traiteur ne vend ___ que des plats à emporter : on peut aussi manger sur place.",
+        "answers": [
+          "pas"
+        ],
+        "pl": "Ta garmażeria nie sprzedaje tylko dań na wynos: można też zjeść na miejscu."
+      }
+    },
+    {
+      "id": "u06-ne-pas-que-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u06-ne-pas-que"
+      ],
+      "data": {
+        "pl": "teraz jem już tylko ryby",
+        "answers": [
+          "maintenant, je ne mange plus que du poisson",
+          "je ne mange plus que du poisson maintenant",
+          "je ne mange plus que du poisson"
+        ]
+      }
+    }
+  ],
+  "boss": {
+    "groups": [
+      [
+        "u06-en-partitif",
+        "u06-en-quantite",
+        "u06-en-place"
+      ],
+      [
+        "u06-obligation",
+        "u06-interdiction",
+        "u06-imperatif-pronominal"
+      ],
+      [
+        "u06-ne-que",
+        "u06-ne-pas-que"
+      ]
+    ],
+    "questions": 10,
+    "lives": 3,
+    "secondsPerQuestion": 12
+  }
+}

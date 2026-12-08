@@ -1,0 +1,1089 @@
+{
+  "id": "unite-06",
+  "label": "Unité 6",
+  "title": "En cuisine",
+  "icon": "🍳",
+  "summary": {
+    "pl": "Jedzenie i restauracja: zaimek en z ilością, obowiązek i zakaz, tryb rozkazujący czasowników zwrotnych, ograniczenie ne… que, przepisy kulinarne, ostrzeżenia, rozmowa w restauracji, zadowolenie i niezadowolenie, nawyki żywieniowe.",
+    "fr": "La cuisine et le restaurant : le pronom en et les quantités, l'obligation et l'interdiction, l'impératif des verbes pronominaux, la restriction ne… que, les recettes, mettre en garde, communiquer au restaurant, exprimer sa satisfaction ou son insatisfaction, les habitudes alimentaires."
+  },
+  "sections": [
+    {
+      "kind": "grammar",
+      "title": "Les quantités et le pronom en",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": {
+            "pl": "Zaimek **en** zastępuje rzeczownik, przed którym stoi:\n• **partitif** (du, de la, de l', des): Tu bois **du thé** ? – Oui, j'**en** bois.\n• **rodzajnik nieokreślony** (un, une, des): Tu as **une voiture** ? – Oui, j'**en** ai **une**.\n• **ilość dokładna + de** (un kilo de, deux litres de, une pincée de…): J'**en** veux **un kilo**.\n• **ilość nieokreślona + de** (peu de, beaucoup de, plein de, assez de…): J'**en** mange **beaucoup**.",
+            "fr": "Le pronom **en** remplace un nom introduit par :\n• un **partitif** (du, de la, de l', des) : Tu bois **du thé** ? – Oui, j'**en** bois.\n• un **article indéfini** (un, une, des) : Tu as **une voiture** ? – Oui, j'**en** ai **une**.\n• une **quantité précise + de** (un kilo de, deux litres de, une pincée de…) : J'**en** veux **un kilo**.\n• une **quantité imprécise + de** (peu de, beaucoup de, plein de, assez de…) : J'**en** mange **beaucoup**."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "pl": "Miejsce en",
+            "fr": "La place de en"
+          },
+          "head": [
+            "",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "forme affirmative",
+              "J'**en** mange. / J'**en** ai mangé."
+            ],
+            [
+              "forme négative",
+              "Je **n'en** mange pas. / Je **n'en** ai pas mangé."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "— Il reste du lait ? — Oui, il y **en** a deux litres.",
+              "pl": "— Zostało mleko? — Tak, są dwa litry."
+            },
+            {
+              "fr": "— Vous avez des enfants ? — Oui, j'**en** ai trois.",
+              "pl": "— Ma Pan dzieci? — Tak, mam troje."
+            },
+            {
+              "fr": "— Tu as acheté des œufs ? — Non, je **n'en** ai pas acheté.",
+              "pl": "— Kupiłeś jajka? — Nie, nie kupiłem."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "Ilość albo liczebnik zostaje **na końcu**, bez de: j'en ai **un**, j'en prends **deux kilos**, j'en mange **beaucoup**.\nW mowie często słychać „j'en ai pas” zamiast „je **n'**en ai pas”.\nEn oznaczające **miejsce** (j'en viens) znasz z Unité 2.",
+            "fr": "La quantité ou le nombre reste **à la fin**, sans de : j'en ai **un**, j'en prends **deux kilos**, j'en mange **beaucoup**.\nÀ l'oral, on entend souvent « j'en ai pas » au lieu de « je **n'**en ai pas ».\nEn pour le **lieu** (j'en viens) : voir Unité 2."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "L'obligation et l'interdiction",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "L'obligation",
+            "L'interdiction"
+          ],
+          "rows": [
+            [
+              "il faut + infinitif",
+              "il ne faut pas + infinitif"
+            ],
+            [
+              "il est nécessaire de + infinitif",
+              "il est interdit de + infinitif"
+            ],
+            [
+              "il est indispensable de + infinitif",
+              "il est défendu de + infinitif"
+            ],
+            [
+              "vous avez l'obligation de + infinitif",
+              "vous ne devez pas + infinitif"
+            ],
+            [
+              "impératif : **Lavez** les légumes.",
+              "impératif négatif : **Ne touchez pas** le four."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Il est **nécessaire de** réserver le samedi soir.",
+              "pl": "W sobotę wieczorem trzeba zarezerwować stolik."
+            },
+            {
+              "fr": "Vous avez **l'obligation de** porter un tablier.",
+              "pl": "Macie obowiązek nosić fartuch."
+            },
+            {
+              "fr": "Il est **défendu de** fumer dans la salle.",
+              "pl": "Na sali nie wolno palić."
+            },
+            {
+              "fr": "Vous **ne devez pas** entrer dans la cuisine.",
+              "pl": "Nie mogą Państwo wchodzić do kuchni."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": {
+            "pl": "Tryb rozkazujący czasowników zwrotnych: w formie twierdzącej zaimek stoi **po czasowniku**, z łącznikiem, a **te → toi**: se laver → **lave-toi**, **lavons-nous**, **lavez-vous** les mains !\nW przeczeniu zaimek wraca przed czasownik: **ne te lève pas**.",
+            "fr": "L'impératif des verbes pronominaux : à la forme affirmative, le pronom se place **après le verbe**, avec un trait d'union, et **te → toi** : se laver → **lave-toi**, **lavons-nous**, **lavez-vous** les mains !\nÀ la forme négative, le pronom revient devant le verbe : **ne te lève pas**."
+          }
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "Uwaga: „vous **ne devez pas**” = nie wolno wam, a nie „nie musicie”. „Nie musicie” to **ce n'est pas nécessaire**.",
+            "fr": "Attention : « vous **ne devez pas** » = c'est interdit. Pour dire que ce n'est pas obligatoire : **ce n'est pas nécessaire**."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "La restriction : ne… que",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": {
+            "pl": "**ne… que** = **tylko** (= seulement, juste, uniquement). **ne / n'** stoi przed czasownikiem, **que / qu'** przed tym, co ograniczamy.",
+            "fr": "**ne… que** exprime une **restriction** (= seulement, juste, uniquement). **ne / n'** se place avant le verbe, **que / qu'** devant ce qu'on limite."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Je **ne** bois **que** de l'eau.",
+              "pl": "Piję tylko wodę."
+            },
+            {
+              "fr": "Ce bistrot **n'**ouvre **que** le soir.",
+              "pl": "To bistro jest otwarte tylko wieczorem."
+            },
+            {
+              "fr": "Il **ne** reste **qu'**une part de gâteau.",
+              "pl": "Został tylko jeden kawałek ciasta."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Sens",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "**ne… pas que**",
+              "pas seulement",
+              "Il **ne** mange **pas que** des légumes : il aime aussi la viande."
+            ],
+            [
+              "**ne… plus que**",
+              "avant plus, maintenant seulement",
+              "Avant, elle buvait du café ; maintenant, elle **ne** boit **plus que** du thé."
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "„ne… que” to nie przeczenie: po que zostaje rodzajnik (je ne bois que **de l'**eau, nie „d'eau”).\nW mowie często znika ne: je bois **que** de l'eau.",
+            "fr": "« ne… que » n'est pas une négation : l'article reste après que (je ne bois que **de l'**eau).\nÀ l'oral, le ne disparaît souvent : je bois **que** de l'eau."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "Les aliments",
+      "blocks": [
+        {
+          "type": "words",
+          "title": {
+            "pl": "Warzywa",
+            "fr": "Les légumes"
+          },
+          "items": [
+            {
+              "fr": "l'aubergine (f.)",
+              "pl": "bakłażan",
+              "def": "un légume violet et long"
+            },
+            {
+              "fr": "l'avocat (m.)",
+              "pl": "awokado",
+              "def": "un fruit vert qu'on mange salé"
+            },
+            {
+              "fr": "la betterave",
+              "pl": "burak",
+              "def": "un légume rouge foncé"
+            },
+            {
+              "fr": "la carotte",
+              "pl": "marchewka",
+              "def": "un légume orange et long"
+            },
+            {
+              "fr": "le céleri",
+              "pl": "seler",
+              "def": "un légume blanc ou vert au goût fort"
+            },
+            {
+              "fr": "la courge",
+              "pl": "dynia",
+              "def": "un gros légume d'automne"
+            },
+            {
+              "fr": "l'endive (f.)",
+              "pl": "cykoria",
+              "def": "un petit légume blanc un peu amer"
+            },
+            {
+              "fr": "le navet",
+              "pl": "rzepa",
+              "def": "un légume rond blanc et violet"
+            },
+            {
+              "fr": "l'oignon (m.)",
+              "pl": "cebula",
+              "def": "il fait pleurer quand on le coupe"
+            },
+            {
+              "fr": "le poireau",
+              "pl": "por",
+              "def": "un long légume blanc et vert"
+            },
+            {
+              "fr": "le radis",
+              "pl": "rzodkiewka",
+              "def": "un petit légume rouge et piquant"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Suche strączki i zboża",
+            "fr": "Les légumes secs et les céréales"
+          },
+          "items": [
+            {
+              "fr": "la farine",
+              "pl": "mąka",
+              "def": "on l'utilise pour faire le pain et les gâteaux"
+            },
+            {
+              "fr": "les lentilles (f.)",
+              "pl": "soczewica",
+              "def": "de petits légumes secs ronds et plats"
+            },
+            {
+              "fr": "les pois chiches (m.)",
+              "pl": "ciecierzyca",
+              "def": "de gros légumes secs ronds et beiges"
+            },
+            {
+              "fr": "le riz",
+              "pl": "ryż",
+              "def": "de petits grains blancs"
+            },
+            {
+              "fr": "la semoule",
+              "pl": "kasza (manna, kuskus)",
+              "def": "de petits grains de blé, pour le couscous"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Owoce (suszone)",
+            "fr": "Les fruits (secs)"
+          },
+          "items": [
+            {
+              "fr": "l'amande (f.)",
+              "pl": "migdał",
+              "def": "un fruit sec ovale"
+            },
+            {
+              "fr": "la banane",
+              "pl": "banan",
+              "def": "un fruit long et jaune"
+            },
+            {
+              "fr": "la framboise",
+              "pl": "malina",
+              "def": "un petit fruit rouge"
+            },
+            {
+              "fr": "la groseille",
+              "pl": "porzeczka",
+              "def": "de toutes petites boules rouges"
+            },
+            {
+              "fr": "le kiwi",
+              "pl": "kiwi",
+              "def": "un fruit vert à l'intérieur, marron dehors"
+            },
+            {
+              "fr": "la mûre",
+              "pl": "jeżyna",
+              "def": "un petit fruit noir"
+            },
+            {
+              "fr": "la myrtille",
+              "pl": "borówka, jagoda",
+              "def": "un petit fruit bleu"
+            },
+            {
+              "fr": "la poire",
+              "pl": "gruszka",
+              "def": "un fruit qui ressemble un peu à la pomme"
+            },
+            {
+              "fr": "la prune",
+              "pl": "śliwka",
+              "def": "un fruit violet avec un noyau"
+            },
+            {
+              "fr": "les raisins secs (m.)",
+              "pl": "rodzynki",
+              "def": "du raisin séché"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Mięso",
+            "fr": "Les viandes"
+          },
+          "items": [
+            {
+              "fr": "le bœuf",
+              "pl": "wołowina",
+              "def": "la viande de la vache"
+            },
+            {
+              "fr": "le mouton",
+              "pl": "baranina",
+              "def": "la viande du mouton"
+            },
+            {
+              "fr": "le poulet",
+              "pl": "kurczak",
+              "def": "une viande blanche"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Ryby i owoce morza",
+            "fr": "Les poissons et fruits de mer"
+          },
+          "items": [
+            {
+              "fr": "le colin",
+              "pl": "morszczuk",
+              "def": "un poisson blanc"
+            },
+            {
+              "fr": "les crevettes (f.)",
+              "pl": "krewetki",
+              "def": "de petits fruits de mer roses"
+            },
+            {
+              "fr": "le saumon",
+              "pl": "łosoś",
+              "def": "un poisson rose"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Zioła i przyprawy",
+            "fr": "Les herbes et les épices"
+          },
+          "items": [
+            {
+              "fr": "la cannelle",
+              "pl": "cynamon",
+              "def": "une épice douce, pour les desserts"
+            },
+            {
+              "fr": "la coriandre",
+              "pl": "kolendra",
+              "def": "une herbe verte au goût fort"
+            },
+            {
+              "fr": "le cumin",
+              "pl": "kmin rzymski",
+              "def": "une épice du couscous"
+            },
+            {
+              "fr": "le curcuma",
+              "pl": "kurkuma",
+              "def": "une épice jaune"
+            },
+            {
+              "fr": "le gingembre",
+              "pl": "imbir",
+              "def": "une racine au goût fort"
+            },
+            {
+              "fr": "la menthe",
+              "pl": "mięta",
+              "def": "une herbe fraîche"
+            },
+            {
+              "fr": "la muscade",
+              "pl": "gałka muszkatołowa",
+              "def": "une épice pour la purée et le gratin"
+            },
+            {
+              "fr": "le safran",
+              "pl": "szafran",
+              "def": "une épice rouge et très chère"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Ilości",
+            "fr": "Les quantités"
+          },
+          "items": [
+            {
+              "fr": "une barquette de framboises",
+              "pl": "opakowanie malin",
+              "def": "une petite boîte de fruits"
+            },
+            {
+              "fr": "une botte d'oignons",
+              "pl": "pęczek cebulek",
+              "def": "des légumes attachés ensemble"
+            },
+            {
+              "fr": "une boule de glace",
+              "pl": "gałka lodów",
+              "def": "une portion de glace ronde"
+            },
+            {
+              "fr": "un bouquet de menthe",
+              "pl": "pęczek mięty",
+              "def": "des herbes attachées ensemble"
+            },
+            {
+              "fr": "une feuille de menthe",
+              "pl": "listek mięty",
+              "def": "une seule feuille"
+            },
+            {
+              "fr": "une pincée de sel",
+              "pl": "szczypta soli",
+              "def": "une très petite quantité"
+            },
+            {
+              "fr": "une tablette de chocolat",
+              "pl": "tabliczka czekolady",
+              "def": "le chocolat en grande plaque"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Czynności w kuchni",
+            "fr": "Les actions sur les aliments"
+          },
+          "items": [
+            {
+              "fr": "ajouter",
+              "pl": "dodać",
+              "def": "mettre en plus"
+            },
+            {
+              "fr": "couper (en morceaux)",
+              "pl": "pokroić (na kawałki)",
+              "def": "faire des morceaux avec un couteau"
+            },
+            {
+              "fr": "(faire) cuire",
+              "pl": "gotować, piec, smażyć",
+              "def": "chauffer un aliment pour le manger"
+            },
+            {
+              "fr": "laver",
+              "pl": "umyć",
+              "def": "nettoyer avec de l'eau"
+            },
+            {
+              "fr": "mélanger",
+              "pl": "wymieszać",
+              "def": "mettre ensemble et tourner"
+            },
+            {
+              "fr": "mettre au four = enfourner",
+              "pl": "wstawić do piekarnika",
+              "def": "mettre le plat dans le four"
+            },
+            {
+              "fr": "préchauffer le four",
+              "pl": "nagrzać piekarnik",
+              "def": "allumer le four avant"
+            },
+            {
+              "fr": "préparer",
+              "pl": "przygotować",
+              "def": "faire un plat"
+            },
+            {
+              "fr": "(laisser) refroidir",
+              "pl": "(zostawić do) ostygnięcia",
+              "def": "attendre que ce soit froid"
+            },
+            {
+              "fr": "servir",
+              "pl": "podać",
+              "def": "mettre dans l'assiette"
+            },
+            {
+              "fr": "sortir du four",
+              "pl": "wyjąć z piekarnika",
+              "def": "le contraire de mettre au four"
+            },
+            {
+              "fr": "verser",
+              "pl": "wlać",
+              "def": "faire couler un liquide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "La restauration",
+      "blocks": [
+        {
+          "type": "words",
+          "title": {
+            "pl": "Miejsca",
+            "fr": "Les lieux"
+          },
+          "items": [
+            {
+              "fr": "le bistrot = la brasserie",
+              "pl": "bistro, knajpka",
+              "def": "un café-restaurant simple"
+            },
+            {
+              "fr": "le fast-food",
+              "pl": "fast food",
+              "def": "un restaurant rapide"
+            },
+            {
+              "fr": "le restaurant étoilé / gastronomique",
+              "pl": "restauracja z gwiazdką / wykwintna",
+              "def": "un restaurant de très grande qualité"
+            },
+            {
+              "fr": "le restaurant végan",
+              "pl": "restauracja wegańska",
+              "def": "sans aucun produit d'origine animale"
+            },
+            {
+              "fr": "le restaurant végétarien",
+              "pl": "restauracja wegetariańska",
+              "def": "sans viande ni poisson"
+            },
+            {
+              "fr": "le traiteur",
+              "pl": "garmażeria, catering",
+              "def": "il vend des plats préparés"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Gastronomia",
+            "fr": "La restauration"
+          },
+          "items": [
+            {
+              "fr": "à emporter ≠ sur place",
+              "pl": "na wynos ≠ na miejscu",
+              "def": "manger ailleurs ≠ manger au restaurant"
+            },
+            {
+              "fr": "l'ambiance (f.)",
+              "pl": "atmosfera",
+              "def": "l'atmosphère d'un lieu"
+            },
+            {
+              "fr": "commander des plats",
+              "pl": "zamawiać dania",
+              "def": "demander des plats au serveur"
+            },
+            {
+              "fr": "fait maison",
+              "pl": "domowej roboty",
+              "def": "préparé sur place, pas acheté"
+            },
+            {
+              "fr": "la nappe",
+              "pl": "obrus",
+              "def": "le tissu sur la table"
+            },
+            {
+              "fr": "le pourboire",
+              "pl": "napiwek",
+              "def": "l'argent en plus pour le serveur"
+            },
+            {
+              "fr": "les produits frais / de qualité",
+              "pl": "świeże produkty / dobrej jakości",
+              "def": "de bons produits"
+            },
+            {
+              "fr": "le serveur, la serveuse",
+              "pl": "kelner, kelnerka",
+              "def": "la personne qui sert les clients"
+            },
+            {
+              "fr": "le service",
+              "pl": "obsługa",
+              "def": "le travail des serveurs"
+            },
+            {
+              "fr": "le tablier",
+              "pl": "fartuch",
+              "def": "on le porte pour cuisiner"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Dania",
+            "fr": "Les plats"
+          },
+          "items": [
+            {
+              "fr": "le bœuf bourguignon",
+              "pl": "wołowina po burgundzku",
+              "def": "du bœuf cuit longtemps au vin rouge"
+            },
+            {
+              "fr": "le bouillon",
+              "pl": "bulion",
+              "def": "une soupe claire"
+            },
+            {
+              "fr": "la choucroute",
+              "pl": "kiszona kapusta z mięsem",
+              "def": "un plat d'Alsace avec du chou et des saucisses"
+            },
+            {
+              "fr": "le clafoutis",
+              "pl": "clafoutis (ciasto z owocami)",
+              "def": "un gâteau aux fruits"
+            },
+            {
+              "fr": "le confit",
+              "pl": "konfitowane mięso (np. kaczka)",
+              "def": "de la viande cuite dans sa graisse"
+            },
+            {
+              "fr": "le couscous",
+              "pl": "kuskus",
+              "def": "un plat d'Afrique du Nord avec de la semoule"
+            },
+            {
+              "fr": "les crêpes (f.)",
+              "pl": "naleśniki",
+              "def": "une spécialité de Bretagne"
+            },
+            {
+              "fr": "le flan",
+              "pl": "budyń, flan",
+              "def": "un dessert aux œufs et au lait"
+            },
+            {
+              "fr": "le fondant au chocolat",
+              "pl": "fondant czekoladowy",
+              "def": "un gâteau au chocolat très tendre"
+            },
+            {
+              "fr": "le gratin",
+              "pl": "zapiekanka",
+              "def": "un plat cuit au four avec du fromage"
+            },
+            {
+              "fr": "le pâté",
+              "pl": "pasztet",
+              "def": "de la viande en pâte, sur du pain"
+            },
+            {
+              "fr": "les poireaux-vinaigrette",
+              "pl": "pory w winegrecie",
+              "def": "une entrée classique des bistrots"
+            },
+            {
+              "fr": "le pot-au-feu",
+              "pl": "pot-au-feu (gotowana wołowina z warzywami)",
+              "def": "du bœuf et des légumes cuits dans l'eau"
+            },
+            {
+              "fr": "la purée",
+              "pl": "puree",
+              "def": "des pommes de terre écrasées"
+            },
+            {
+              "fr": "la ratatouille",
+              "pl": "ratatouille (duszone warzywa)",
+              "def": "des légumes du Sud cuits ensemble"
+            },
+            {
+              "fr": "les saucisses (f.)",
+              "pl": "kiełbaski",
+              "def": "de la viande dans un long boyau"
+            },
+            {
+              "fr": "le tartare (de bœuf, d'algues, etc.)",
+              "pl": "tatar (wołowy, z alg…)",
+              "def": "un plat cru coupé en petits morceaux"
+            },
+            {
+              "fr": "la tartiflette",
+              "pl": "tartiflette",
+              "def": "un gratin de pommes de terre et de fromage des Alpes"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Wysmażenie mięsa",
+            "fr": "La cuisson de la viande"
+          },
+          "items": [
+            {
+              "fr": "à point",
+              "pl": "średnio wysmażony",
+              "def": "ni trop ni pas assez cuit"
+            },
+            {
+              "fr": "bien cuit(e)",
+              "pl": "dobrze wysmażony",
+              "def": "très cuit, sans rouge"
+            },
+            {
+              "fr": "saignant(e)",
+              "pl": "krwisty",
+              "def": "peu cuit, encore rouge"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Smaki i odczucia",
+            "fr": "Les goûts et sensations"
+          },
+          "items": [
+            {
+              "fr": "acide",
+              "pl": "kwaśny",
+              "def": "comme le citron"
+            },
+            {
+              "fr": "amer, amère",
+              "pl": "gorzki",
+              "def": "comme le café sans sucre"
+            },
+            {
+              "fr": "épicé(e) = pimenté(e)",
+              "pl": "ostry, pikantny",
+              "def": "avec beaucoup d'épices"
+            },
+            {
+              "fr": "fade",
+              "pl": "mdły",
+              "def": "sans goût"
+            },
+            {
+              "fr": "goûteux, goûteuse",
+              "pl": "smaczny, aromatyczny",
+              "def": "qui a beaucoup de goût"
+            },
+            {
+              "fr": "gras, grasse",
+              "pl": "tłusty",
+              "def": "avec beaucoup d'huile ou de beurre"
+            },
+            {
+              "fr": "salé(e)",
+              "pl": "słony",
+              "def": "avec du sel"
+            },
+            {
+              "fr": "sucré(e)",
+              "pl": "słodki",
+              "def": "avec du sucre"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Jeść",
+            "fr": "Manger"
+          },
+          "items": [
+            {
+              "fr": "déguster",
+              "pl": "delektować się, degustować",
+              "def": "manger lentement pour apprécier"
+            },
+            {
+              "fr": "goûter",
+              "pl": "spróbować",
+              "def": "manger un peu pour connaître le goût"
+            },
+            {
+              "fr": "grignoter",
+              "pl": "podjadać",
+              "def": "manger un peu entre les repas"
+            },
+            {
+              "fr": "se régaler",
+              "pl": "zajadać się",
+              "def": "manger avec beaucoup de plaisir"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Osoby",
+            "fr": "Les personnes"
+          },
+          "items": [
+            {
+              "fr": "allergique (à…)",
+              "pl": "uczulony (na…)",
+              "def": "qui est malade quand il mange un aliment"
+            },
+            {
+              "fr": "difficile",
+              "pl": "wybredny",
+              "def": "qui n'aime pas beaucoup d'aliments"
+            },
+            {
+              "fr": "gourmand(e)",
+              "pl": "łakomczuch",
+              "def": "qui aime beaucoup manger"
+            },
+            {
+              "fr": "gourmet",
+              "pl": "smakosz",
+              "def": "qui aime la bonne cuisine"
+            },
+            {
+              "fr": "végan(e)",
+              "pl": "weganin, weganka",
+              "def": "qui ne mange aucun produit d'origine animale"
+            },
+            {
+              "fr": "végétarien(ne)",
+              "pl": "wegetarianin, wegetarianka",
+              "def": "qui ne mange pas de viande ni de poisson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "phrases",
+      "title": "En cuisine",
+      "blocks": [
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Rozumieć instrukcje kulinarne (tryb rozkazujący)",
+            "fr": "Comprendre des instructions de cuisine"
+          },
+          "items": [
+            {
+              "fr": "Mélangez la farine avec les œufs.",
+              "pl": "Wymieszajcie mąkę z jajkami."
+            },
+            {
+              "fr": "Coupez les carottes en petits morceaux.",
+              "pl": "Pokrójcie marchewki na małe kawałki."
+            },
+            {
+              "fr": "Versez la sauce sur les légumes.",
+              "pl": "Wlejcie sos na warzywa."
+            },
+            {
+              "fr": "Faites cuire pendant vingt minutes.",
+              "pl": "Gotujcie przez dwadzieścia minut."
+            },
+            {
+              "fr": "Ajoutez une pincée de sel.",
+              "pl": "Dodajcie szczyptę soli."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Ostrzegać",
+            "fr": "Mettre en garde"
+          },
+          "items": [
+            {
+              "fr": "Faites attention au four, il est très chaud.",
+              "pl": "Uważajcie na piekarnik, jest bardzo gorący."
+            },
+            {
+              "fr": "Attention ! C'est dangereux.",
+              "pl": "Uwaga! To niebezpieczne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "phrases",
+      "title": "Au restaurant",
+      "blocks": [
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Porozumieć się w restauracji",
+            "fr": "Communiquer au restaurant"
+          },
+          "items": [
+            {
+              "fr": "— Vous avez choisi ? — Oui, en entrée, je voudrais une soupe.",
+              "pl": "— Wybrali Państwo? — Tak, na przystawkę poproszę zupę."
+            },
+            {
+              "fr": "— Quel est le plat du jour ? — Le plat du jour est un poulet aux légumes.",
+              "pl": "— Jakie jest danie dnia? — Danie dnia to kurczak z warzywami."
+            },
+            {
+              "fr": "— Qu'est-ce que vous me conseillez ? — La ratatouille, c'est la spécialité de la maison.",
+              "pl": "— Co mi Pan poleca? — Ratatouille, to specjalność lokalu."
+            },
+            {
+              "fr": "— Vous prendrez des desserts ? — Oui. C'est quoi, le fondant ?",
+              "pl": "— Wezmą Państwo deser? — Tak. Co to jest fondant?"
+            },
+            {
+              "fr": "— Ça vous a plu ? — Oui, c'était très bon !",
+              "pl": "— Smakowało Państwu? — Tak, było bardzo dobre!"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Wyrazić zadowolenie",
+            "fr": "Exprimer sa satisfaction"
+          },
+          "items": [
+            {
+              "fr": "C'est un régal !",
+              "pl": "Pyszności!"
+            },
+            {
+              "fr": "J'ai eu un coup de cœur pour ce petit bistrot.",
+              "pl": "Zakochałem się w tym małym bistro."
+            },
+            {
+              "fr": "Je suis ravie de cette soirée.",
+              "pl": "Jestem zachwycona tym wieczorem."
+            },
+            {
+              "fr": "Je ne peux en dire que du bien.",
+              "pl": "Mogę o tym mówić tylko dobrze."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Wyrazić niezadowolenie",
+            "fr": "Exprimer son insatisfaction"
+          },
+          "items": [
+            {
+              "fr": "Le service est trop lent.",
+              "pl": "Obsługa jest za wolna."
+            },
+            {
+              "fr": "Les frites étaient trop grasses.",
+              "pl": "Frytki były za tłuste."
+            },
+            {
+              "fr": "Les plats sont mauvais.",
+              "pl": "Dania są niedobre."
+            },
+            {
+              "fr": "C'est une honte !",
+              "pl": "To skandal!"
+            },
+            {
+              "fr": "C'est scandaleux de payer aussi cher !",
+              "pl": "To skandal płacić tak dużo!"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Mówić o nawykach żywieniowych",
+            "fr": "Parler d'habitudes alimentaires"
+          },
+          "items": [
+            {
+              "fr": "Je mange de la viande, mais ma sœur est végétarienne.",
+              "pl": "Jem mięso, ale moja siostra jest wegetarianką."
+            },
+            {
+              "fr": "Il ne mange pas de produits d'origine animale : il est végan.",
+              "pl": "Nie je żadnych produktów pochodzenia zwierzęcego: jest weganinem."
+            },
+            {
+              "fr": "Je mange rarement des plats préparés, je cuisine tout fait maison.",
+              "pl": "Rzadko jem gotowe dania, wszystko gotuję sam."
+            },
+            {
+              "fr": "Elle partage des photos de ses plats sur les réseaux.",
+              "pl": "Udostępnia zdjęcia swoich dań w mediach społecznościowych."
+            },
+            {
+              "fr": "Je ne suis jamais une recette de cuisine, j'improvise.",
+              "pl": "Nigdy nie trzymam się przepisu, improwizuję."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    "edito-a2/unite-06",
+    "a1-connecteurs/01-prepositions",
+    "a2-connecteurs/03-opposition"
+  ]
+}
