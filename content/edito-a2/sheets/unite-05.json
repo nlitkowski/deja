@@ -1,0 +1,841 @@
+{
+  "id": "unite-05",
+  "label": "Unité 5",
+  "title": "En route vers le futur !",
+  "icon": "🚀",
+  "summary": {
+    "pl": "Nauka i technologie: czas przyszły prosty (futur simple) i czasowniki nieregularne, si + futur i quand + futur, zaimek on, mówienie o przyszłości, opisywanie wynalazków, zdziwienie i nadzieja.",
+    "fr": "Les sciences et les technologies : le futur simple et ses verbes irréguliers, si + futur et quand + futur, le pronom on, parler du futur, décrire une invention, exprimer sa surprise et un espoir."
+  },
+  "sections": [
+    {
+      "kind": "grammar",
+      "title": "Le futur simple",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": {
+            "pl": "**Futur simple** mówi o **przewidywaniu** albo o **planie** w przyszłości.\nTworzenie: **bezokolicznik + końcówki** -ai, -as, -a, -ons, -ez, -ont. Czasowniki na **-re** tracą końcowe **e**: prendre → je **prendr**ai.",
+            "fr": "Le **futur simple** exprime une **prévision** ou un **projet** dans le futur.\nFormation : **infinitif + terminaisons** -ai, -as, -a, -ons, -ez, -ont. Les infinitifs en **-e** perdent le **e** : prendre → je **prendr**ai."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "habiter",
+            "écrire"
+          ],
+          "rows": [
+            [
+              "je / j'",
+              "habiter**ai**",
+              "écrir**ai**"
+            ],
+            [
+              "tu",
+              "habiter**as**",
+              "écrir**as**"
+            ],
+            [
+              "il / elle / on",
+              "habiter**a**",
+              "écrir**a**"
+            ],
+            [
+              "nous",
+              "habiter**ons**",
+              "écrir**ons**"
+            ],
+            [
+              "vous",
+              "habiter**ez**",
+              "écrir**ez**"
+            ],
+            [
+              "ils / elles",
+              "habiter**ont**",
+              "écrir**ont**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "pl": "Czasowniki nieregularne: inny temat, te same końcówki",
+            "fr": "Verbes irréguliers : autre radical, mêmes terminaisons"
+          },
+          "head": [
+            "Infinitif",
+            "Futur"
+          ],
+          "rows": [
+            [
+              "avoir",
+              "j'**aur**ai"
+            ],
+            [
+              "être",
+              "je **ser**ai"
+            ],
+            [
+              "faire",
+              "je **fer**ai"
+            ],
+            [
+              "aller",
+              "j'**ir**ai"
+            ],
+            [
+              "voir",
+              "je **verr**ai"
+            ],
+            [
+              "savoir",
+              "je **saur**ai"
+            ],
+            [
+              "devoir",
+              "je **devr**ai"
+            ],
+            [
+              "pouvoir",
+              "je **pourr**ai"
+            ],
+            [
+              "vouloir",
+              "je **voudr**ai"
+            ],
+            [
+              "(de)venir",
+              "je **(de)viendr**ai"
+            ],
+            [
+              "falloir",
+              "il **faudra**"
+            ],
+            [
+              "pleuvoir",
+              "il **pleuvra**"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Dans vingt ans, nous **habiterons** dans une maison autonome.",
+              "pl": "Za dwadzieścia lat będziemy mieszkać w autonomicznym domu."
+            },
+            {
+              "fr": "Demain, je **prendrai** le train de huit heures.",
+              "pl": "Jutro pojadę pociągiem o ósmej."
+            },
+            {
+              "fr": "Un jour, il y **aura** des robots dans toutes les cuisines.",
+              "pl": "Pewnego dnia w każdej kuchni będą roboty."
+            },
+            {
+              "fr": "Il **faudra** partir tôt : il **pleuvra** l'après-midi.",
+              "pl": "Trzeba będzie wyjść wcześnie: po południu będzie padać."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "Futur proche z A1 (je **vais prendre**) mówi o czymś bliskim i pewnym; futur simple (je **prendrai**) częściej o prognozach i planach dalej w czasie. W mowie oba są często wymienne.",
+            "fr": "Le futur proche (je **vais prendre**) : un futur proche et sûr ; le futur simple (je **prendrai**) : plutôt des prévisions et des projets. À l'oral, on peut souvent utiliser les deux."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "La condition et le futur : si et quand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Structure",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "**si + présent → présent** (Unité 3)",
+              "Si on a faim, on mange."
+            ],
+            [
+              "**si + présent → impératif** (Unité 3)",
+              "Si tu as froid, ferme la fenêtre !"
+            ],
+            [
+              "**si + présent → futur simple**",
+              "S'il fait beau demain, on **mangera** dans le jardin."
+            ],
+            [
+              "**quand + futur → futur**",
+              "Quand tu **arriveras**, je **préparerai** le dîner."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "text": {
+            "pl": "**si** = warunek, który może się spełnić albo nie. **quand** = coś, co na pewno nastąpi w przyszłości.",
+            "fr": "**si** = une condition possible. **quand** = une action **certaine** dans le futur."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Si tu **viens** samedi, nous **irons** au salon des innovations.",
+              "pl": "Jeśli przyjdziesz w sobotę, pójdziemy na targi innowacji."
+            },
+            {
+              "fr": "Si mon ordinateur **tombe** en panne, je **prendrai** le tien.",
+              "pl": "Jeśli mój komputer się zepsuje, wezmę twój."
+            },
+            {
+              "fr": "Quand nous **serons** à Paris, nous te **téléphonerons**.",
+              "pl": "Kiedy będziemy w Paryżu, zadzwonimy do ciebie."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "Po **si** nigdy nie ma czasu przyszłego, choć po polsku jest: jeśli **przyjdziesz** → si tu **viens**.\nPo **quand** o przyszłości jest **futur**, inaczej niż po si: kiedy **przyjdziesz** → quand tu **viendras**.",
+            "fr": "Après **si**, jamais de futur : si tu **viens**…\nAprès **quand**, pour parler du futur, on met le **futur** : quand tu **viendras**…"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": "Le pronom on",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "on =",
+            "Exemple",
+            "="
+          ],
+          "rows": [
+            [
+              "**quelqu'un**",
+              "**On** a volé mon vélo.",
+              "Quelqu'un a volé mon vélo."
+            ],
+            [
+              "**les gens**",
+              "En France, **on** dîne assez tard.",
+              "En France, les gens dînent assez tard."
+            ],
+            [
+              "**nous**",
+              "**On** va au cinéma ce soir ?",
+              "Nous allons au cinéma ce soir ?"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "text": {
+            "pl": "Po **on** czasownik zawsze stoi w **3. osobie liczby pojedynczej**, także gdy on = my: on **va**, on **a**, on **mange**.\nW mowie on = nous jest bardzo częste; w piśmie formalnym lepiej nous.",
+            "fr": "Après **on**, le verbe est toujours à la **3e personne du singulier**, même quand on = nous : on **va**, on **a**, on **mange**.\nÀ l'oral, on = nous est très fréquent ; à l'écrit soutenu, on préfère nous."
+          }
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "Gdy on = nous, w passé composé z être imiesłów może się uzgadniać: on est **allés** (my, mężczyźni), on est **allées** (my, kobiety). Forma on est **allé** też jest poprawna.",
+            "fr": "Quand on = nous, le participe avec être peut s'accorder : on est **allés**, on est **allées**. On est **allé** est aussi correct."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "Les sciences et les techniques",
+      "blocks": [
+        {
+          "type": "words",
+          "title": {
+            "pl": "Postęp",
+            "fr": "Le progrès"
+          },
+          "items": [
+            {
+              "fr": "le chercheur, la chercheuse",
+              "pl": "badacz / badaczka, naukowiec",
+              "def": "une personne qui travaille dans la science"
+            },
+            {
+              "fr": "la découverte",
+              "pl": "odkrycie",
+              "def": "une chose qu'on trouve pour la première fois"
+            },
+            {
+              "fr": "l'énergie solaire (f.)",
+              "pl": "energia słoneczna",
+              "def": "l'énergie du soleil"
+            },
+            {
+              "fr": "l'évolution (f.)",
+              "pl": "rozwój, ewolucja",
+              "def": "un changement lent, petit à petit"
+            },
+            {
+              "fr": "fabriquer",
+              "pl": "wytwarzać, produkować",
+              "def": "faire un objet"
+            },
+            {
+              "fr": "l'innovation (f.)",
+              "pl": "innowacja",
+              "def": "une idée ou une technique nouvelle"
+            },
+            {
+              "fr": "inventer",
+              "pl": "wynaleźć",
+              "def": "créer une chose qui n'existe pas encore"
+            },
+            {
+              "fr": "l'inventeur, l'inventrice",
+              "pl": "wynalazca, wynalazczyni",
+              "def": "la personne qui invente"
+            },
+            {
+              "fr": "l'invention (f.)",
+              "pl": "wynalazek",
+              "def": "la chose inventée"
+            },
+            {
+              "fr": "la nouveauté",
+              "pl": "nowość",
+              "def": "une chose nouvelle"
+            },
+            {
+              "fr": "la technologie",
+              "pl": "technologia",
+              "def": "les techniques modernes"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Maszyny",
+            "fr": "Les machines"
+          },
+          "items": [
+            {
+              "fr": "l'appareil (m.)",
+              "pl": "urządzenie",
+              "def": "une machine, un objet technique"
+            },
+            {
+              "fr": "le moteur",
+              "pl": "silnik",
+              "def": "la partie qui fait avancer une machine"
+            },
+            {
+              "fr": "la navette",
+              "pl": "wahadłowiec; bus wahadłowy",
+              "def": "un véhicule qui fait toujours le même trajet ; la navette spatiale"
+            },
+            {
+              "fr": "le robot",
+              "pl": "robot",
+              "def": "une machine qui fait un travail à la place d'une personne"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Działanie przedmiotów",
+            "fr": "Le fonctionnement des objets"
+          },
+          "items": [
+            {
+              "fr": "être / tomber en panne",
+              "pl": "być zepsutym / zepsuć się",
+              "def": "ne plus fonctionner"
+            },
+            {
+              "fr": "fonctionner = marcher bien / mal",
+              "pl": "działać dobrze / źle",
+              "def": "faire son travail, pour une machine"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Cechy przedmiotów",
+            "fr": "Les caractéristiques des objets"
+          },
+          "items": [
+            {
+              "fr": "automatique",
+              "pl": "automatyczny",
+              "def": "qui marche sans qu'on fasse rien"
+            },
+            {
+              "fr": "autonome",
+              "pl": "autonomiczny",
+              "def": "qui fonctionne tout seul"
+            },
+            {
+              "fr": "électrique",
+              "pl": "elektryczny",
+              "def": "qui marche avec l'électricité"
+            },
+            {
+              "fr": "futuriste",
+              "pl": "futurystyczny",
+              "def": "qui ressemble à l'avenir"
+            },
+            {
+              "fr": "indispensable",
+              "pl": "niezbędny",
+              "def": "absolument nécessaire"
+            },
+            {
+              "fr": "pratique",
+              "pl": "praktyczny",
+              "def": "facile à utiliser, utile"
+            },
+            {
+              "fr": "robotisé(e)",
+              "pl": "zrobotyzowany",
+              "def": "fait par des robots"
+            },
+            {
+              "fr": "utile ≠ inutile",
+              "pl": "przydatny ≠ bezużyteczny",
+              "def": "qui sert à quelque chose ≠ qui ne sert à rien"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Innowacje technologiczne… i wyobrażone",
+            "fr": "Les innovations technologiques… et imaginaires"
+          },
+          "items": [
+            {
+              "fr": "le GPS",
+              "pl": "GPS, nawigacja",
+              "def": "il indique la route"
+            },
+            {
+              "fr": "l'hologramme (m.)",
+              "pl": "hologram",
+              "def": "une image en 3D qui semble réelle"
+            },
+            {
+              "fr": "l'imprimante 3D (f.)",
+              "pl": "drukarka 3D",
+              "def": "une machine qui fabrique de petits objets"
+            },
+            {
+              "fr": "l'intelligence artificielle (f.)",
+              "pl": "sztuczna inteligencja",
+              "def": "la technologie qui fait « penser » les machines"
+            },
+            {
+              "fr": "le logiciel",
+              "pl": "oprogramowanie, program",
+              "def": "un programme d'ordinateur"
+            },
+            {
+              "fr": "la reconnaissance faciale",
+              "pl": "rozpoznawanie twarzy",
+              "def": "l'appareil reconnaît votre visage"
+            },
+            {
+              "fr": "la tablette",
+              "pl": "tablet",
+              "def": "un petit ordinateur avec un écran tactile"
+            },
+            {
+              "fr": "la soucoupe volante",
+              "pl": "latający spodek",
+              "def": "une machine imaginaire venue de l'espace"
+            },
+            {
+              "fr": "la téléportation",
+              "pl": "teleportacja",
+              "def": "aller d'un lieu à un autre en un instant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "Les technologies de la communication",
+      "blocks": [
+        {
+          "type": "words",
+          "title": {
+            "pl": "Telefon",
+            "fr": "Le téléphone"
+          },
+          "items": [
+            {
+              "fr": "l'appel (m.)",
+              "pl": "połączenie, telefon",
+              "def": "quand on téléphone à quelqu'un"
+            },
+            {
+              "fr": "la batterie",
+              "pl": "bateria",
+              "def": "l'énergie du téléphone"
+            },
+            {
+              "fr": "le selfie",
+              "pl": "selfie",
+              "def": "une photo de soi avec son téléphone"
+            },
+            {
+              "fr": "le smartphone",
+              "pl": "smartfon",
+              "def": "un téléphone avec Internet et des applications"
+            },
+            {
+              "fr": "le SMS = le texto",
+              "pl": "SMS",
+              "def": "un message court envoyé par téléphone"
+            },
+            {
+              "fr": "le téléphone fixe",
+              "pl": "telefon stacjonarny",
+              "def": "le téléphone de la maison"
+            },
+            {
+              "fr": "le téléphone portable",
+              "pl": "telefon komórkowy",
+              "def": "le téléphone qu'on a toujours avec soi"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "pl": "We Francji mówi się **téléphone portable** albo **portable**; w Szwajcarii **un natel**, w Belgii **un gsm**, w Quebecu **un cellulaire** albo **un cell**.",
+            "fr": "En France, on dit **téléphone portable** ou **portable** ; en Suisse, **un natel** ; en Belgique, **un gsm** ; au Québec, **un cellulaire** ou **un cell**."
+          }
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Dzwonić",
+            "fr": "Téléphoner"
+          },
+          "items": [
+            {
+              "fr": "contacter quelqu'un",
+              "pl": "skontaktować się z kimś",
+              "def": "appeler ou écrire à quelqu'un"
+            },
+            {
+              "fr": "décrocher ≠ raccrocher",
+              "pl": "odebrać ≠ rozłączyć się",
+              "def": "commencer ≠ finir un appel"
+            },
+            {
+              "fr": "éteindre ≠ allumer",
+              "pl": "wyłączyć ≠ włączyć",
+              "def": "arrêter ≠ mettre en marche"
+            },
+            {
+              "fr": "être joignable",
+              "pl": "być osiągalnym",
+              "def": "on peut vous appeler"
+            },
+            {
+              "fr": "répondre au téléphone",
+              "pl": "odebrać telefon",
+              "def": "décrocher et parler"
+            },
+            {
+              "fr": "téléphoner à quelqu'un = appeler quelqu'un",
+              "pl": "zadzwonić do kogoś",
+              "def": "faire un appel"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Informatyka",
+            "fr": "L'informatique"
+          },
+          "items": [
+            {
+              "fr": "le clavier",
+              "pl": "klawiatura",
+              "def": "pour écrire sur l'ordinateur"
+            },
+            {
+              "fr": "la clé USB",
+              "pl": "pendrive",
+              "def": "un petit objet pour garder des documents"
+            },
+            {
+              "fr": "l'écran (m.)",
+              "pl": "ekran",
+              "def": "là où on voit l'image"
+            },
+            {
+              "fr": "l'imprimante (f.)",
+              "pl": "drukarka",
+              "def": "la machine qui imprime"
+            },
+            {
+              "fr": "imprimer",
+              "pl": "drukować",
+              "def": "mettre un document sur papier"
+            },
+            {
+              "fr": "le PC = l'ordinateur",
+              "pl": "komputer",
+              "def": "la machine pour travailler, écrire, jouer"
+            },
+            {
+              "fr": "la souris",
+              "pl": "myszka",
+              "def": "pour déplacer la flèche sur l'écran"
+            }
+          ]
+        },
+        {
+          "type": "words",
+          "title": {
+            "pl": "Internet",
+            "fr": "Internet"
+          },
+          "items": [
+            {
+              "fr": "l'appli(cation) (f.)",
+              "pl": "aplikacja",
+              "def": "un programme sur le téléphone"
+            },
+            {
+              "fr": "se connecter",
+              "pl": "połączyć się, zalogować",
+              "def": "entrer sur Internet ou sur un site"
+            },
+            {
+              "fr": "se désabonner",
+              "pl": "wypisać się",
+              "def": "arrêter de recevoir un service"
+            },
+            {
+              "fr": "en ligne",
+              "pl": "w internecie, online",
+              "def": "sur Internet"
+            },
+            {
+              "fr": "envoyer un courriel",
+              "pl": "wysłać e-mail",
+              "def": "écrire un message par Internet"
+            },
+            {
+              "fr": "faire une visio(conférence)",
+              "pl": "zrobić wideorozmowę",
+              "def": "se parler et se voir par Internet"
+            },
+            {
+              "fr": "le mail = l'e-mail = le courriel",
+              "pl": "e-mail",
+              "def": "un message par Internet"
+            },
+            {
+              "fr": "le réseau social",
+              "pl": "portal społecznościowy",
+              "def": "un site pour partager avec ses amis"
+            },
+            {
+              "fr": "le site Internet",
+              "pl": "strona internetowa",
+              "def": "une page sur Internet"
+            },
+            {
+              "fr": "télécharger un document, une vidéo, une photo",
+              "pl": "pobrać dokument, film, zdjęcie",
+              "def": "copier sur son appareil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "phrases",
+      "title": "Parler du futur, décrire une invention",
+      "blocks": [
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Mówić o przyszłości, wyobrażać sobie przyszłość",
+            "fr": "Parler du futur, imaginer l'avenir"
+          },
+          "items": [
+            {
+              "fr": "Bientôt, il y aura des voitures qui voleront.",
+              "pl": "Wkrótce będą samochody, które będą latać."
+            },
+            {
+              "fr": "Un jour, il y aura des robots dans chaque maison.",
+              "pl": "Pewnego dnia w każdym domu będą roboty."
+            },
+            {
+              "fr": "Dans le futur, on travaillera moins.",
+              "pl": "W przyszłości będzie się mniej pracować."
+            },
+            {
+              "fr": "Ça paraît loin, la vie en 2080 !",
+              "pl": "Życie w 2080 roku wydaje się tak odległe!"
+            },
+            {
+              "fr": "Dans un avenir proche, les tablettes remplaceront les livres.",
+              "pl": "W niedalekiej przyszłości tablety zastąpią książki."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Opisać, do czego służy przedmiot",
+            "fr": "Décrire l'utilité d'un objet"
+          },
+          "items": [
+            {
+              "fr": "Cette application sert à apprendre les langues.",
+              "pl": "Ta aplikacja służy do nauki języków."
+            },
+            {
+              "fr": "Ce robot permet de faire le ménage sans effort.",
+              "pl": "Ten robot pozwala sprzątać bez wysiłku."
+            },
+            {
+              "fr": "C'est très pratique !",
+              "pl": "To bardzo praktyczne!"
+            },
+            {
+              "fr": "Les médecins l'utilisent pour voir l'intérieur du corps.",
+              "pl": "Lekarze używają tego, żeby zobaczyć wnętrze ciała."
+            },
+            {
+              "fr": "C'est une invention très utile pour les personnes âgées.",
+              "pl": "To wynalazek bardzo przydatny dla osób starszych."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Przedstawić wynalazek lub odkrycie",
+            "fr": "Présenter une invention / découverte"
+          },
+          "items": [
+            {
+              "fr": "Cette invention sert à produire de l'électricité.",
+              "pl": "Ten wynalazek służy do wytwarzania prądu."
+            },
+            {
+              "fr": "Cette découverte est révolutionnaire parce qu'elle protège la planète.",
+              "pl": "To odkrycie jest rewolucyjne, bo chroni planetę."
+            },
+            {
+              "fr": "Dans le futur, cette invention permettra de voyager plus vite.",
+              "pl": "W przyszłości ten wynalazek pozwoli podróżować szybciej."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "phrases",
+      "title": "Exprimer sa surprise, exprimer un espoir",
+      "blocks": [
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Wyrazić zdziwienie (c'est pas vrai, quoi, ça alors i sérieux są potoczne)",
+            "fr": "Exprimer sa surprise (c'est pas vrai, quoi, ça alors et sérieux sont familiers)"
+          },
+          "items": [
+            {
+              "fr": "C'est pas possible ! Tu as vendu ta voiture ?",
+              "pl": "Niemożliwe! Sprzedałeś samochód?"
+            },
+            {
+              "fr": "Ah bon ? Tu n'as plus de smartphone ?",
+              "pl": "Naprawdę? Nie masz już smartfona?"
+            },
+            {
+              "fr": "Ça alors ! Un robot qui fait la cuisine !",
+              "pl": "No proszę! Robot, który gotuje!"
+            },
+            {
+              "fr": "C'est pas vrai ! Il a gagné ?",
+              "pl": "Niemożliwe! Wygrał?"
+            },
+            {
+              "fr": "Quoi ? Tu pars demain ?",
+              "pl": "Co? Jutro wyjeżdżasz?"
+            },
+            {
+              "fr": "Sérieux ? Tu as fait ça tout seul ?",
+              "pl": "Serio? Sam to zrobiłeś?"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": {
+            "pl": "„C'est pas possible” i „c'est pas vrai” to formy mówione; w piśmie: ce **n'**est pas possible.",
+            "fr": "« C'est pas possible » et « c'est pas vrai » sont des formes orales ; à l'écrit : ce **n'**est pas possible."
+          }
+        },
+        {
+          "type": "examples",
+          "title": {
+            "pl": "Wyrazić nadzieję",
+            "fr": "Exprimer un espoir"
+          },
+          "items": [
+            {
+              "fr": "On rêve de visiter l'espace un jour.",
+              "pl": "Marzymy o tym, żeby kiedyś polecieć w kosmos."
+            },
+            {
+              "fr": "J'espère que notre équipe gagnera.",
+              "pl": "Mam nadzieję, że nasza drużyna wygra."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": {
+            "pl": "Po **j'espère que** o przyszłości stoi **futur**: j'espère qu'il **viendra**. Po **rêver de** – bezokolicznik.",
+            "fr": "Après **j'espère que**, pour le futur, on met le **futur** : j'espère qu'il **viendra**. Après **rêver de** : l'infinitif."
+          }
+        }
+      ]
+    }
+  ],
+  "practice": [
+    "edito-a2/unite-05",
+    "a1-connecteurs/02-conjunctions",
+    "a2-connecteurs/04-temps"
+  ]
+}

@@ -1,0 +1,2113 @@
+{
+  "id": "unite-05",
+  "title": "Unité 5 · En route vers le futur !",
+  "icon": "🚀",
+  "entries": [
+    {
+      "id": "u05-chercheur",
+      "fr": "le chercheur, la chercheuse",
+      "pl": "badacz / badaczka, naukowiec",
+      "def": "une personne qui travaille dans la science pour découvrir des choses nouvelles",
+      "examples": [
+        {
+          "fr": "Ma cousine est chercheuse : elle étudie les plantes.",
+          "pl": "Moja kuzynka jest badaczką: bada rośliny."
+        }
+      ],
+      "tip": {
+        "pl": "chercheur → chercheuse; od czasownika chercher (szukać)",
+        "fr": "chercheur → chercheuse ; vient du verbe chercher"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-decouverte",
+      "fr": "la découverte",
+      "pl": "odkrycie",
+      "def": "une chose qu'on trouve ou qu'on comprend pour la première fois",
+      "examples": [
+        {
+          "fr": "Cette découverte est très importante pour la planète.",
+          "pl": "To odkrycie jest bardzo ważne dla planety."
+        }
+      ],
+      "tip": {
+        "pl": "faire une découverte = dokonać odkrycia; czasownik: découvrir",
+        "fr": "faire une découverte ; le verbe : découvrir"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-inventer",
+      "fr": "inventer, l'inventeur / l'inventrice, l'invention",
+      "pl": "wynaleźć, wynalazca / wynalazczyni, wynalazek",
+      "def": "créer une chose qui n'existe pas encore",
+      "examples": [
+        {
+          "fr": "Qui a inventé le téléphone ?",
+          "pl": "Kto wynalazł telefon?"
+        }
+      ],
+      "tip": {
+        "pl": "inventeur → inventrice (jak acteur → actrice)",
+        "fr": "inventeur → inventrice (comme acteur → actrice)"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-innovation",
+      "fr": "l'innovation (f.)",
+      "pl": "innowacja",
+      "def": "une idée, une technique ou un objet nouveau",
+      "examples": [
+        {
+          "fr": "Le salon présente les innovations de l'année.",
+          "pl": "Targi prezentują innowacje roku."
+        }
+      ],
+      "tip": {
+        "pl": "l'innovation = coś nowego, co zmienia sposób działania; la nouveauté = po prostu nowość",
+        "fr": "l'innovation change notre façon de faire ; la nouveauté est simplement nouvelle"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-energie-solaire",
+      "fr": "l'énergie solaire (f.)",
+      "pl": "energia słoneczna",
+      "def": "l'énergie qui vient du soleil",
+      "examples": [
+        {
+          "fr": "Notre maison fonctionne à l'énergie solaire.",
+          "pl": "Nasz dom działa na energię słoneczną."
+        }
+      ],
+      "tip": {
+        "pl": "solaire = słoneczny (od soleil)",
+        "fr": "solaire = qui vient du soleil"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-appareil",
+      "fr": "un appareil",
+      "pl": "urządzenie",
+      "def": "une machine ou un objet technique",
+      "examples": [
+        {
+          "fr": "Cet appareil prépare le café et le thé.",
+          "pl": "To urządzenie przygotowuje kawę i herbatę."
+        }
+      ],
+      "tip": {
+        "pl": "rodzaj męski: un appareil; l'appareil photo = aparat fotograficzny",
+        "fr": "masculin : un appareil ; l'appareil photo"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-navette",
+      "fr": "une navette",
+      "pl": "wahadłowiec; bus wahadłowy",
+      "def": "un véhicule qui fait toujours le même trajet, ou qui va dans l'espace (la navette spatiale)",
+      "examples": [
+        {
+          "fr": "Une navette va de l'aéroport au centre-ville.",
+          "pl": "Bus wahadłowy kursuje z lotniska do centrum."
+        }
+      ],
+      "tip": {
+        "pl": "la navette spatiale = wahadłowiec kosmiczny",
+        "fr": "la navette spatiale va dans l'espace"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-panne",
+      "fr": "être / tomber en panne",
+      "pl": "być zepsutym / zepsuć się",
+      "def": "ne plus fonctionner (pour une machine)",
+      "examples": [
+        {
+          "fr": "Ma voiture est tombée en panne près de Lyon.",
+          "pl": "Mój samochód zepsuł się pod Lyonem."
+        }
+      ],
+      "tip": {
+        "pl": "tomber en panne w passé composé z être: il est tombé en panne",
+        "fr": "tomber en panne se conjugue avec être : il est tombé en panne"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-fonctionner",
+      "fr": "fonctionner = marcher (bien / mal)",
+      "pl": "działać (dobrze / źle)",
+      "def": "faire son travail, pour une machine",
+      "examples": [
+        {
+          "fr": "Mon vieux téléphone marche encore bien.",
+          "pl": "Mój stary telefon wciąż dobrze działa."
+        }
+      ],
+      "tip": {
+        "pl": "o urządzeniach marcher = fonctionner (nie tylko „chodzić”)",
+        "fr": "pour une machine, marcher = fonctionner"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-utile",
+      "fr": "utile ≠ inutile",
+      "pl": "przydatny ≠ bezużyteczny",
+      "def": "qui sert à quelque chose ≠ qui ne sert à rien",
+      "examples": [
+        {
+          "fr": "Une tablette est très utile pour les étudiants.",
+          "pl": "Tablet jest bardzo przydatny dla studentów."
+        }
+      ],
+      "tip": {
+        "pl": "utile i inutile mają tę samą formę w rodzaju męskim i żeńskim",
+        "fr": "utile et inutile sont les mêmes au masculin et au féminin"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-indispensable",
+      "fr": "indispensable",
+      "pl": "niezbędny",
+      "def": "absolument nécessaire : on ne peut pas faire sans",
+      "examples": [
+        {
+          "fr": "Pour moi, le téléphone portable est indispensable.",
+          "pl": "Dla mnie telefon komórkowy jest niezbędny."
+        }
+      ],
+      "tip": {
+        "pl": "ta sama forma dla obu rodzajów; liczba mnoga: indispensables",
+        "fr": "même forme au masculin et au féminin ; pluriel : indispensables"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-autonome",
+      "fr": "autonome",
+      "pl": "autonomiczny, samodzielny",
+      "def": "qui fonctionne tout seul, sans personne",
+      "examples": [
+        {
+          "fr": "Dans le futur, les voitures seront autonomes.",
+          "pl": "W przyszłości samochody będą autonomiczne."
+        }
+      ],
+      "tip": {
+        "pl": "une voiture autonome = samochód bez kierowcy",
+        "fr": "une voiture autonome roule sans conducteur"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-imprimante-3d",
+      "fr": "une imprimante 3D",
+      "pl": "drukarka 3D",
+      "def": "une machine qui fabrique de petits objets couche par couche",
+      "examples": [
+        {
+          "fr": "Avec une imprimante 3D, on fabrique des jouets.",
+          "pl": "Drukarką 3D robi się zabawki."
+        }
+      ],
+      "tip": {
+        "pl": "rodzaj żeński: une imprimante; czasownik imprimer = drukować",
+        "fr": "féminin : une imprimante ; le verbe : imprimer"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-intelligence-artificielle",
+      "fr": "l'intelligence artificielle (f.)",
+      "pl": "sztuczna inteligencja",
+      "def": "la technologie qui permet aux machines d'apprendre et de « penser »",
+      "examples": [
+        {
+          "fr": "L'intelligence artificielle peut écrire des textes.",
+          "pl": "Sztuczna inteligencja potrafi pisać teksty."
+        }
+      ],
+      "tip": {
+        "pl": "skrót: l'IA (po polsku SI albo AI)",
+        "fr": "on dit aussi l'IA"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-batterie",
+      "fr": "la batterie",
+      "pl": "bateria (telefonu, komputera)",
+      "def": "ce qui donne l'énergie à un téléphone ou à un ordinateur",
+      "examples": [
+        {
+          "fr": "Je n'ai plus de batterie, mon téléphone va s'éteindre.",
+          "pl": "Mam rozładowaną baterię, telefon zaraz się wyłączy."
+        }
+      ],
+      "tip": {
+        "pl": "ne plus avoir de batterie = mieć rozładowaną baterię",
+        "fr": "ne plus avoir de batterie : le téléphone va s'éteindre"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-decrocher",
+      "fr": "décrocher ≠ raccrocher",
+      "pl": "odebrać ≠ rozłączyć się (telefon)",
+      "def": "commencer un appel en répondant ≠ finir un appel",
+      "examples": [
+        {
+          "fr": "Elle a raccroché sans dire au revoir.",
+          "pl": "Rozłączyła się bez pożegnania."
+        }
+      ],
+      "tip": {
+        "pl": "raccrocher au nez de quelqu'un = rzucić komuś słuchawką",
+        "fr": "raccrocher au nez de quelqu'un : finir l'appel brusquement"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-joignable",
+      "fr": "être joignable",
+      "pl": "być osiągalnym, dostępnym (pod telefonem)",
+      "def": "on peut vous appeler ou vous contacter",
+      "examples": [
+        {
+          "fr": "Je suis joignable sur mon portable toute la journée.",
+          "pl": "Jestem dostępny pod komórką przez cały dzień."
+        }
+      ],
+      "tip": {
+        "pl": "od joindre = skontaktować się; ta sama forma dla obu rodzajów",
+        "fr": "vient de joindre (contacter) ; même forme au masculin et au féminin"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-telecharger",
+      "fr": "télécharger",
+      "pl": "pobrać, ściągnąć (z internetu)",
+      "def": "copier un document, une vidéo ou une application sur son appareil",
+      "examples": [
+        {
+          "fr": "J'ai téléchargé une application pour apprendre le français.",
+          "pl": "Pobrałem aplikację do nauki francuskiego."
+        }
+      ],
+      "tip": {
+        "pl": "télécharger un document / une vidéo / une photo / une application",
+        "fr": "télécharger un document, une vidéo, une photo, une application"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-se-desabonner",
+      "fr": "se désabonner",
+      "pl": "wypisać się, anulować subskrypcję",
+      "def": "arrêter de recevoir un service ou des messages",
+      "examples": [
+        {
+          "fr": "Je me suis désabonnée de ce site : je recevais trop de mails.",
+          "pl": "Wypisałam się z tej strony: dostawałam za dużo maili."
+        }
+      ],
+      "tip": {
+        "pl": "czasownik zwrotny: passé composé z être (je me suis désabonné·e)",
+        "fr": "verbe pronominal : passé composé avec être"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-courriel",
+      "fr": "le mail = l'e-mail = le courriel",
+      "pl": "e-mail",
+      "def": "un message envoyé par Internet",
+      "examples": [
+        {
+          "fr": "Envoie-moi un courriel avec l'adresse du salon.",
+          "pl": "Wyślij mi maila z adresem targów."
+        }
+      ],
+      "tip": {
+        "pl": "courriel to słowo francuskie, częste w Quebecu i w tekstach oficjalnych",
+        "fr": "courriel est le mot français, fréquent au Québec et dans les textes officiels"
+      },
+      "tags": [
+        "vocabulaire"
+      ]
+    },
+    {
+      "id": "u05-futur-simple",
+      "fr": "le futur simple : infinitif + -ai, -as, -a, -ons, -ez, -ont",
+      "pl": "czas przyszły prosty (futur simple)",
+      "def": "pour parler d'une prévision ou d'un projet dans le futur",
+      "examples": [
+        {
+          "fr": "Dans vingt ans, nous habiterons dans une maison autonome.",
+          "pl": "Za dwadzieścia lat będziemy mieszkać w autonomicznym domu."
+        },
+        {
+          "fr": "Demain, je prendrai le train de huit heures.",
+          "pl": "Jutro pojadę pociągiem o ósmej."
+        }
+      ],
+      "tip": {
+        "pl": "końcówki dodajemy do bezokolicznika; czasowniki na -re tracą e: prendre → je prendrai",
+        "fr": "on ajoute la terminaison à l'infinitif ; les verbes en -re perdent le e : prendre → je prendrai"
+      },
+      "confusables": [
+        "u05-futur-irreguliers",
+        "edito-a1/u05-futur-proche"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u05-futur-irreguliers",
+      "fr": "le futur simple : verbes irréguliers (j'aurai, je serai, j'irai…)",
+      "pl": "futur simple: czasowniki nieregularne",
+      "def": "certains verbes changent de radical au futur, mais gardent les mêmes terminaisons",
+      "examples": [
+        {
+          "fr": "Quand nous serons à Nice, nous irons à la plage.",
+          "pl": "Kiedy będziemy w Nicei, pójdziemy na plażę."
+        },
+        {
+          "fr": "Il faudra partir tôt, il pleuvra l'après-midi.",
+          "pl": "Trzeba będzie wyjść wcześnie, po południu będzie padać."
+        }
+      ],
+      "tip": {
+        "pl": "avoir → aur-, être → ser-, faire → fer-, aller → ir-, voir → verr-, savoir → saur-, devoir → devr-, pouvoir → pourr-, vouloir → voudr-, (de)venir → (de)viendr-; il faudra, il pleuvra",
+        "fr": "avoir → aur-, être → ser-, faire → fer-, aller → ir-, voir → verr-, savoir → saur-, devoir → devr-, pouvoir → pourr-, vouloir → voudr-, (de)venir → (de)viendr- ; il faudra, il pleuvra"
+      },
+      "confusables": [
+        "u05-futur-simple"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u05-si-futur-simple",
+      "fr": "si + présent → futur simple",
+      "pl": "jeśli + czas teraźniejszy → czas przyszły",
+      "def": "une condition possible et sa conséquence dans le futur",
+      "examples": [
+        {
+          "fr": "Si tu viens samedi, nous irons au salon des innovations.",
+          "pl": "Jeśli przyjdziesz w sobotę, pójdziemy na targi innowacji."
+        },
+        {
+          "fr": "S'il fait beau demain, on mangera dans le jardin.",
+          "pl": "Jeśli jutro będzie ładnie, zjemy w ogrodzie."
+        }
+      ],
+      "tip": {
+        "pl": "po si czas teraźniejszy, w drugiej części futur simple: jeśli będzie ładnie → s'il fait beau, on ira…; po si nigdy nie ma futur",
+        "fr": "après si, le présent ; dans l'autre partie, le futur simple : s'il fait beau, on ira… ; jamais de futur après si"
+      },
+      "confusables": [
+        "u03-si-present",
+        "u03-si-imperatif",
+        "u05-quand-futur"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u05-quand-futur",
+      "fr": "quand + futur → futur",
+      "pl": "kiedy + czas przyszły → czas przyszły",
+      "def": "pour une action certaine dans le futur",
+      "examples": [
+        {
+          "fr": "Quand tu arriveras, je préparerai le dîner.",
+          "pl": "Kiedy przyjedziesz, przygotuję kolację."
+        },
+        {
+          "fr": "Quand nous serons à Paris, nous te téléphonerons.",
+          "pl": "Kiedy będziemy w Paryżu, zadzwonimy do ciebie."
+        }
+      ],
+      "tip": {
+        "pl": "inaczej niż po si: po quand o przyszłości stoi futur simple (kiedy przyjdziesz → quand tu viendras)",
+        "fr": "contrairement à si, après quand on met le futur pour parler du futur : quand tu viendras…"
+      },
+      "confusables": [
+        "u05-si-futur-simple",
+        "a1-connecteurs/conj-quand"
+      ],
+      "tags": [
+        "grammaire"
+      ]
+    },
+    {
+      "id": "u05-pronom-on",
+      "fr": "le pronom on (= quelqu'un, les gens, nous)",
+      "pl": "zaimek on (= ktoś, ludzie, my)",
+      "def": "un pronom sujet qui peut remplacer quelqu'un, les gens ou nous",
+      "examples": [
+        {
+          "fr": "On a volé mon vélo devant la gare.",
+          "pl": "Ktoś ukradł mi rower przed dworcem."
+        },
+        {
+          "fr": "En France, on dîne assez tard.",
+          "pl": "We Francji je się kolację dość późno."
+        },
+        {
+          "fr": "On va au cinéma ce soir ?",
+          "pl": "Idziemy dziś wieczorem do kina?"
+        }
+      ],
+      "tip": {
+        "pl": "czasownik po on zawsze w 3. osobie liczby pojedynczej: on va, on a, on mange (także gdy on = my)",
+        "fr": "le verbe est toujours à la 3e personne du singulier : on va, on a, on mange (même quand on = nous)"
+      },
+      "tags": [
+        "grammaire"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u05-chercheur-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-chercheur"
+      ],
+      "data": {
+        "sentence": "Les ___ de cette université ont inventé un nouveau robot.",
+        "answers": [
+          "chercheurs"
+        ],
+        "pl": "Naukowcy z tego uniwersytetu wynaleźli nowego robota.",
+        "clue": "(personnes qui travaillent dans la science)"
+      }
+    },
+    {
+      "id": "u05-chercheur-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-chercheur"
+      ],
+      "data": {
+        "pl": "badacz, naukowiec",
+        "answers": [
+          "le chercheur",
+          "un chercheur"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-chercheur-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-chercheur"
+      ],
+      "data": {
+        "sentence": "Ma sœur est ___ : elle travaille sur l'énergie solaire.",
+        "answers": [
+          "chercheuse"
+        ],
+        "pl": "Moja siostra jest badaczką: pracuje nad energią słoneczną.",
+        "clue": "(elle travaille dans la science)"
+      }
+    },
+    {
+      "id": "u05-decouverte-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-decouverte"
+      ],
+      "data": {
+        "sentence": "Ce chercheur a fait une grande ___ : une plante qu'on ne connaissait pas.",
+        "answers": [
+          "découverte"
+        ],
+        "pl": "Ten badacz dokonał wielkiego odkrycia: rośliny, której nie znano.",
+        "clue": "(il a trouvé quelque chose de nouveau)"
+      }
+    },
+    {
+      "id": "u05-decouverte-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-decouverte"
+      ],
+      "data": {
+        "pl": "odkrycie",
+        "answers": [
+          "la découverte",
+          "une découverte"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-decouverte-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-decouverte"
+      ],
+      "data": {
+        "sentence": "Le musée présente les ___ des chercheurs de la ville.",
+        "answers": [
+          "découvertes"
+        ],
+        "pl": "Muzeum prezentuje odkrycia naukowców z miasta.",
+        "clue": "(les choses nouvelles qu'ils ont trouvées)"
+      }
+    },
+    {
+      "id": "u05-inventer-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-inventer"
+      ],
+      "data": {
+        "sentence": "Mon grand-père a ___ une machine pour couper le pain.",
+        "answers": [
+          "inventé"
+        ],
+        "pl": "Mój dziadek wynalazł maszynę do krojenia chleba.",
+        "clue": "(il a créé une machine qui n'existait pas)"
+      }
+    },
+    {
+      "id": "u05-inventer-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-inventer"
+      ],
+      "data": {
+        "pl": "wynalazek",
+        "answers": [
+          "l'invention",
+          "une invention"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-inventer-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-inventer"
+      ],
+      "data": {
+        "sentence": "L'___ de ce robot est une jeune femme de vingt-cinq ans.",
+        "answers": [
+          "inventrice"
+        ],
+        "pl": "Wynalazczynią tego robota jest młoda, dwudziestopięcioletnia kobieta.",
+        "clue": "(la personne qui a créé ce robot)"
+      }
+    },
+    {
+      "id": "u05-innovation-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-innovation"
+      ],
+      "data": {
+        "sentence": "Au salon de la technologie, on peut voir les dernières ___.",
+        "answers": [
+          "innovations",
+          "nouveautés"
+        ],
+        "pl": "Na targach technologii można zobaczyć najnowsze innowacje.",
+        "clue": "(les idées et les techniques nouvelles)"
+      }
+    },
+    {
+      "id": "u05-innovation-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-innovation"
+      ],
+      "data": {
+        "pl": "innowacja",
+        "answers": [
+          "l'innovation",
+          "une innovation"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-innovation-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-innovation"
+      ],
+      "data": {
+        "sentence": "La voiture autonome est une ___ qui va changer nos villes.",
+        "answers": [
+          "innovation",
+          "invention"
+        ],
+        "pl": "Samochód autonomiczny to innowacja, która zmieni nasze miasta.",
+        "clue": "(une technique nouvelle)"
+      }
+    },
+    {
+      "id": "u05-energie-solaire-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-energie-solaire"
+      ],
+      "data": {
+        "sentence": "Ce bateau fonctionne à l'énergie ___ : il utilise seulement le soleil.",
+        "answers": [
+          "solaire"
+        ],
+        "pl": "Ta łódź działa na energię słoneczną: wykorzystuje tylko słońce."
+      }
+    },
+    {
+      "id": "u05-energie-solaire-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-energie-solaire"
+      ],
+      "data": {
+        "pl": "energia słoneczna",
+        "answers": [
+          "l'énergie solaire"
+        ]
+      }
+    },
+    {
+      "id": "u05-energie-solaire-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-energie-solaire"
+      ],
+      "data": {
+        "sentence": "Avec l'___ solaire, nous payons moins d'électricité.",
+        "answers": [
+          "énergie"
+        ],
+        "pl": "Dzięki energii słonecznej płacimy mniej za prąd."
+      }
+    },
+    {
+      "id": "u05-appareil-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-appareil"
+      ],
+      "data": {
+        "sentence": "Le téléphone, l'ordinateur et la tablette sont des ___ très pratiques.",
+        "answers": [
+          "appareils"
+        ],
+        "pl": "Telefon, komputer i tablet to bardzo praktyczne urządzenia.",
+        "clue": "(des machines, des objets techniques)"
+      }
+    },
+    {
+      "id": "u05-appareil-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-appareil"
+      ],
+      "data": {
+        "pl": "urządzenie",
+        "answers": [
+          "l'appareil",
+          "un appareil"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-appareil-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-appareil"
+      ],
+      "data": {
+        "sentence": "Cet ___ ne fonctionne plus, il faut le réparer.",
+        "answers": [
+          "appareil"
+        ],
+        "pl": "To urządzenie już nie działa, trzeba je naprawić.",
+        "clue": "(une machine)"
+      }
+    },
+    {
+      "id": "u05-navette-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-navette"
+      ],
+      "data": {
+        "sentence": "Pour aller de la gare à l'aéroport, prenez la ___ gratuite.",
+        "answers": [
+          "navette"
+        ],
+        "pl": "Żeby dojechać z dworca na lotnisko, wsiądźcie do bezpłatnego busa wahadłowego.",
+        "clue": "(un petit bus qui fait toujours le même trajet)"
+      }
+    },
+    {
+      "id": "u05-navette-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-navette"
+      ],
+      "data": {
+        "pl": "wahadłowiec kosmiczny",
+        "answers": [
+          "la navette spatiale",
+          "une navette spatiale"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-navette-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-navette"
+      ],
+      "data": {
+        "sentence": "Un jour, des ___ spatiales iront sur Mars tous les mois.",
+        "answers": [
+          "navettes"
+        ],
+        "pl": "Pewnego dnia wahadłowce kosmiczne będą latać na Marsa co miesiąc."
+      }
+    },
+    {
+      "id": "u05-panne-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-panne"
+      ],
+      "data": {
+        "sentence": "Je ne peux pas imprimer : l'imprimante est en ___.",
+        "answers": [
+          "panne"
+        ],
+        "pl": "Nie mogę drukować: drukarka jest zepsuta."
+      }
+    },
+    {
+      "id": "u05-panne-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-panne"
+      ],
+      "data": {
+        "pl": "mój komputer się zepsuł",
+        "answers": [
+          "mon ordinateur est tombé en panne",
+          "mon ordinateur est en panne",
+          "mon PC est tombé en panne",
+          "mon PC est en panne",
+          "mon ordinateur ne marche plus",
+          "mon ordinateur ne fonctionne plus"
+        ]
+      }
+    },
+    {
+      "id": "u05-panne-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-panne"
+      ],
+      "data": {
+        "sentence": "Hier, l'ascenseur est ___ en panne et j'ai pris l'escalier.",
+        "answers": [
+          "tombé"
+        ],
+        "pl": "Wczoraj winda się zepsuła i poszedłem schodami.",
+        "clue": "(il a arrêté de fonctionner)"
+      }
+    },
+    {
+      "id": "u05-fonctionner-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-fonctionner"
+      ],
+      "data": {
+        "sentence": "Cette machine à café ne ___ plus, elle est en panne.",
+        "answers": [
+          "fonctionne",
+          "marche"
+        ],
+        "pl": "Ten ekspres do kawy już nie działa, jest zepsuty."
+      }
+    },
+    {
+      "id": "u05-fonctionner-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-fonctionner"
+      ],
+      "data": {
+        "pl": "mój telefon dobrze działa",
+        "answers": [
+          "mon téléphone marche bien",
+          "mon téléphone fonctionne bien",
+          "mon portable marche bien",
+          "mon portable fonctionne bien"
+        ]
+      }
+    },
+    {
+      "id": "u05-fonctionner-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-fonctionner"
+      ],
+      "data": {
+        "sentence": "Internet ___ mal aujourd'hui, je ne peux pas regarder la vidéo.",
+        "answers": [
+          "marche",
+          "fonctionne"
+        ],
+        "pl": "Internet dziś źle działa, nie mogę obejrzeć filmu."
+      }
+    },
+    {
+      "id": "u05-utile-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-utile"
+      ],
+      "data": {
+        "sentence": "Cet appareil ne sert à rien, il est complètement ___.",
+        "answers": [
+          "inutile"
+        ],
+        "pl": "To urządzenie do niczego się nie nadaje, jest zupełnie bezużyteczne."
+      }
+    },
+    {
+      "id": "u05-utile-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-utile"
+      ],
+      "data": {
+        "pl": "to bardzo przydatne",
+        "answers": [
+          "c'est très utile",
+          "c'est très pratique"
+        ]
+      }
+    },
+    {
+      "id": "u05-utile-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-utile"
+      ],
+      "data": {
+        "sentence": "Le GPS est très ___ quand on ne connaît pas la ville.",
+        "answers": [
+          "utile",
+          "pratique"
+        ],
+        "pl": "GPS jest bardzo przydatny, kiedy nie zna się miasta."
+      }
+    },
+    {
+      "id": "u05-indispensable-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-indispensable"
+      ],
+      "data": {
+        "sentence": "En voyage, mon téléphone est ___ : je ne peux pas partir sans lui.",
+        "answers": [
+          "indispensable"
+        ],
+        "pl": "W podróży mój telefon jest niezbędny: nie mogę wyjechać bez niego."
+      }
+    },
+    {
+      "id": "u05-indispensable-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-indispensable"
+      ],
+      "data": {
+        "pl": "niezbędny",
+        "answers": [
+          "indispensable"
+        ]
+      }
+    },
+    {
+      "id": "u05-indispensable-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-indispensable"
+      ],
+      "data": {
+        "sentence": "Bientôt, les tablettes seront ___ dans toutes les écoles.",
+        "answers": [
+          "indispensables"
+        ],
+        "pl": "Wkrótce tablety będą niezbędne we wszystkich szkołach.",
+        "clue": "(absolument nécessaires)"
+      }
+    },
+    {
+      "id": "u05-autonome-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-autonome"
+      ],
+      "data": {
+        "sentence": "Cette voiture est ___ : elle roule toute seule.",
+        "answers": [
+          "autonome"
+        ],
+        "pl": "Ten samochód jest autonomiczny: jeździ sam."
+      }
+    },
+    {
+      "id": "u05-autonome-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-autonome"
+      ],
+      "data": {
+        "pl": "autonomiczny samochód",
+        "answers": [
+          "une voiture autonome",
+          "la voiture autonome"
+        ]
+      }
+    },
+    {
+      "id": "u05-autonome-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-autonome"
+      ],
+      "data": {
+        "sentence": "Mon robot est ___ : il fait le ménage tout seul.",
+        "answers": [
+          "autonome"
+        ],
+        "pl": "Mój robot jest autonomiczny: sam sprząta."
+      }
+    },
+    {
+      "id": "u05-imprimante-3d-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-imprimante-3d"
+      ],
+      "data": {
+        "sentence": "Avec cette ___ 3D, je fabrique des tasses et des jouets.",
+        "answers": [
+          "imprimante"
+        ],
+        "pl": "Tą drukarką 3D robię kubki i zabawki."
+      }
+    },
+    {
+      "id": "u05-imprimante-3d-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-imprimante-3d"
+      ],
+      "data": {
+        "pl": "drukarka 3D",
+        "answers": [
+          "l'imprimante 3D",
+          "une imprimante 3D"
+        ],
+        "hint": {
+          "pl": "z rodzajnikiem",
+          "fr": "avec l'article"
+        }
+      }
+    },
+    {
+      "id": "u05-imprimante-3d-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-imprimante-3d"
+      ],
+      "data": {
+        "sentence": "Dans le futur, chaque cuisine aura une ___ 3D pour préparer les repas.",
+        "answers": [
+          "imprimante"
+        ],
+        "pl": "W przyszłości w każdej kuchni będzie drukarka 3D do przygotowywania posiłków."
+      }
+    },
+    {
+      "id": "u05-intelligence-artificielle-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-intelligence-artificielle"
+      ],
+      "data": {
+        "sentence": "Ce logiciel utilise l'intelligence ___ pour traduire les textes.",
+        "answers": [
+          "artificielle"
+        ],
+        "pl": "Ten program wykorzystuje sztuczną inteligencję do tłumaczenia tekstów."
+      }
+    },
+    {
+      "id": "u05-intelligence-artificielle-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-intelligence-artificielle"
+      ],
+      "data": {
+        "pl": "sztuczna inteligencja",
+        "answers": [
+          "l'intelligence artificielle",
+          "l'IA"
+        ]
+      }
+    },
+    {
+      "id": "u05-intelligence-artificielle-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-intelligence-artificielle"
+      ],
+      "data": {
+        "sentence": "Grâce à l'___ artificielle, ce robot comprend ce qu'on lui dit.",
+        "answers": [
+          "intelligence"
+        ],
+        "pl": "Dzięki sztucznej inteligencji ten robot rozumie, co się do niego mówi."
+      }
+    },
+    {
+      "id": "u05-batterie-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-batterie"
+      ],
+      "data": {
+        "sentence": "Mon portable n'a plus de ___, je ne peux pas t'appeler.",
+        "answers": [
+          "batterie"
+        ],
+        "pl": "W moim telefonie padła bateria, nie mogę do ciebie zadzwonić.",
+        "clue": "(l'énergie du téléphone)"
+      }
+    },
+    {
+      "id": "u05-batterie-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-batterie"
+      ],
+      "data": {
+        "pl": "nie mam już baterii",
+        "answers": [
+          "je n'ai plus de batterie"
+        ]
+      }
+    },
+    {
+      "id": "u05-batterie-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-batterie"
+      ],
+      "data": {
+        "sentence": "La ___ de ce smartphone dure deux jours.",
+        "answers": [
+          "batterie"
+        ],
+        "pl": "Bateria tego smartfona wytrzymuje dwa dni."
+      }
+    },
+    {
+      "id": "u05-decrocher-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-decrocher"
+      ],
+      "data": {
+        "sentence": "Le téléphone sonne : tu peux ___, s'il te plaît ?",
+        "answers": [
+          "décrocher",
+          "répondre"
+        ],
+        "pl": "Telefon dzwoni: możesz odebrać?",
+        "clue": "(prendre l'appel)"
+      }
+    },
+    {
+      "id": "u05-decrocher-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-decrocher"
+      ],
+      "data": {
+        "pl": "odbierz telefon",
+        "answers": [
+          "décroche",
+          "décroche le téléphone",
+          "réponds au téléphone"
+        ],
+        "hint": {
+          "pl": "forma tu",
+          "fr": "avec tu"
+        }
+      }
+    },
+    {
+      "id": "u05-decrocher-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-decrocher"
+      ],
+      "data": {
+        "sentence": "Il était en colère, alors il a ___ sans dire au revoir.",
+        "answers": [
+          "raccroché"
+        ],
+        "pl": "Był zły, więc rozłączył się bez pożegnania.",
+        "clue": "(il a fini l'appel)"
+      }
+    },
+    {
+      "id": "u05-joignable-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-joignable"
+      ],
+      "data": {
+        "sentence": "Mon téléphone est éteint, je ne suis pas ___ ce matin.",
+        "answers": [
+          "joignable"
+        ],
+        "pl": "Mój telefon jest wyłączony, dziś rano nie można się do mnie dodzwonić.",
+        "clue": "(on ne peut pas m'appeler)"
+      }
+    },
+    {
+      "id": "u05-joignable-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-joignable"
+      ],
+      "data": {
+        "pl": "jestem dostępny telefonicznie",
+        "answers": [
+          "je suis joignable par téléphone",
+          "je suis joignable au téléphone"
+        ]
+      }
+    },
+    {
+      "id": "u05-joignable-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-joignable"
+      ],
+      "data": {
+        "sentence": "Pendant mes vacances, je serai ___ seulement par courriel.",
+        "answers": [
+          "joignable"
+        ],
+        "pl": "Podczas urlopu będę dostępny tylko mailowo.",
+        "clue": "(on pourra me contacter)"
+      }
+    },
+    {
+      "id": "u05-telecharger-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-telecharger"
+      ],
+      "data": {
+        "sentence": "J'ai ___ cette application hier, elle est géniale.",
+        "answers": [
+          "téléchargé"
+        ],
+        "pl": "Pobrałem tę aplikację wczoraj, jest świetna.",
+        "clue": "(je l'ai mise sur mon téléphone)"
+      }
+    },
+    {
+      "id": "u05-telecharger-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-telecharger"
+      ],
+      "data": {
+        "pl": "pobrać aplikację",
+        "answers": [
+          "télécharger une application",
+          "télécharger une appli",
+          "télécharger l'application",
+          "télécharger l'appli"
+        ]
+      }
+    },
+    {
+      "id": "u05-telecharger-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-telecharger"
+      ],
+      "data": {
+        "sentence": "Tu peux ___ les photos de la fête sur ce site.",
+        "answers": [
+          "télécharger"
+        ],
+        "pl": "Możesz pobrać zdjęcia z imprezy z tej strony.",
+        "clue": "(les copier sur ton appareil)"
+      }
+    },
+    {
+      "id": "u05-se-desabonner-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-se-desabonner"
+      ],
+      "data": {
+        "sentence": "Je reçois trop de courriels de ce magasin, je vais me ___.",
+        "answers": [
+          "désabonner"
+        ],
+        "pl": "Dostaję za dużo maili z tego sklepu, wypiszę się."
+      }
+    },
+    {
+      "id": "u05-se-desabonner-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-se-desabonner"
+      ],
+      "data": {
+        "pl": "wypisuję się",
+        "answers": [
+          "je me désabonne"
+        ]
+      }
+    },
+    {
+      "id": "u05-se-desabonner-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-se-desabonner"
+      ],
+      "data": {
+        "sentence": "Elle n'utilise plus ce réseau social, alors elle s'est ___.",
+        "answers": [
+          "désabonnée"
+        ],
+        "pl": "Ona już nie korzysta z tego portalu społecznościowego, więc się wypisała."
+      }
+    },
+    {
+      "id": "u05-courriel-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-courriel"
+      ],
+      "data": {
+        "sentence": "Je vous envoie un ___ avec tous les documents.",
+        "answers": [
+          "courriel",
+          "mail",
+          "e-mail"
+        ],
+        "pl": "Wysyłam Państwu e-mail ze wszystkimi dokumentami."
+      }
+    },
+    {
+      "id": "u05-courriel-2",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-courriel"
+      ],
+      "data": {
+        "pl": "wysłać e-mail",
+        "answers": [
+          "envoyer un courriel",
+          "envoyer un mail",
+          "envoyer un e-mail"
+        ]
+      }
+    },
+    {
+      "id": "u05-courriel-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-courriel"
+      ],
+      "data": {
+        "sentence": "Je n'ai pas reçu ton ___, tu peux le renvoyer ?",
+        "answers": [
+          "mail",
+          "courriel",
+          "e-mail"
+        ],
+        "pl": "Nie dostałem twojego maila, możesz wysłać go jeszcze raz?"
+      }
+    },
+    {
+      "id": "u05-futur-simple-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "sentence": "Dans le futur, les robots ___ les repas pour nous. (préparer)",
+        "answers": [
+          "prépareront"
+        ],
+        "pl": "W przyszłości roboty będą przygotowywać za nas posiłki.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-simple-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "sentence": "L'année prochaine, nous ___ dans un appartement plus grand. (habiter)",
+        "answers": [
+          "habiterons"
+        ],
+        "pl": "W przyszłym roku zamieszkamy w większym mieszkaniu.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-simple-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "sentence": "Demain, tu ___ le bus de sept heures ? (prendre)",
+        "answers": [
+          "prendras"
+        ],
+        "pl": "Jutro pojedziesz autobusem o siódmej?",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-simple-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "sentence": "Un jour, vous ___ en voiture autonome. (voyager)",
+        "answers": [
+          "voyagerez"
+        ],
+        "pl": "Pewnego dnia będziecie podróżować autonomicznym samochodem.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-simple-5",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "sentence": "Ce soir, elles ___ un film de science-fiction. (regarder)",
+        "answers": [
+          "regarderont"
+        ],
+        "pl": "Dziś wieczorem obejrzą film science fiction.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-simple-6",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "pl": "w przyszłym roku będziemy mieszkać w Paryżu",
+        "answers": [
+          "l'année prochaine, nous habiterons à Paris",
+          "l'année prochaine, on habitera à Paris",
+          "l'année prochaine, nous vivrons à Paris",
+          "l'année prochaine, on vivra à Paris",
+          "l'année prochaine, nous allons habiter à Paris",
+          "l'année prochaine, on va habiter à Paris",
+          "l'année prochaine, nous allons vivre à Paris",
+          "l'année prochaine, on va vivre à Paris",
+          "nous habiterons à Paris l'année prochaine",
+          "on habitera à Paris l'année prochaine",
+          "nous vivrons à Paris l'année prochaine",
+          "on vivra à Paris l'année prochaine",
+          "nous allons habiter à Paris l'année prochaine",
+          "on va habiter à Paris l'année prochaine",
+          "nous allons vivre à Paris l'année prochaine",
+          "on va vivre à Paris l'année prochaine"
+        ]
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Demain, il ___ toute la journée, prends ton parapluie ! (pleuvoir)",
+        "answers": [
+          "pleuvra"
+        ],
+        "pl": "Jutro będzie padać cały dzień, weź parasol!",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Dans dix ans, nous ___ tous des voitures électriques. (avoir)",
+        "answers": [
+          "aurons"
+        ],
+        "pl": "Za dziesięć lat wszyscy będziemy mieć samochody elektryczne.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "L'été prochain, j'___ en Bretagne avec mes cousins. (aller)",
+        "answers": [
+          "irai"
+        ],
+        "pl": "Następnego lata pojadę do Bretanii z kuzynami.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Tu ___ vite utiliser cette application, elle est simple. (savoir)",
+        "answers": [
+          "sauras"
+        ],
+        "pl": "Szybko nauczysz się korzystać z tej aplikacji, jest prosta.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-5",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Pour aller sur Mars, il ___ prendre une navette spatiale. (falloir)",
+        "answers": [
+          "faudra"
+        ],
+        "pl": "Żeby polecieć na Marsa, trzeba będzie wsiąść do wahadłowca kosmicznego.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-6",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Vous ___ le nouveau robot au salon des innovations. (voir)",
+        "answers": [
+          "verrez"
+        ],
+        "pl": "Zobaczycie nowego robota na targach innowacji.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-7",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Plus tard, elle ___ chercheuse, comme sa mère. (devenir)",
+        "answers": [
+          "deviendra"
+        ],
+        "pl": "Później zostanie badaczką, jak jej mama.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-8",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "sentence": "Samedi, nous ___ au salon toute la journée. (être)",
+        "answers": [
+          "serons"
+        ],
+        "pl": "W sobotę będziemy na targach cały dzień.",
+        "hint": {
+          "pl": "futur simple",
+          "fr": "futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-futur-irreguliers-9",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-futur-irreguliers"
+      ],
+      "data": {
+        "pl": "kiedyś będę miał robota",
+        "answers": [
+          "un jour, j'aurai un robot",
+          "un jour, je vais avoir un robot",
+          "j'aurai un robot un jour",
+          "je vais avoir un robot un jour"
+        ]
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "sentence": "Si tu ___ ton téléphone à la maison, tu seras plus libre. (laisser)",
+        "answers": [
+          "laisses"
+        ],
+        "pl": "Jeśli zostawisz telefon w domu, będziesz bardziej wolny.",
+        "hint": {
+          "pl": "po si: czas teraźniejszy",
+          "fr": "après si : le présent"
+        }
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "sentence": "Si mon ordinateur tombe en panne, je ___ le tien. (prendre)",
+        "answers": [
+          "prendrai"
+        ],
+        "pl": "Jeśli mój komputer się zepsuje, wezmę twój.",
+        "hint": {
+          "pl": "po si…, druga część: futur simple",
+          "fr": "si…, puis le futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "sentence": "S'il ___ demain, nous resterons à la maison. (pleuvoir)",
+        "answers": [
+          "pleut"
+        ],
+        "pl": "Jeśli jutro będzie padać, zostaniemy w domu.",
+        "hint": {
+          "pl": "po si: czas teraźniejszy",
+          "fr": "après si : le présent"
+        }
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "sentence": "Si vous achetez cette tablette, vous ___ y lire tous vos livres. (pouvoir)",
+        "answers": [
+          "pourrez"
+        ],
+        "pl": "Jeśli kupicie ten tablet, będziecie mogli czytać na nim wszystkie książki.",
+        "hint": {
+          "pl": "po si…, druga część: futur simple",
+          "fr": "si…, puis le futur simple"
+        }
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-5",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "sentence": "Si elle ___ son diplôme, elle travaillera dans une grande entreprise. (obtenir)",
+        "answers": [
+          "obtient"
+        ],
+        "pl": "Jeśli zdobędzie dyplom, będzie pracować w dużej firmie.",
+        "hint": {
+          "pl": "po si: czas teraźniejszy",
+          "fr": "après si : le présent"
+        }
+      }
+    },
+    {
+      "id": "u05-si-futur-simple-6",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-si-futur-simple"
+      ],
+      "data": {
+        "pl": "jeśli będzie ładnie, pójdziemy na plażę",
+        "answers": [
+          "s'il fait beau, nous irons à la plage",
+          "s'il fait beau, on ira à la plage",
+          "s'il fait beau, nous allons aller à la plage",
+          "s'il fait beau, on va aller à la plage",
+          "s'il fait beau, nous allons à la plage",
+          "s'il fait beau, on va à la plage",
+          "nous irons à la plage s'il fait beau",
+          "on ira à la plage s'il fait beau",
+          "nous allons aller à la plage s'il fait beau",
+          "on va aller à la plage s'il fait beau",
+          "nous allons à la plage s'il fait beau",
+          "on va à la plage s'il fait beau"
+        ],
+        "hint": {
+          "pl": "po si: czas teraźniejszy",
+          "fr": "après si : le présent"
+        }
+      }
+    },
+    {
+      "id": "u05-quand-futur-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "sentence": "Quand tu ___ à la gare, tu me téléphoneras ? (arriver)",
+        "answers": [
+          "arriveras"
+        ],
+        "pl": "Kiedy dojedziesz na dworzec, zadzwonisz do mnie?",
+        "hint": {
+          "pl": "po quand o przyszłości: futur simple",
+          "fr": "quand + futur pour le futur"
+        }
+      }
+    },
+    {
+      "id": "u05-quand-futur-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "sentence": "Quand nous ___ en vacances, nous éteindrons nos téléphones. (être)",
+        "answers": [
+          "serons"
+        ],
+        "pl": "Kiedy będziemy na urlopie, wyłączymy telefony.",
+        "hint": {
+          "pl": "po quand o przyszłości: futur simple",
+          "fr": "quand + futur pour le futur"
+        }
+      }
+    },
+    {
+      "id": "u05-quand-futur-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "sentence": "Quand j'aurai assez d'argent, je ___ une maison avec un jardin. (louer)",
+        "answers": [
+          "louerai"
+        ],
+        "pl": "Kiedy będę miał dość pieniędzy, wynajmę dom z ogrodem.",
+        "hint": {
+          "pl": "po quand o przyszłości: futur simple",
+          "fr": "quand + futur pour le futur"
+        }
+      }
+    },
+    {
+      "id": "u05-quand-futur-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "sentence": "Quand les enfants ___ grands, ils auront tous un robot. (être)",
+        "answers": [
+          "seront"
+        ],
+        "pl": "Kiedy dzieci dorosną, wszystkie będą miały robota.",
+        "hint": {
+          "pl": "po quand o przyszłości: futur simple",
+          "fr": "quand + futur pour le futur"
+        }
+      }
+    },
+    {
+      "id": "u05-quand-futur-5",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "sentence": "___ tu auras ton diplôme, tu chercheras du travail ?",
+        "answers": [
+          "Quand",
+          "Lorsque"
+        ],
+        "pl": "Kiedy zdobędziesz dyplom, będziesz szukać pracy?",
+        "clue": "(une action certaine dans le futur)"
+      }
+    },
+    {
+      "id": "u05-quand-futur-6",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-quand-futur"
+      ],
+      "data": {
+        "pl": "kiedy przyjedziesz, zjemy kolację",
+        "answers": [
+          "quand tu arriveras, nous dînerons",
+          "quand tu arriveras, on dînera",
+          "quand tu viendras, nous dînerons",
+          "quand tu viendras, on dînera",
+          "lorsque tu arriveras, nous dînerons",
+          "lorsque tu arriveras, on dînera",
+          "lorsque tu viendras, nous dînerons",
+          "lorsque tu viendras, on dînera",
+          "nous dînerons quand tu arriveras",
+          "on dînera quand tu arriveras",
+          "nous dînerons quand tu viendras",
+          "on dînera quand tu viendras",
+          "nous dînerons lorsque tu arriveras",
+          "on dînera lorsque tu arriveras",
+          "nous dînerons lorsque tu viendras",
+          "on dînera lorsque tu viendras"
+        ],
+        "hint": {
+          "pl": "forma tu",
+          "fr": "avec tu"
+        }
+      }
+    },
+    {
+      "id": "u05-pronom-on-1",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "sentence": "Ce soir, Léa et moi, on ___ au cinéma. (aller)",
+        "answers": [
+          "va"
+        ],
+        "pl": "Dziś wieczorem Léa i ja idziemy do kina.",
+        "hint": {
+          "pl": "on + czasownik w 3. os. l. poj.",
+          "fr": "on + verbe à la 3e personne du singulier"
+        }
+      }
+    },
+    {
+      "id": "u05-pronom-on-2",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "sentence": "Dans ce pays, on ___ beaucoup de poisson. (manger)",
+        "answers": [
+          "mange"
+        ],
+        "pl": "W tym kraju je się dużo ryb.",
+        "hint": {
+          "pl": "on + czasownik w 3. os. l. poj.",
+          "fr": "on + verbe à la 3e personne du singulier"
+        }
+      }
+    },
+    {
+      "id": "u05-pronom-on-3",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "sentence": "Regarde, ___ a cassé la fenêtre de la voiture !",
+        "answers": [
+          "on",
+          "quelqu'un"
+        ],
+        "pl": "Patrz, ktoś wybił szybę w samochodzie!",
+        "clue": "(une personne, mais on ne sait pas qui)"
+      }
+    },
+    {
+      "id": "u05-pronom-on-4",
+      "type": "gap-fill",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "sentence": "Avec mes collègues, on ___ ensemble à midi. (déjeuner)",
+        "answers": [
+          "déjeune"
+        ],
+        "pl": "Z kolegami z pracy jemy razem obiad w południe.",
+        "hint": {
+          "pl": "on + czasownik w 3. os. l. poj.",
+          "fr": "on + verbe à la 3e personne du singulier"
+        }
+      }
+    },
+    {
+      "id": "u05-pronom-on-5",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "pl": "ktoś ukradł mi rower",
+        "answers": [
+          "on m'a volé mon vélo",
+          "on a volé mon vélo",
+          "quelqu'un m'a volé mon vélo",
+          "quelqu'un a volé mon vélo"
+        ]
+      }
+    },
+    {
+      "id": "u05-pronom-on-6",
+      "type": "translate-pl-fr",
+      "entryIds": [
+        "u05-pronom-on"
+      ],
+      "data": {
+        "pl": "w Polsce je się dużo zupy",
+        "answers": [
+          "en Pologne, on mange beaucoup de soupe",
+          "en Pologne, on mange beaucoup de soupes",
+          "en Pologne, les gens mangent beaucoup de soupe",
+          "en Pologne, les gens mangent beaucoup de soupes",
+          "on mange beaucoup de soupe en Pologne",
+          "on mange beaucoup de soupes en Pologne",
+          "les gens mangent beaucoup de soupe en Pologne",
+          "les gens mangent beaucoup de soupes en Pologne",
+          "les Polonais mangent beaucoup de soupe",
+          "les Polonais mangent beaucoup de soupes"
+        ]
+      }
+    },
+    {
+      "id": "mp-trop-tot",
+      "type": "paires-minimales",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "pair": [
+          "C'est trop.",
+          "C'est tôt."
+        ]
+      }
+    },
+    {
+      "id": "mp-bras-bas",
+      "type": "paires-minimales",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "pair": [
+          "C'est le bras.",
+          "C'est le bas."
+        ]
+      }
+    },
+    {
+      "id": "mp-frais-fait",
+      "type": "paires-minimales",
+      "entryIds": [
+        "u05-futur-simple"
+      ],
+      "data": {
+        "pair": [
+          "Il est frais.",
+          "Il est fait."
+        ]
+      }
+    }
+  ],
+  "boss": {
+    "groups": [
+      [
+        "u05-futur-simple",
+        "u05-futur-irreguliers"
+      ],
+      [
+        "u05-si-futur-simple",
+        "u05-quand-futur"
+      ],
+      [
+        "u05-pronom-on"
+      ]
+    ],
+    "questions": 10,
+    "lives": 3,
+    "secondsPerQuestion": 12
+  }
+}
