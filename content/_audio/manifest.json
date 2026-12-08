@@ -59,6 +59,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11952
  },
+ "00a97f8d45287f4ce5bdfcd75b65867f": {
+  "text": "Bientôt, il y aura des voitures qui voleront.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
+ },
  "00b71fda83a3b5e5f08b9763dc10399a": {
   "text": "Le vol est annulé. C'est pourquoi nous restons une nuit de plus à l'hôtel.",
   "voice": "fr-FR-AlainNeural",
@@ -79,6 +84,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 22896
  },
+ "0120c65bf95c3621d8f356ad6daae062": {
+  "text": "salé",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "0124e41725de83b93d3e0adfac989975": {
   "text": "C'est un métier difficile.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -93,6 +103,11 @@
   "text": "puisqu'il pleut, on reste à la maison.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13392
+ },
+ "014c0cd13348b853cc15ea97d2bddfb3": {
+  "text": "en ligne",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "0154fc83037871bf753793bb22cda70f": {
   "text": "Hier, j'ai fait une heure de vélo.",
@@ -199,6 +214,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 16416
  },
+ "0294ad5a8fb56d32a109abe3ed7a418e": {
+  "text": "J'ai téléchargé cette application hier, elle est géniale.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19008
+ },
  "02a81ed81e41f4bce8d89e9992f96fe1": {
   "text": "Il habite toujours à Lyon ? — Oui, il n'a pas déménagé.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -234,6 +254,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 21168
  },
+ "03227ab0f92e68fcd6ec3b5ab5145194": {
+  "text": "la place de en",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "03244f025ed34cd1e6babad6cc8c1f94": {
+  "text": "— Tu as des frères ? — Non, je n'en ai pas.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17712
+ },
  "034c35dd3fb19d781942f38eadbf0d3d": {
   "text": "Elle porte une jupe noire.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -249,10 +279,20 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "035efb8f6fdda885e61e85e341f4ed5f": {
+  "text": "inventer",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "0384a1221c56566846caea9d051756e2": {
   "text": "Léa est aussi grande que son frère.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14832
+ },
+ "03ac34e01295a398b9219ad023280152": {
+  "text": "la framboise",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "03cd40ae6a5d4f114b3eaf87dd4141f1": {
   "text": "Elle parle français mieux que moi.",
@@ -269,10 +309,20 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12384
  },
+ "03e86e0cb398fb1e27d2f817e18cbd1b": {
+  "text": "Cette salade de betteraves est rouge et un peu sucrée.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18000
+ },
  "03e939b648bb81f5ab557ecfc958e476": {
   "text": "ne … plus",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "03f330d353a5cd7a5c0112be2f694cdf": {
+  "text": "Ma grand-mère fait un gâteau de semoule au lait.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13824
  },
  "0401fb60639db88a88af0b618354328e": {
   "text": "J'apprends le français pour travailler en France.",
@@ -369,15 +419,30 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
  },
+ "057a1ccbd9ac6c55f2eb918d34bb84e0": {
+  "text": "la prune",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "057f8e8575a65507c306cf7414f57acd": {
   "text": "Il fait froid : je mets un pull.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12096
  },
+ "05a329ed6731ab4b9d2a0240869d5158": {
+  "text": "imprimer",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "05a57f7bb44946a5ad1b7d62a2a10571": {
   "text": "nous avons travaillé à Paris",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12384
+ },
+ "05be542ba861e501148e435bdae17092": {
+  "text": "Pour le couscous, il faut de la semoule.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14544
  },
  "05c00823f360b96b94e3989540225445": {
   "text": "Voici ma sœur et mon frère.",
@@ -441,6 +506,11 @@
  },
  "0660247a80e17523e4fce51c0fd3090f": {
   "text": "J'aime ces chaussures noires.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "0667a5d75c88c417051840fdb51df83e": {
+  "text": "répondre au téléphone",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -534,6 +604,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "0796b52efd3e82f04602c692a02418a6": {
+  "text": "Samedi, nous serons au salon toute la journée.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16416
+ },
  "07a21b92bd92a853a9467f91fcb49724": {
   "text": "Mon prénom est Anna.",
   "voice": "fr-FR-DeniseNeural",
@@ -548,6 +623,11 @@
   "text": "La fête nationale, c'est le 14 juillet.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 18144
+ },
+ "07d5b477c30cd76d01c7bd1f270d5fab": {
+  "text": "la poire",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "07e71fb15dd25035ed06ee322d835de0": {
   "text": "On peut voir une exposition dimanche.",
@@ -564,6 +644,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "0822452b349e0d5a26f9ccd91b500f2f": {
+  "text": "un jour, j'aurai un robot",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12672
+ },
  "082a34d5e5b7c96492e60c5606de6712": {
   "text": "un ou le ?",
   "voice": "fr-FR-DeniseNeural",
@@ -578,6 +663,11 @@
   "text": "C'est une maison qui a un grand jardin.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 16560
+ },
+ "0861d27c3005a4e138b8ad3f0d1263cd": {
+  "text": "le fast-food",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "087915bcc6d9246154e6077b74adead3": {
   "text": "Mon ami est malade, du coup on ne sort pas ce soir.",
@@ -598,6 +688,16 @@
   "text": "Je voudrais deux pains.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "08b45bfd069e1db5f7f5a3b2675cc029": {
+  "text": "Mon oncle va seulement dans des restaurants étoilés : c'est un vrai gourmet.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 24336
+ },
+ "08b5a794353f7fc4c9d330d39c993b57": {
+  "text": "Le serveur était très sympathique, on lui laisse un pourboire ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21168
  },
  "08bca99789c5a3b45b79f8db64457c79": {
   "text": "chaque matin, il met une heure à se coiffer.",
@@ -628,6 +728,11 @@
   "text": "Samedi, on va voir une exposition au musée.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17424
+ },
+ "0970e568481a4b6c70abf0bd0b298d7c": {
+  "text": "Ajoute une pincée de sel dans l'eau des pâtes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16848
  },
  "0992d57cf9679d501d2383eb6783b9a7": {
   "text": "Avec le télétravail, je travaille dans mon salon.",
@@ -709,6 +814,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "0b22ef90e2aaeacc01b46d422ecd1eba": {
+  "text": "l'impératif des verbes pronominaux",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14256
+ },
  "0b28cbdc2248a75ba50415d4760c1a7d": {
   "text": "porter des vêtements",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -749,6 +859,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11664
  },
+ "0b9ec3800daf9ac888d7c6a104005e3e": {
+  "text": "Demain, il pleuvra toute la journée, prends ton parapluie !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21456
+ },
+ "0ba4322d62d9e2a8776bb7afdcf24af1": {
+  "text": "l'amande",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "0bb236dc23d00c90e835b65ded8ca289": {
   "text": "le, la photographe",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -768,6 +888,11 @@
   "text": "Elle vend son vélo.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11808
+ },
+ "0bde65732b0a52f344e8e9517a8bb3b2": {
+  "text": "Qui a inventé le téléphone ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12096
  },
  "0beefcb445290ac0ce21aed1a0d40ab3": {
   "text": "Je compte faire un stage l'année prochaine.",
@@ -814,6 +939,16 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "0ca1b873da6266c1e21ae2a85d22381d": {
+  "text": "Bientôt, les tablettes seront indispensables dans toutes les écoles.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25056
+ },
+ "0ca9ca7ff536904304681bf76c398935": {
+  "text": "le serveur, la serveuse",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14688
+ },
  "0cf0d52fbe5d73d1be8bc3e64d572804": {
   "text": "Mes parents préfèrent l'hôtel au camping.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -828,6 +963,11 @@
   "text": "bonne journée",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "0d05712f4cf9136b22e8312247e27f75": {
+  "text": "Pour l'anniversaire de mon père, un traiteur a préparé tout le repas.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20736
  },
  "0d13cf73a1dc5f34ee22af22db4349a6": {
   "text": "Je t'appelle dès que j'arrive.",
@@ -846,6 +986,11 @@
  },
  "0d7ecd4873cfe52441ec2f1f379d8722": {
   "text": "à côté",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "0dce81ac93d73c51e8caabe1587f6220": {
+  "text": "gras, grasse",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
@@ -944,6 +1089,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "0f56b8865cf3e55e04a701443dda4977": {
+  "text": "Elle est allergique aux crevettes, elle ne mange jamais de fruits de mer.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22320
+ },
  "0f5eb98a537c2e392804369afff7d10a": {
   "text": "Mon anniversaire est en janvier.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -958,6 +1108,11 @@
   "text": "le Mardi gras",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "0f802169dce28d663c7b39a0e55aa70e": {
+  "text": "Hier, l'ascenseur est tombé en panne et j'ai pris l'escalier.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22896
  },
  "0f88c7cf011c8150fa639bacfa40f4ea": {
   "text": "Nous avons un compte Instagram.",
@@ -993,6 +1148,11 @@
   "text": "Nous comptons partir en septembre.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 15840
+ },
+ "0fa8b01d969028b928c8eb5bf622d1a1": {
+  "text": "le tartare",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "0fac1b4292604a7b497bcfa449bd7f73": {
   "text": "Le scénariste écrit l'histoire du film.",
@@ -1039,10 +1199,20 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11664
  },
+ "104c7387701b190af83b2de04401f992": {
+  "text": "fonctionner = marcher",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12096
+ },
  "1067e49891fa4cfe52540fc9ad97eae4": {
   "text": "faire du jardinage, jardiner",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 17568
+ },
+ "1077882e8617cdd06d3bbcc860c4dfad": {
+  "text": "j'en mange beaucoup",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "107c03d1bfb87a4c366fa08998edab0e": {
   "text": "le Brésil – brésilien",
@@ -1068,6 +1238,11 @@
   "text": "Mon avion part à 7 heures, je vais à l'aéroport en bus.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 23616
+ },
+ "10c9ef7a42428dee3c97b2ba38d2db03": {
+  "text": "Envoie-moi un courriel avec l'adresse du salon.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16848
  },
  "10d0628bbf3c05d79f5d61485c98e85b": {
   "text": "Mon fils est né en 2020.",
@@ -1098,6 +1273,11 @@
   "text": "Le samedi, nous commencions toujours par une balade.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 22320
+ },
+ "1113165d093d1519bba6c5421869bf8f": {
+  "text": "le flan",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "111a64cece3fe93f767aae4e73054c54": {
   "text": "un lave-vaisselle",
@@ -1204,6 +1384,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "127211d6ec8c176840d4e594148fb70e": {
+  "text": "le bœuf bourguignon",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "127e805e3e687c9bc3647f5585b2c35c": {
   "text": "un porte-clés",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -1224,6 +1409,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14976
  },
+ "12de4397ea869fb141ed9b203efc7a42": {
+  "text": "ne… pas que, ne… plus que",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17136
+ },
  "12e96913273a8f1dc2c7d11aebc2c3c5": {
   "text": "Je te comprends.",
   "voice": "fr-FR-HenriNeural",
@@ -1239,8 +1429,18 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12960
  },
+ "13240ae482c9bdaaf35a3876f451dcbe": {
+  "text": "Installez-vous, le dîner est prêt.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14544
+ },
  "13357238f4d3ce232efb4247ebc6b94a": {
   "text": "un chat",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "1339c23a528b7a96448fb4f25e2a1ed8": {
+  "text": "le fondant au chocolat",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -1299,6 +1499,16 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 18864
  },
+ "1404439d341b8bdb8efab0dc7c57cea4": {
+  "text": "Je ne bois que de l'eau.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "1408ad7e41281d998d09278adf351cbd": {
+  "text": "téléphoner à quelqu'un = appeler quelqu'un",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
+ },
  "14124e86e18d2146cd4c91b941c66f9d": {
   "text": "Elle a lu tous les livres de son frère.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -1319,6 +1529,16 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "1431b0f06567e10869d243080cc5efbf": {
+  "text": "Je n'en bois jamais le soir.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11664
+ },
+ "1434ecf291effc80301e27e06d42f557": {
+  "text": "Pour aller de la gare à l'aéroport, prenez la navette gratuite.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 24192
+ },
  "145d2a4218e730751942215efb88c23c": {
   "text": "un parking",
   "voice": "fr-FR-BrigitteNeural",
@@ -1328,6 +1548,11 @@
   "text": "être célibataire, en couple",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14688
+ },
+ "1462cf78ddbc77aa08376f77668ed5ac": {
+  "text": "la coriandre",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "1493c6cb0d5986330ec16fc57d491da0": {
   "text": "le menu",
@@ -1424,6 +1649,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "15f1bc05f0a1b8ff2acd00ac4b484d35": {
+  "text": "Avant de cuisiner, lave-toi les mains.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15264
+ },
  "15f597b8efcae4e40a8c71d60fe04974": {
   "text": "Elle adore la musique.",
   "voice": "fr-FR-DeniseNeural",
@@ -1433,6 +1663,11 @@
   "text": "l'imparfait : emploi",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11664
+ },
+ "1628a580bee5242311838bdecc2b0839": {
+  "text": "verser",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "1628d097531918337631b384fdcb4e2f": {
   "text": "le volley",
@@ -1459,6 +1694,16 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "165aba3bdf67e9e1f8e788d25bfa50cd": {
+  "text": "Quand tu arriveras à la gare, tu me téléphoneras ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16128
+ },
+ "166311286d2103ef133aef812d0d5ab5": {
+  "text": "l'oignon",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "166f3e2491ad8212e222de29579c612b": {
   "text": "se promener",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -1478,6 +1723,11 @@
   "text": "Cette actrice joue dans un film français.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15984
+ },
+ "16f6506212f2da9f8fb46bc3fd82833c": {
+  "text": "Préchauffez le four à 180 degrés.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16992
  },
  "16f9c701e93959ccb0835c9d640341ca": {
   "text": "la dent",
@@ -1518,6 +1768,16 @@
   "text": "Chaque matin, il met une heure à se coiffer.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 20304
+ },
+ "1772b8a55717b67a72ba7dea7af5bb7c": {
+  "text": "autonome",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "177712ad8c926e7d83ef2be4393d911a": {
+  "text": "un poireau",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "177779280970dc105cb305213bec15ec": {
   "text": "On voit des arbres, des champs et des vaches.",
@@ -1604,6 +1864,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "18a3eca2fff4c8318b3f1f072d0d4c61": {
+  "text": "N'oublie pas de préchauffer le four avant de mettre le gâteau.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19728
+ },
  "18b4b04de6d015a73d0a69d4fb4c15fa": {
   "text": "une boucherie",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -1638,6 +1903,11 @@
   "text": "La pharmacie est en face de l'hôpital.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 18144
+ },
+ "190a11980aac1d0168dd00662a292a59": {
+  "text": "il est nécessaire, indispensable de, vous avez l'obligation de + infinitif",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 30528
  },
  "1915158cee81dbb77c79cddcb3cb60c6": {
   "text": "Je bois de l'eau.",
@@ -1719,6 +1989,16 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 19728
  },
+ "1a49bb0015151a4c653a5e9353833f0f": {
+  "text": "l'écran",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "1a626dda5592db00b2258c1521d7c2df": {
+  "text": "Si vous achetez cette tablette, vous pourrez y lire tous vos livres.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21168
+ },
  "1a695fecd9f5fefb05f391612af0a26f": {
   "text": "Nous dormons dans un camping près du lac.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -1746,6 +2026,16 @@
  },
  "1b6919206a8aaa313fe1ec358245ca94": {
   "text": "les rangements",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "1b85b6af37dbf8f81447c6e510f34d3c": {
+  "text": "le PC = l'ordinateur",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14256
+ },
+ "1bc0c8ad3cdd13a1839f03c277172d41": {
+  "text": "le pronom on",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -1779,10 +2069,20 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12960
  },
+ "1bf7c1fe88d5e38f5f17fae725978672": {
+  "text": "le restaurant végétarien",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11808
+ },
  "1c16aa525624595877294c4c13ac324c": {
   "text": "ça va ? – ça va bien ; vous allez bien ?",
   "voice": "fr-FR-AlainNeural",
   "bytes": 21888
+ },
+ "1c2f3e8081c94c198fc83584c2c4e3a6": {
+  "text": "le poireau",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "1c539286e0a655e476c0eaecf0d780c4": {
   "text": "Nous revenons de France samedi.",
@@ -1809,6 +2109,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 19872
  },
+ "1cadd91f6226faabf44635fe83fb2874": {
+  "text": "Elle a raccroché sans dire au revoir.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14112
+ },
  "1caeeb1429058334829bfbfb94297a17": {
   "text": "je dois dormir",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -1823,6 +2128,11 @@
   "text": "Mes grands-parents habitaient dans une vieille maison.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 14544
+ },
+ "1ce987dd1db95968d2e30b89b30a1d16": {
+  "text": "envoyer un courriel",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "1cffdafb06e9c4869c7e407fe0ab4d31": {
   "text": "je t'attends",
@@ -1843,6 +2153,11 @@
   "text": "je m'appelle Bruno",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "1d4f396008a2648e5fba7d98dbdbdf66": {
+  "text": "J'ai téléchargé une application pour apprendre le français.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20016
  },
  "1d61633593590a9735af8c95120d6629": {
   "text": "Mes parents habitent à Lyon. Où habitent les tiens ?",
@@ -1911,6 +2226,11 @@
  },
  "1e22b0becd8e47fc5ad3444750d729df": {
   "text": "un escalier",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "1e3d0999974838844b10e7860ae4fae7": {
+  "text": "gourmand",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -2009,6 +2329,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17568
  },
+ "1fbd9f09ee41cfceea79ee899ccc98ae": {
+  "text": "fait maison",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "1fe3f960ea29604a03313572307176be": {
   "text": "On bronze sur la plage toute la journée.",
   "voice": "fr-FR-DeniseNeural",
@@ -2068,6 +2393,11 @@
   "text": "la boulangerie – le boulanger, la boulangère",
   "voice": "fr-FR-AlainNeural",
   "bytes": 20016
+ },
+ "207696e82a3a581b3ee54caced572562": {
+  "text": "Dans le futur, les robots prépareront les repas pour nous.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20448
  },
  "209372b00eff2b2b296fdddad7beb33c": {
   "text": "la température",
@@ -2192,6 +2522,11 @@
  "233051961bca34aea2c028920ca9e894": {
   "text": "J'étudie le droit.",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "2339c5b48e91167034fa296dc899c3a9": {
+  "text": "un plat épicé",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "236a6425a03ac6bb0ded78486e43f947": {
@@ -2329,6 +2664,16 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11952
  },
+ "24d4c8804c039ad67a25e97dc85b23a1": {
+  "text": "Pour être serveur, il est nécessaire d'être poli avec les clients.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21888
+ },
+ "24f914fd7e1fe726ffbaa00ee1aebfb4": {
+  "text": "Je reçois trop de courriels de ce magasin, je vais me désabonner.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 23616
+ },
  "24fc12eb22fdb409d8b92c4aaaf8cc63": {
   "text": "« Salut, Théo ! Ça va ? » – « Ça va, et toi ? »",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -2374,6 +2719,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17136
  },
+ "2587e58c9762937b96c69c2498df37dc": {
+  "text": "Il est tard, dépêche-toi !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11952
+ },
  "259d3a7a8db6b4bd78cedc1f8f3a17ab": {
   "text": "il y a deux ans",
   "voice": "fr-FR-HenriNeural",
@@ -2408,6 +2758,16 @@
   "text": "Ma chemise est verte.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 12816
+ },
+ "2628b14e025e9450993f340bc97dfe50": {
+  "text": "Ce plat est trop épicé pour les enfants.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12816
+ },
+ "263da9e54e6833a3d4d060c196dd6a0b": {
+  "text": "servir",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "265e738fe972ae471747165d7f6e4d8a": {
   "text": "il faut beaucoup dormir",
@@ -2499,6 +2859,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "27bbb437a66b01928453bb80d9385933": {
+  "text": "Elle n'utilise plus ce réseau social, alors elle s'est désabonnée.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20880
+ },
  "27e93f0301754968617fead85c5311de": {
   "text": "Nous ne faisons jamais le ménage le dimanche.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -2509,10 +2874,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19584
  },
+ "27edf2bea6de57b5477e0d0808dc6527": {
+  "text": "on m'a volé mon vélo",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "280693671aeeb0a21dabe7646edbb46f": {
   "text": "Pour la fête, elle choisit une robe rouge très élégante.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 23472
+ },
+ "281a5cfea7c9b04569c6d95ad6c6347a": {
+  "text": "se connecter",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "282d31925ceeb15daa8ed09961920405": {
   "text": "la plage",
@@ -2624,6 +2999,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12096
  },
+ "29892e7fe7e3982a603d3e54b2502efb": {
+  "text": "la reconnaissance faciale",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11376
+ },
  "298cbccb5c876c7e1b948eb6ff4ae574": {
   "text": "Ma tante Sophie est la femme de mon oncle.",
   "voice": "fr-FR-AlainNeural",
@@ -2633,6 +3013,11 @@
   "text": "Les enfants jouaient dans le sable toute la journée.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 20160
+ },
+ "29d191d7781abe19dbc5852b31c6deee": {
+  "text": "On va au cinéma ce soir ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "29d7f4c03ff89fceb34fb0497b7d4de4": {
   "text": "l'herbe",
@@ -2649,6 +3034,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "29ff9efc28c9f725781714dc5a586ac5": {
+  "text": "— Il reste du gâteau ? — Non, il n'en reste plus.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19296
+ },
  "2a072f4308a4e921c7c997ed7c298441": {
   "text": "les viennoiseries : la baguette, le croissant",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -2659,6 +3049,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "2a1ee2b491e2b033062c8a0eea3b06d3": {
+  "text": "C'est pour manger ici ou à emporter ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12960
+ },
  "2a2e9a4f91ffbb32acbc862c16c7281b": {
   "text": "Il fait beau, alors on va à la plage.",
   "voice": "fr-FR-DeniseNeural",
@@ -2667,6 +3062,11 @@
  "2a4a4d01ee23fb9e1d9d2bb7b104d0af": {
   "text": "le lit",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "2a4d957d36cccf58d8dbf01828c2780e": {
+  "text": "la mûre",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "2a59ae54aec847a87491208d85d5cc66": {
@@ -2683,6 +3083,16 @@
   "text": "Tu es là ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "2a8e1df8baff838cdaac28752a32ae89": {
+  "text": "Les chercheurs de cette université ont inventé un nouveau robot.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19440
+ },
+ "2a9b103eadb13c6fb02b5ee9479deed6": {
+  "text": "le futur simple : verbes irréguliers",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16992
  },
  "2a9be3cc7afb0d9568bba14d54e3083a": {
   "text": "J'ai grandi en Bretagne.",
@@ -2708,6 +3118,11 @@
   "text": "Ça fait deux‿euros.",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11664
+ },
+ "2acb7c040f378044ce64b30ab91ff8af": {
+  "text": "S'il pleut demain, nous resterons à la maison.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
  },
  "2ad52f5a87e6ebafd0fd7a9ea7a1a0bb": {
   "text": "écouter de la musique",
@@ -2799,10 +3214,20 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "2ba7fad1d252d814082f3eb765097791": {
+  "text": "Au restaurant, j'ai pris une salade avec des crevettes et de l'avocat.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 23328
+ },
  "2bae911cd30d103ddcbc4233b2be5ac3": {
   "text": "Elle sort du musée à 18 heures ? – Oui, elle en sort à 18 heures.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 28800
+ },
+ "2bca307a5990ee585905b88fc979f6fa": {
+  "text": "à point",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "2bd81c8f5f55ece1a00332faca9378e5": {
   "text": "Quelle est ta nationalité ? – Je suis polonaise.",
@@ -2811,6 +3236,11 @@
  },
  "2bdaceef0c28d79ec2280a02b7524198": {
   "text": "Elle est aux États-Unis.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "2c19d33ebd04d5c21425ec9a703698b2": {
+  "text": "la purée",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -2869,6 +3299,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12672
  },
+ "2cc6cae71a05c569fcfcddd001123b50": {
+  "text": "Pour moi, le téléphone portable est indispensable.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19728
+ },
  "2cc6e8faef641b7bc97e671af2c52f57": {
   "text": "Tu peux répéter, s'il te plaît ?",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -2888,6 +3323,11 @@
   "text": "sois, soyez, aie, ayez",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 16704
+ },
+ "2d874321b4c6e45eb327ec44a3760ea0": {
+  "text": "le saumon",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "2d94b9a28f1544cee1dce2448aff6ec0": {
   "text": "Mince ! Le salon est beaucoup plus petit que sur la photo.",
@@ -2984,6 +3424,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13536
  },
+ "2e88e6a6d6c413561dfe6446a829ca14": {
+  "text": "épicé = pimenté",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12816
+ },
  "2e966f59bc5f4701f50d83c51995428f": {
   "text": "le pronom en",
   "voice": "fr-FR-HenriNeural",
@@ -3034,8 +3479,18 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 15984
  },
+ "2f117f4bcc8e30bbf4d0d48c86b23b3e": {
+  "text": "l'inventeur, l'inventrice",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14112
+ },
  "2f15dbc1111683aa162c50dbc5e45e62": {
   "text": "Paul adore sa grand-mère.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "2f20f49127b5c61af53e55d7d82232e6": {
+  "text": "l'hologramme",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
@@ -3099,6 +3554,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "300f9ed59f06b96256031b095b025df5": {
+  "text": "Elle adore les gâteaux et le chocolat, elle est très gourmande.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20880
+ },
  "301f130334d8bd617363d0bbfb3d5be5": {
   "text": "Nom, prénom, nationalité, date de naissance.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -3129,6 +3589,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "3090ae93ab1ad792a2f97c328e18e6b9": {
+  "text": "Je mange rarement des plats préparés, je cuisine tout fait maison.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20016
+ },
  "30a22df67b05c7229c3efa68c0dfc09e": {
   "text": "la fromagerie – le fromager, la fromagère",
   "voice": "fr-FR-BrigitteNeural",
@@ -3139,10 +3604,20 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "30cb346b1484f934d8f4d90730539bef": {
+  "text": "Ce chercheur a fait une grande découverte : une plante qu'on ne connaissait pas.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 22464
+ },
  "30d5179670f8cc5146d72dd19c1c2d16": {
   "text": "Le camping est moins cher que l'hôtel.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12528
+ },
+ "30e61846a6e4cc5ba15e0e2ea06fac5b": {
+  "text": "les lentilles",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "30f5fdec6f5f91e0fc985f724e1bcaea": {
   "text": "cependant",
@@ -3179,6 +3654,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14256
  },
+ "314a372ff3b8994a0338321bf4706f46": {
+  "text": "C'est tôt.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "314eb52bddc1df2ae0cce11ee080935a": {
   "text": "Samedi, je suis au cinéma.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -3188,6 +3668,11 @@
   "text": "Le canapé que tu as acheté est très confortable.",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 22176
+ },
+ "318adb7682afc5ae174180a4f348ecbb": {
+  "text": "télécharger une application",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11376
  },
  "319e4d8ab19209ddb74b73dabe63558b": {
   "text": "la salle de bains",
@@ -3209,6 +3694,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "31d6995f87a6479ff959710bab8c74ad": {
+  "text": "En France, on dîne assez tard.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13104
+ },
  "31e6f0a0b62c9907aca8160f2775b536": {
   "text": "Elles ont fini le cours de yoga à 19 heures.",
   "voice": "fr-FR-BrigitteNeural",
@@ -3222,6 +3712,11 @@
  "3208b43c1aa58ed5079d40381051ff79": {
   "text": "On va au théâtre ?",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "320ea16117e06df6cff6528befc09ccb": {
+  "text": "végétarien",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "32285968358f01c6b46a9653a644ab17": {
@@ -3269,6 +3764,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "32c1d304d3e94b3c16645c6832865548": {
+  "text": "C'est une invention très utile pour les personnes âgées.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18720
+ },
  "32def85d914a1e07267760303bc123b9": {
   "text": "Nous avons déménagé en mars.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -3278,6 +3778,11 @@
   "text": "Elle coûte six euros.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "32ee9df8b29420993c82c6193ce5fb2b": {
+  "text": "— Tu manges beaucoup de fruits ? — Oui, j'en mange beaucoup.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19296
  },
  "32f9d0a714cc6e8a2fa1396db547834f": {
   "text": "réparer",
@@ -3306,6 +3811,11 @@
  },
  "336816d673bc6788be71b105bef16485": {
   "text": "Tout est là ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "3384b38f8aecc6ed43e428b32f148b48": {
+  "text": "le réseau social",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -3359,15 +3869,40 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19584
  },
+ "343e050dbcb4ada8721a79dd66642ef2": {
+  "text": "Ça alors ! Un robot qui fait la cuisine !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17280
+ },
  "344721c54ba6fe6e53708eb73a8a22b8": {
   "text": "Ma sœur est infirmière à Lyon.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 15840
  },
+ "344fc6f33112a6421a798c06a8d86a4a": {
+  "text": "les crêpes",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "3456d0b1f47f13544097d0bab162d275": {
   "text": "Je prends le petit-déjeuner à 7 heures.",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 17712
+ },
+ "3460bfbdc59848b15075d0d71d5cb7fd": {
+  "text": "décrocher ≠ raccrocher",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13824
+ },
+ "346bd304df4e3d1f6f4b0976b614a15b": {
+  "text": "Vous verrez le nouveau robot au salon des innovations.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15840
+ },
+ "3482164a4e5c2648a587c4feab5211e6": {
+  "text": "Il faudra partir tôt : il pleuvra l'après-midi.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18288
  },
  "3486fc97d8f5b93c93a06c043016f3dd": {
   "text": "Je fais du ski et de la natation.",
@@ -3429,6 +3964,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21600
  },
+ "353fee7daca053866db7d8ce6f8eec0f": {
+  "text": "C'est le bas.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "3542865fec2791264dbdb175ea875070": {
   "text": "une plante",
   "voice": "fr-FR-AlainNeural",
@@ -3443,6 +3983,11 @@
   "text": "J'ai mal à la gorge, à l'oreille, au dos, aux dents.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 20448
+ },
+ "3555dbf5f90f5263cfeb90fc0ca68c7e": {
+  "text": "une botte d'oignons",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "355bbad9c96585c962f5bfd8c859375c": {
   "text": "faire du surf",
@@ -3564,9 +4109,19 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 24048
  },
+ "37244da0355a0a8936aaee7ff80c8df1": {
+  "text": "Ma sœur est chercheuse : elle travaille sur l'énergie solaire.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22320
+ },
  "3726b6f2a93d436a059ee677e8aa88ee": {
   "text": "Il n'y a pas de lait !",
   "voice": "fr-FR-AlainNeural",
+  "bytes": 11232
+ },
+ "373179dddd241fab6a9b51d4dc35a2e0": {
+  "text": "le clafoutis",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "374d0ecc85223e3c1366a08e6c336165": {
@@ -3584,6 +4139,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13824
  },
+ "37a00c50787cfd322976c43f600e27e4": {
+  "text": "sucré",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "37a6d7c261d4c4c07ab2f12167099267": {
+  "text": "— Combien de pommes tu veux ? — J'en veux trois.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
+ },
  "37b3e63e1a8a6ee8e260b24d00e412b2": {
   "text": "le dimanche je me lève tard",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -3593,6 +4158,11 @@
   "text": "jusqu'à demain",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "37cd0c2fd42595112faaeede2c316621": {
+  "text": "Attention ! C'est dangereux.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14688
  },
  "37cf57fbd79eb7b3dacfa2cdbbee64b7": {
   "text": "Dans notre bureau, il y a dix ordinateurs.",
@@ -3614,10 +4184,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12096
  },
+ "38388cbc23d931f338ad7995cc1342b2": {
+  "text": "refroidir",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "383b94d71288c9ee49a1003a6a77a09a": {
   "text": "Je ne me lève pas tôt le week-end.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11520
+ },
+ "3850a8e1c71e70bbca3183326ae36f5f": {
+  "text": "indispensable",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "3861d30c6411c1710ebb8812ceb06428": {
   "text": "La maison que nous louons est près de la mer.",
@@ -3669,10 +4249,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16704
  },
+ "38de7e055ecab9ac22a58fbf94ad46f1": {
+  "text": "À la cantine, il est défendu d'apporter son propre repas.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20448
+ },
  "38e10466d2f06b743d3c927b9939d4f0": {
   "text": "Il fait 38 degrés depuis une semaine : c'est la canicule !",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 23328
+ },
+ "38fd71adb924791f60cfd8dd50512de9": {
+  "text": "Quand la pâte est prête, enfournez le gâteau pour quarante minutes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21888
  },
  "391c97612c5bc5033f634fc013f714a4": {
   "text": "J'ai fait du sport.",
@@ -3686,6 +4276,11 @@
  },
  "3949f2469ca5ad5ec18053216b106f0e": {
   "text": "l'aquarium",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "39879b2f7612bc842f63a6f4b16a4d69": {
+  "text": "l'appel",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -3703,6 +4298,16 @@
   "text": "le plat",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "39b07a5d733c5f0e954118733653ea80": {
+  "text": "Dans dix ans, nous aurons tous des voitures électriques.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17856
+ },
+ "39b26b63a1acb2c136ddd959c758ac20": {
+  "text": "Je ne mange pas de cuisine épicée, j'ai mal au ventre après.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19152
  },
  "39ca1be2e30ad627c490d5f957d4e788": {
   "text": "c'était très joli",
@@ -3739,6 +4344,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16848
  },
+ "3a6318af251788a320c17bf2f9be41b9": {
+  "text": "la carotte",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "3a7b025abf5f067c838e2dfa05f1982e": {
   "text": "Un café sans sucre, s'il vous plaît.",
   "voice": "fr-FR-HenriNeural",
@@ -3774,6 +4384,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "3ac399228fabd96c3d02ed1eed0c077c": {
+  "text": "— Qu'est-ce que vous me conseillez ? — La ratatouille, c'est la spécialité de la maison.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 28944
+ },
  "3acb208bd9444c9599e00304c39469c4": {
   "text": "Pour aller sur l'île, il faut prendre le bateau.",
   "voice": "fr-FR-AlainNeural",
@@ -3783,6 +4398,11 @@
   "text": "le sel",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "3ae57aab209807beef26342fbbdbffda": {
+  "text": "Cet appareil prépare le café et le thé.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14832
  },
  "3af0714694f6e8342ef30cc4ea474b99": {
   "text": "Prière de mettre les poubelles dans le local à poubelles.",
@@ -3929,6 +4549,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 16848
  },
+ "3c677e6ffd4d7afcb9715ed01fdd47c7": {
+  "text": "L'inventrice de ce robot est une jeune femme de vingt-cinq ans.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18432
+ },
  "3c6a1f85ed3bb03cdb85307f8498b537": {
   "text": "L'ascenseur est en panne.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -4039,6 +4664,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "3e375c80c515bbb46e4117a1f6634d51": {
+  "text": "On a volé mon vélo devant la gare.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13968
+ },
  "3e4624fa0515b9593ea60054684538dd": {
   "text": "Ne pas fumer.",
   "voice": "fr-FR-DeniseNeural",
@@ -4059,10 +4689,25 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 22608
  },
+ "3e7173268b8035f54f4abcdfc7a96583": {
+  "text": "Attention, ce plat est très épicé : il y a beaucoup d'épices.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 23616
+ },
+ "3e7218e349ae45f929414c28321e32c7": {
+  "text": "Quand j'aurai assez d'argent, je louerai une maison avec un jardin.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21168
+ },
  "3e88eabfaa56894bbd971f784706e5ca": {
   "text": "Le bain est trop chaud.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 12096
+ },
+ "3e97265b7f843fa9364570c4abfd581e": {
+  "text": "Les enfants, ne touchez pas le four, il est chaud !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17424
  },
  "3e973105d2646d20b138e6e574067874": {
   "text": "un bâtiment",
@@ -4124,6 +4769,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 25488
  },
+ "3ff275006bb2d03fb57549c6c051797f": {
+  "text": "mélanger",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "3ffa1dbd1a6bcff5f6de40e30d15e03f": {
   "text": "Le croissant ? Un‿euro.",
   "voice": "fr-FR-DeniseNeural",
@@ -4157,6 +4807,11 @@
  "4061b08cd8635bd83684dd09cd37159c": {
   "text": "un château",
   "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "4075189211c991a1e7cd27aa86e19574": {
+  "text": "l'ambiance",
+  "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
  "4078c5eadc483a49dcc3831f833ba6c2": {
@@ -4194,6 +4849,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 22176
  },
+ "4111336512ba50484dce03f70afbcaf4": {
+  "text": "les crevettes",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "4132c1ec8cad84c0fda9757073059be5": {
   "text": "replonger dans son enfance",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -4229,6 +4889,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "41c779d266992e849cc7c61ce6e99f0d": {
+  "text": "Les plats sont mauvais.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "41c81d0f33915f721b1f76942b32ce27": {
   "text": "Le lave-linge ne marche pas.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -4258,6 +4923,11 @@
   "text": "Il travaille dans un café et, en même temps, il étudie à l'université.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 27072
+ },
+ "42245f132e44ec35bf683fc3652ecb84": {
+  "text": "Regarde, on a cassé la fenêtre de la voiture !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17136
  },
  "42323627579eefd9d7c3e05b279d644d": {
   "text": "la Corée – coréen",
@@ -4379,6 +5049,16 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "43991c6c282ef1fa1d4a204186ec26f2": {
+  "text": "la nouveauté",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "439bcbf33991574c66fc3960b262dcae": {
+  "text": "Pour aller sur Mars, il faudra prendre une navette spatiale.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22320
+ },
  "43a418b23048b3227ccdc0877baa650e": {
   "text": "Demain, c'est le dix-huit juin.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -4464,6 +5144,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 14832
  },
+ "44dfe4142255ee6127c77a4b8aeae4bf": {
+  "text": "Les frites étaient trop grasses.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11520
+ },
  "44e1304da318092350a54f50ad0e6a1e": {
   "text": "un appartement",
   "voice": "fr-FR-DeniseNeural",
@@ -4483,6 +5168,11 @@
   "text": "La lampe est sur la table, à côté du canapé.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 16416
+ },
+ "4530fd7a80bf55cb7a702a1ff1b81af5": {
+  "text": "Cette invention sert à produire de l'électricité.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16992
  },
  "453cadce5f585c7b9e5bdf729c7181e3": {
   "text": "Ça sert à quoi ?, À quoi ça sert ?",
@@ -4508,6 +5198,11 @@
   "text": "À Paris, il y a beaucoup de ponts : le Pont-Neuf, le pont Alexandre-III…",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 27504
+ },
+ "456b4b0b5e08dd453eb03c456a58dbdf": {
+  "text": "le navet",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "457c36ecf6cf05af1e2c483b903b75cc": {
   "text": "je n'ai pas réparé le lave-linge",
@@ -4554,6 +5249,16 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 12816
  },
+ "45e08291c629dfe97fb13db24c1fe4e2": {
+  "text": "éteindre ≠ allumer",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13392
+ },
+ "45e9fc153aed7df35d8f3fdcec3439b4": {
+  "text": "— Tu mets beaucoup de sucre dans ton café ? — Non, j'en mets un peu.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21312
+ },
  "45fa5eafb75475119eca2a8c209123ed": {
   "text": "En hiver, nous faisons du ski à la montagne.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -4568,6 +5273,11 @@
   "text": "Le matin, je commence à 9 heures. Ce sont les horaires de l'entreprise.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 33984
+ },
+ "4637442d106c8b2b860cd8fcd5131783": {
+  "text": "le bœuf",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "4639883a591b257ea85892136ba6e24c": {
   "text": "le Canada – canadien",
@@ -4614,6 +5324,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "470e326fd55a044fc2c64693a0a75a48": {
+  "text": "mettre au four = enfourner",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12816
+ },
  "471194beb7ac99e2959159c9c72b1719": {
   "text": "Ce soir, mon ami dort sur le canapé du salon.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -4623,6 +5338,11 @@
   "text": "les parents",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "47179375284443c22a7fa0d8b63967f1": {
+  "text": "Versez la sauce sur les légumes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13968
  },
  "4719e0e7949187095fad243f356a636b": {
   "text": "C'est le livre de Marie.",
@@ -4664,6 +5384,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14112
  },
+ "475b939a0382c78edc9bb89ca995bdc0": {
+  "text": "il est interdit de fumer ici",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12528
+ },
  "476863a37b7ce405f015cc61e399f6ea": {
   "text": "Ces lunettes sont trop chères.",
   "voice": "fr-FR-BrigitteNeural",
@@ -4673,6 +5398,16 @@
   "text": "Ma cousine Emma est la fille de ma tante.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 17568
+ },
+ "479fbef4b21ad678022abc6c2a2d503b": {
+  "text": "une tablette de chocolat",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "47ee8146a19141f94d73761231fe4071": {
+  "text": "J'espère que notre équipe gagnera.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11664
  },
  "480dfb368e6af528df2c1ca78d4b6d31": {
   "text": "une note",
@@ -4694,6 +5429,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 15120
  },
+ "4848c46911a2c6ed876a66f35a91c9b6": {
+  "text": "fade",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "4849832eb7423d66803cf42bf415120f": {
   "text": "une salle de bains",
   "voice": "fr-FR-HenriNeural",
@@ -4709,6 +5449,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 13680
  },
+ "48a7b3e67f9adbc40b471c86ada34552": {
+  "text": "Le musée présente les découvertes des chercheurs de la ville.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20880
+ },
  "48a99c51ef1dbbe16b73d1a7c5aa3b02": {
   "text": "Les deux bâtiments ? ce sont la mairie et la poste.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -4723,6 +5468,11 @@
   "text": "Elle a les cheveux blonds et longs.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "48cdd9be424ceffc605b7aef85a7b87a": {
+  "text": "Cette voiture est autonome : elle roule toute seule.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17280
  },
  "48d33bfcd0bf5e80bcd2fdbf15839491": {
   "text": "Nous voulons aller au musée dimanche.",
@@ -4743,6 +5493,11 @@
   "text": "Il a bu de l'eau.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "491df35833ad77d6c961380280e0eb53": {
+  "text": "Ma cousine est chercheuse : elle étudie les plantes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18000
  },
  "4935c7cc341cf4e1c91767be80cfaea9": {
   "text": "Ma mère est informaticienne.",
@@ -4804,6 +5559,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17712
  },
+ "49c9ffacad28288f3f3c27aa0e0614f1": {
+  "text": "le logiciel",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "49cfd258ad35f565ea765f138f6ab146": {
   "text": "Je me souviens de l'odeur des crêpes.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -4843,6 +5603,11 @@
   "text": "un GSM",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "4a563b744618afb4c88f438b1a6047f9": {
+  "text": "Nous allons au cinéma ce soir ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13248
  },
  "4a6911bbb1675e7bc0087fc286fbd48e": {
   "text": "voir une exposition",
@@ -4899,6 +5664,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 19152
  },
+ "4bb4d34677b36589f5a9c678a11b4158": {
+  "text": "quand tu arriveras, nous dînerons",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12672
+ },
  "4bd9b333fbeec9c4f8dcce421b6c2b9a": {
   "text": "Il y a un parking ? Les animaux sont acceptés ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -4953,6 +5723,11 @@
   "text": "le salon",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "4cd177f010f1788df7c3404601fb4a1f": {
+  "text": "mon ordinateur est tombé en panne",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15696
  },
  "4cd1b087e3b67db0a312dbef5cd481ac": {
   "text": "Demain, je vais chez le médecin.",
@@ -5019,6 +5794,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 15840
  },
+ "4db3bd9ce62dcac85bb981c2c49172d0": {
+  "text": "la betterave",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "4dbe57217cf20826c3bdbf1f63e8da72": {
   "text": "Je n'aime pas le ski.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -5033,6 +5813,11 @@
   "text": "Le jardin est derrière la maison.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 14544
+ },
+ "4deb99f5cd562511049a393db01b898b": {
+  "text": "Je fais une soupe aux poireaux et aux pommes de terre.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16848
  },
  "4decdbfcf05fa6212d45dbc1924ca902": {
   "text": "J'ai acheté une étagère pour mes plantes.",
@@ -5154,6 +5939,21 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 20736
  },
+ "4f8bdbca1f7a2d957a8200c6689f4fe7": {
+  "text": "Ce restaurant ne sert pas que des pizzas : il y a aussi des salades.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22176
+ },
+ "4fa51bce331dcca8de8669e86f151db0": {
+  "text": "préchauffer le four",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "4fd7fe043b6b022bbe9faefa7b7fc318": {
+  "text": "Ce soir, Léa et moi, on va au cinéma.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18432
+ },
  "4fe2f0171e5be9733310271844f672bd": {
   "text": "Le bus s'arrête en face de l'école.",
   "voice": "fr-FR-AlainNeural",
@@ -5244,6 +6044,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 15696
  },
+ "50d6440651f091d6e15a535d53c1f833": {
+  "text": "le chercheur",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "50f72ce0e79dcca729f8f34d095f3568": {
   "text": "– Quel jour on est ? – On est vendredi.",
   "voice": "fr-FR-AlainNeural",
@@ -5289,6 +6094,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "5192204f0959abb8488b9c2c0af05aef": {
+  "text": "Un jour, vous voyagerez en voiture autonome.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19152
+ },
  "519536d849b1b542435fef84dcca11fc": {
   "text": "le ménage",
   "voice": "fr-FR-BrigitteNeural",
@@ -5308,6 +6118,11 @@
   "text": "J'ai un rythme très différent.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11520
+ },
+ "51eb35ade458d02ff28f7774ff16bbf7": {
+  "text": "goûteux, goûteuse",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11808
  },
  "51ff1cfb8f20faf6464096924d97c9c0": {
   "text": "pendant que tu dors",
@@ -5329,10 +6144,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "52277c766a32e6f62152b06604172568": {
+  "text": "— Tu as pris du dessert ? — Non, je n'en ai pas pris.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19008
+ },
  "525a9661a58828f3a7a22f2c6c1cde88": {
   "text": "J'habite chez mes parents.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "527610b3d504c18db9f097a4aabfb632": {
+  "text": "Il était en colère, alors il a raccroché sans dire au revoir.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22320
  },
  "52a741a12f93d9912f58c9afc0a6ebba": {
   "text": "Mon colocataire travaille plus que moi.",
@@ -5419,6 +6244,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 21024
  },
+ "53cb67374d517c63c5400c271b114751": {
+  "text": "— Tu as acheté des poireaux ? — Oui, j'en ai acheté trois.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21312
+ },
  "53e50d48e33e12c44a2838fe01612b2b": {
   "text": "J'habite en Pologne.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -5463,6 +6293,11 @@
   "text": "Du sommet, on voit un paysage magnifique : la mer et les montagnes.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 27936
+ },
+ "54b13404d30adeafff85855f99e863a9": {
+  "text": "On rêve de visiter l'espace un jour.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12672
  },
  "54c047d24a22bbf6e0e23dad7143f32a": {
   "text": "à + pied, vélo, moto, cheval",
@@ -5518,6 +6353,16 @@
   "text": "Ça me plaît bien, cette plage.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12672
+ },
+ "5599c3eacc5b67b73f152927e1a4917c": {
+  "text": "goûter",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "55a467d881731b65cb3eba4b3964b398": {
+  "text": "Plus tard, elle deviendra chercheuse, comme sa mère.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19728
  },
  "55a7d0b2deba677e2630dad4a242a1a6": {
   "text": "Vous êtes fatigué ? Dormez huit heures par nuit !",
@@ -5584,6 +6429,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
  },
+ "56aca7933478ca9c71f243b07fe14456": {
+  "text": "— Vous mangez de la viande ? — Non, je n'en mange jamais.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21312
+ },
  "56ca464fc7fa24be49c7e6bf3dfecdb2": {
   "text": "si elle vient, on mange ensemble.",
   "voice": "fr-FR-BrigitteNeural",
@@ -5598,6 +6448,16 @@
   "text": "la rue",
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
+ },
+ "56fa69c50c819891d3d62c6b34a3afe2": {
+  "text": "Il est défendu de fumer dans le restaurant.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15120
+ },
+ "57182a9653797986f2e2ce035c680e1f": {
+  "text": "Le téléphone, l'ordinateur et la tablette sont des appareils très pratiques.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 27648
  },
  "572201d7c7aa5cb0c33f2e9854635d7f": {
   "text": "On a beaucoup hésité, et finalement on a choisi l'appartement près de la gare.",
@@ -5638,6 +6498,11 @@
   "text": "le four",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "5801adddea6c942f395e623eb85ad2ff": {
+  "text": "Mets le gratin au four pendant une demi-heure.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14400
  },
  "5818e744cb632800f8f68f66958d7f56": {
   "text": "j'y vais demain",
@@ -5784,6 +6649,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 13248
  },
+ "5aba6ef4da31a879b53233f8a4d001ee": {
+  "text": "Quelqu'un a volé mon vélo.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "5ac3d8aecfad69a123856093961f542f": {
   "text": "Tu t'appelles comment ? – Je m'appelle Anna Nowak.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -5819,6 +6689,16 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 13968
  },
+ "5b136565775d2b5cab588d3b1d61b52f": {
+  "text": "Si elle obtient son diplôme, elle travaillera dans une grande entreprise.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21744
+ },
+ "5b147eafe7ace21e46d4f02d9e2ce25f": {
+  "text": "électrique",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "5b166609e9a97a02feb128c6e80cd8b8": {
   "text": "Je ne suis pas fan de…",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -5843,6 +6723,11 @@
   "text": "les courses",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "5b650db1081964d1377368c1c3c7f9b1": {
+  "text": "Le poireau est blanc et vert, et il a un peu le goût de l'oignon.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21168
  },
  "5b6acb638ef8e8bf752471e67a5649a3": {
   "text": "Chaque semaine, je vais chez le coiffeur.",
@@ -5879,6 +6764,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "5bd75eeaa5b51168bdd70f55d5497a1c": {
+  "text": "télécharger un document, une vidéo, une photo",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22032
+ },
  "5bf89b4f09143a53e3d272e2d3563771": {
   "text": "le passé composé avec avoir",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -5914,10 +6804,20 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 19440
  },
+ "5c5987e61af8f902b325c3c02e59a4c8": {
+  "text": "les produits frais, de qualité",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13680
+ },
  "5c5de5ecf6d8de3ff5a20ca80f91a39a": {
   "text": "Je suis allée en Italie.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "5c7509aa898d6697b06c7d37973c5dec": {
+  "text": "Le matin, je mange un yaourt avec des myrtilles et du miel.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22464
  },
  "5c88af555aa500e1e9b57383db913d5e": {
   "text": "Nous partons à la mer en juillet.",
@@ -5974,6 +6874,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15696
  },
+ "5d256b272b2d5a10c3c39b97b1f1d755": {
+  "text": "une pizza à emporter",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "5d27bee11b8a988d21798afd062e1cb2": {
   "text": "le directeur, la directrice",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -6019,6 +6924,16 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "5dac29c802b9371541b948b0183b707a": {
+  "text": "Il ne mange pas que des légumes : il aime aussi la viande.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19296
+ },
+ "5db39c9813d8c8fe0a47c84ec80a3782": {
+  "text": "les saucisses",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "5db3de99ee5ba335f80f02d9f717d04f": {
   "text": "Mon sac à dos est sur mon dos.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -6044,6 +6959,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 13968
  },
+ "5df2d0e80365e5cf29172fcdd2d5098e": {
+  "text": "C'est pas possible ! Tu as vendu ta voiture ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17280
+ },
  "5e09388f41bc76690aac7aa19737c082": {
   "text": "Bonjour, je voudrais réserver une chambre double, s'il vous plaît.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -6053,6 +6973,11 @@
   "text": "Le lave-linge ne marche pas. Mon voisin va le réparer demain.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 20880
+ },
+ "5e1aae6f705e777a8824356ea5308db9": {
+  "text": "je suis joignable par téléphone",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12672
  },
  "5e23df703b59cc0595e1d44efce05f81": {
   "text": "Août, septembre, octobre.",
@@ -6139,6 +7064,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "5f6b3015f165fdef0b8130a0b949484f": {
+  "text": "Ce restaurant n'ouvre que le midi.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12096
+ },
  "5f6fe3ef06ae897058d74953f65cdb2a": {
   "text": "le travail que j'aime",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -6219,6 +7149,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15120
  },
+ "604effe4263d8843d06278859ff5f804": {
+  "text": "le téléphone portable",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "604fb36332b772adb35c02a4300101d9": {
   "text": "Il n'y a pas d'œufs à l'épicerie.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -6253,6 +7188,11 @@
   "text": "ça fait deux ans que j'apprends le français.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 13968
+ },
+ "60f135649bea4616d197f5e155b2842b": {
+  "text": "le chercheur, la chercheuse",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14832
  },
  "61192a0832137a6498a04b5070e87769": {
   "text": "J'ai maintenant ma propre chambre.",
@@ -6303,6 +7243,11 @@
   "text": "Les enfants regardent la télé dans le salon.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13680
+ },
+ "61db59c488bde2187cd8a8aea4ffb2ef": {
+  "text": "l'énergie solaire",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "61f4a5e448a618b6ec0a42d5edee010e": {
   "text": "tout va bien",
@@ -6454,6 +7399,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 14400
  },
+ "63b5d664618ccdd8dc6b8a9195e21dab": {
+  "text": "Merci pour le dîner, on s'est régalés !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15552
+ },
  "63e241d6da92d02316d765f0c443cfdb": {
   "text": "Le paysage de la Bretagne est magnifique.",
   "voice": "fr-FR-DeniseNeural",
@@ -6468,6 +7418,11 @@
   "text": "Elle a mis son manteau avant de sortir.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15120
+ },
+ "63f621a0ddd42c054336b520c421b77c": {
+  "text": "l'imprimante",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "640dcb02726f6ef3bf9dd4ddd32b5bab": {
   "text": "j'ai fait du café",
@@ -6539,6 +7494,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14976
  },
+ "64e1e06864146e8fd566fdbeee3e2274": {
+  "text": "gourmand, gourmet",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11520
+ },
  "650026c4e759a6906daa55b6c6591a85": {
   "text": "Nous adorons la plage.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -6609,6 +7569,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17568
  },
+ "65d79b402fd07819190026c3e47c401a": {
+  "text": "Il ne reste qu'une part de gâteau.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12672
+ },
  "65e74bf2299afefd1739afc0b3cb32a3": {
   "text": "la lampe",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -6634,8 +7599,18 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "668aaa195c32928efe5a0c50762114ff": {
+  "text": "le bouillon",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "6696398b0007cda3496ccca54070a39d": {
   "text": "les espèces",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "66c338d3e5d38a18fdbdf00bfcb8b46a": {
+  "text": "pratique",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -6694,6 +7669,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "678cd443b45be1453a5f4a6ce3cb6c65": {
+  "text": "la tablette",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "67a35ca436edfab06eb39a65e2f809fa": {
   "text": "Mes loisirs ? La musique et le cinéma.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -6739,6 +7719,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 19008
  },
+ "680d620fc3beeae63c119a8f18cf78ff": {
+  "text": "couper",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "681f1997f1c7e1397d252f1197c73e71": {
+  "text": "Je n'aime pas la viande rouge, je prends mon steak bien cuit.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20304
+ },
  "683add030424a5ba45aa147f2187da7a": {
   "text": "la dune",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -6748,6 +7738,16 @@
   "text": "jusqu'à",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "686593cd277b65f197ad5f4e69d6e8f6": {
+  "text": "Je voudrais mon steak à point, s'il vous plaît.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15264
+ },
+ "6867173a537c71ef797435e1caf5ede8": {
+  "text": "fonctionner = marcher bien, mal",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16992
  },
  "6884673be50b6f2f5d98b736700a093b": {
   "text": "la calorie",
@@ -6834,6 +7834,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "69b7031b19384be9b845e625b414e366": {
+  "text": "Je ne peux en dire que du bien.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "69c3cfec3bf8b31e7425928242215e00": {
+  "text": "Quand les enfants seront grands, ils auront tous un robot.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18864
+ },
  "69cc8e2e4ed4633c7f477408248d9d94": {
   "text": "en coton",
   "voice": "fr-FR-DeniseNeural",
@@ -6854,6 +7864,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21600
  },
+ "6a3b9147e06ce96a000061c8fda2b2e9": {
+  "text": "le GPS",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "6a6c0fec893bbb9283d44c6ded6a29e3": {
   "text": "la moustache",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -6861,6 +7876,11 @@
  },
  "6a981669ac7cf64736ea95b4a049b433": {
   "text": "j'ai pris du paracétamol",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "6a9bca12f5d85bf048bf3484fd55e019": {
+  "text": "On a volé mon vélo.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -6893,6 +7913,21 @@
   "text": "Il est léger. ≠ Il est lourd.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 15264
+ },
+ "6aed529b69c0dfa3a9226c3296f19e51": {
+  "text": "Merci pour ce repas, nous nous sommes bien régalés !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16848
+ },
+ "6aeeb2ccc7960886a31f9ed1c995f205": {
+  "text": "l'aubergine",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "6aef964a79e6d9bd640cfb7830a554c2": {
+  "text": "Il est frais.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "6af3a073d594a62795d9db93af22c3cc": {
   "text": "Vous vous douchez le matin ou le soir ?",
@@ -6929,6 +7964,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "6b3eebe1de9a84370d1128602a04ae92": {
+  "text": "Internet marche mal aujourd'hui, je ne peux pas regarder la vidéo.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21024
+ },
  "6b4146f1280cf3daf91dd4f4c26a1268": {
   "text": "Le premier mois de l'année, c'est janvier.",
   "voice": "fr-FR-DeniseNeural",
@@ -6953,6 +7993,11 @@
   "text": "avant de + infinitif, avant + nom",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 18576
+ },
+ "6b803e1e68a41699a13258a54bdec2bb": {
+  "text": "l'évolution",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "6b96e5890490791257bfec0c4c3a8b2b": {
   "text": "un défaut",
@@ -7059,6 +8104,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "6d4afb3e12ea29847ea1162952371fd5": {
+  "text": "Faites attention au four, il est très chaud.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15984
+ },
  "6d521fd0319aac57b19c0f815fcb2289": {
   "text": "un musée",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -7099,6 +8149,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "6d9c9322b71ef06835fb60226112958a": {
+  "text": "robotisé",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "6d9ea3f30dfd67fea11aab40c3050109": {
   "text": "Quelle est votre nationalité ? – Je suis polonaise.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -7108,6 +8163,11 @@
   "text": "Il fait de la course à pied tous les jours, il a mal aux jambes.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19872
+ },
+ "6dfb64fa0e7c8135485b1d6b8605c446": {
+  "text": "végan",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "6e14593b0a80447fd66c66853ffc33e8": {
   "text": "Mes loisirs ? La musique et le sport.",
@@ -7164,10 +8224,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "6f3c1bab10badd65439a55cc91a9c4b1": {
+  "text": "Je mange de la viande, mais ma sœur est végétarienne.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17424
+ },
  "6f3f0a143d64cf71846b161efebcf527": {
   "text": "12 h 00 : il est midi.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 14256
+ },
+ "6f5d8a61651324cdd08369bf0a6c8e81": {
+  "text": "Les médecins l'utilisent pour voir l'intérieur du corps.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16128
  },
  "6f84cfc37b26e30df7990963ddd24c8b": {
   "text": "Je n'ai pas de fourchette pour manger mes pâtes !",
@@ -7178,6 +8248,16 @@
   "text": "indépendant",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "6f9eb096a3ca1352a711b72aedb325a5": {
+  "text": "Il est défendu de fumer dans les restaurants.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13392
+ },
+ "6fa834face7289d86a28df4502a61e79": {
+  "text": "C'est scandaleux de payer aussi cher !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14256
  },
  "6faf3641dac820174ae975fb57fb0c38": {
   "text": "Nous avons voulu partir plus tôt.",
@@ -7248,6 +8328,11 @@
   "text": "un conjoint, une conjointe",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 13680
+ },
+ "708b812d2293569466d915e25c2a1078": {
+  "text": "Dépêche-toi, le film commence !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14400
  },
  "70a0b27d0c86be77b81a1efd3cde63fd": {
   "text": "la plante",
@@ -7339,6 +8424,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19872
  },
+ "719471247c3dadd26f63f2a17e931e75": {
+  "text": "— Vous avez des enfants ? — Oui, j'en ai trois.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18288
+ },
  "71980eb1f9566ed13ee63883645eb98e": {
   "text": "le train",
   "voice": "fr-FR-HenriNeural",
@@ -7378,6 +8468,11 @@
   "text": "un voisin, une voisine",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 15408
+ },
+ "722fef6c092162877c4f20ac4547f583": {
+  "text": "Je n'ai pas reçu ton mail, tu peux le renvoyer ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15984
  },
  "723497caf07cfd871bc68804a9057981": {
   "text": "J'habite loin de mon travail.",
@@ -7421,6 +8516,11 @@
  },
  "7285caf3c25b151e3eb814dc7c643361": {
   "text": "malade",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "72977557c7f7a54f26c28b98b28fe067": {
+  "text": "l'imprimante 3D",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -7484,6 +8584,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "737efdfd47bf9f12706be63497fa8bbd": {
+  "text": "un gourmet",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "737f05b82ca41fb69e523eb2c237ea9e": {
   "text": "la salle à manger",
   "voice": "fr-FR-AlainNeural",
@@ -7493,6 +8598,11 @@
   "text": "Ce studio est pire que l'autre : il est plus sombre et plus bruyant.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 20016
+ },
+ "7386f784046d8ce18999a45364c3a8f7": {
+  "text": "commander des plats",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "738837c7fc6319c4c026df0d51050c79": {
   "text": "le Sénégal – sénégalais",
@@ -7504,6 +8614,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "739d136bc839bdf3d067d65ccf5e6307": {
+  "text": "si + présent → futur simple",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13392
+ },
  "73a02f866bc0c84d7d02411c4d8d6544": {
   "text": "cette valise est trop lourde.",
   "voice": "fr-FR-BrigitteNeural",
@@ -7513,6 +8628,11 @@
   "text": "une jupe longue",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "73e3d9ac2ba38bd2d2b03702b3ed19b4": {
+  "text": "Si mon ordinateur tombe en panne, je prendrai le tien.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20448
  },
  "73ed5789bcc88eef12e6e3607f4145cf": {
   "text": "C'est quelqu'un de discret.",
@@ -7544,10 +8664,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "745c23b44b922b7514e12fcc5dd00fe0": {
+  "text": "l'intelligence artificielle",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13392
+ },
  "74613104e15bdb19e260e255d065c503": {
   "text": "Nous sommes de Cracovie.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "7474ff8f798d54672542fff3cbe58137": {
+  "text": "En voyage, mon téléphone est indispensable : je ne peux pas partir sans lui.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 25344
  },
  "74752a625e7cc80fca658e37679e29bf": {
   "text": "Il a perdu son téléphone dans le train.",
@@ -7583,6 +8713,11 @@
   "text": "Mon portefeuille est dans mon sac.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11376
+ },
+ "750b913278d469078f266c47363ce4b5": {
+  "text": "— Il y a de la crème dans cette soupe ? — Oui, il y en a.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20304
  },
  "75278c60a19b0a39dd44dc2e7a339a6d": {
   "text": "têtu",
@@ -7659,6 +8794,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 13968
  },
+ "75edeac1517778e96ccef154b54c865d": {
+  "text": "Enfournez le gratin pour trente minutes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13968
+ },
  "761742e49866ceefa3723b66199fe950": {
   "text": "un euro, deux euros, trois euros, six euros, dix euros",
   "voice": "fr-FR-AlainNeural",
@@ -7704,15 +8844,35 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11376
  },
+ "768e5d25b1c6ae8a6cc5a70a27b14970": {
+  "text": "Dans mon couscous, je mets des légumes et des pois chiches.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20304
+ },
+ "76a8d6ec21308262e272979f35cf2f04": {
+  "text": "les poireaux-vinaigrette",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "76b2a066d4e0122c7f65ba2fb7baa11b": {
   "text": "Je suis arrivé il y a deux ans.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 14544
  },
+ "76d1ae4bed25fbd99f8a00f5777dd0f9": {
+  "text": "Cette machine à café ne fonctionne plus, elle est en panne.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20880
+ },
  "76d70dd4cf5e90f8147be8cf09d1ad42": {
   "text": "Il a ouvert la porte, et puis il est sorti.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 18576
+ },
+ "76e44f7aad35c522dfdca2cf16fdac7f": {
+  "text": "la technologie",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "7701d88aa3e9fc64480f29a70f92182c": {
   "text": "l'équipe",
@@ -7869,6 +9029,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19008
  },
+ "7915d04a46fbba83e13cbbcf7dd8a73b": {
+  "text": "Mon robot est autonome : il fait le ménage tout seul.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18144
+ },
  "791f0c064b63589efd2760109e672d80": {
   "text": "Demain, c'est le premier octobre.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -7944,6 +9109,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11808
  },
+ "7a0381511b24d042daebb3db75c4934f": {
+  "text": "Il est indispensable de laver les fruits avant de les manger.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20160
+ },
  "7a3bb6685b999ced7d4f201050b2b96f": {
   "text": "un plombier",
   "voice": "fr-FR-BrigitteNeural",
@@ -7993,6 +9163,11 @@
   "text": "C'est une entreprise qui cherche des informaticiens.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 20448
+ },
+ "7b51d3e562db56bea54a65f0018e680a": {
+  "text": "sortir du four",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "7b6881f06988c06df73b1ba0ed5cf0bb": {
   "text": "Ce matin, je suis allé chez le dentiste.",
@@ -8149,6 +9324,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 25200
  },
+ "7d110b017dfc32406b46b3170036032a": {
+  "text": "Vous ne devez pas entrer dans la cuisine.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12240
+ },
  "7d2183db156c4269d3619528965904a6": {
   "text": "une fraise",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -8194,6 +9374,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11808
  },
+ "7d70692c8fd2895c7c1a65cfefa0f581": {
+  "text": "Je ne mange que des légumes, jamais de viande.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15552
+ },
  "7d7747171fba010df2591a105b9cc13b": {
   "text": "C'est un petit sac noir.",
   "voice": "fr-FR-BrigitteNeural",
@@ -8224,10 +9409,20 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 25488
  },
+ "7dd54a9035502a3d95c4107e11fcb534": {
+  "text": "les raisins secs",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "7dd7515f5483434487ed2ee4868f129f": {
   "text": "le mien, la tienne, les siens…",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 19440
+ },
+ "7ddb57293c80d090a348af566f4577fe": {
+  "text": "la batterie",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "7ddf28bc70690c08901286717bb0803a": {
   "text": "alors que, alors qu'",
@@ -8244,10 +9439,20 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 12816
  },
+ "7e1793116764d2b5196850aa9641cce6": {
+  "text": "Ce soir, elles regarderont un film de science-fiction.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19152
+ },
  "7e1a48a32a4dc98d3e7b3f7eaf415c76": {
   "text": "le fauteuil",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "7e313776e8fe5fc366ceef3f9dc26c80": {
+  "text": "Il faudra partir tôt, il pleuvra l'après-midi.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18144
  },
  "7e3fbc91472111cb455668079bc6590e": {
   "text": "Le chien dort sous la table.",
@@ -8314,6 +9519,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 22752
  },
+ "7f5eb8d12f5e6f814b8971b54a4d90f0": {
+  "text": "le radis",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "7f656de5a5bfe5ec729ab761458cee44": {
   "text": "un gâteau → des gâteaux",
   "voice": "fr-FR-HenriNeural",
@@ -8328,6 +9538,11 @@
   "text": "Marek est polonais, Claire est française.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 17424
+ },
+ "7f8f297e7ed323745dcc81c382feccd2": {
+  "text": "Quand nous serons à Nice, nous irons à la plage.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15840
  },
  "7fb9ed784e5e1c27cb72945ee5c2107b": {
   "text": "chaque jour, tous les jours",
@@ -8349,10 +9564,35 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "80032f05f8e9d0ffd02ea97ef46b0d28": {
+  "text": "les myrtilles",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "80162604cb33d4efd11113e1959ec2b4": {
+  "text": "la soucoupe volante",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "801b352459128dadc5deec74fad66d7b": {
+  "text": "Depuis l'été, elle ne boit plus que du thé.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15408
+ },
  "8026313609a5c92019b18fd1f51b5bcf": {
   "text": "j'ai beaucoup de travail",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 13824
+ },
+ "803e49481d3df05b73f500788aca4b8f": {
+  "text": "une pincée de sel",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "805b69925576b4097c72fa968643051b": {
+  "text": "le robot",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "805bed40113b9de618d92b33b3e259eb": {
   "text": "s'il pleut demain, je reste à la maison.",
@@ -8383,6 +9623,11 @@
   "text": "juillet",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "80a5ce4d48add60b29d3329c280e7821": {
+  "text": "Dans le futur, chaque cuisine aura une imprimante 3D pour préparer les repas.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 27936
  },
  "80b28a112af86c9f3cb5a232b5f40d61": {
   "text": "Ça te dit d'aller au musée dimanche ?",
@@ -8444,6 +9689,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "81965424674a88e3186585ca35fe4afa": {
+  "text": "la clé USB",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "819b0ccb6e272283705fe5cb1f1ac35d": {
   "text": "une vache",
   "voice": "fr-FR-DeniseNeural",
@@ -8489,6 +9739,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13824
  },
+ "822166597937b2171eec2a82556035c6": {
+  "text": "— Vous avez une voiture ? — Oui, nous en avons une, mais elle est vieille.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 26352
+ },
  "82309490d53963e9ee0b9ed3d15ff440": {
   "text": "Après la fête, il y a beaucoup de vaisselle : des assiettes, des verres…",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -8518,6 +9773,11 @@
   "text": "s'inscrire",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "82b38c534b49743e288dc40ec83564ca": {
+  "text": "Quand tu auras ton diplôme, tu chercheras du travail ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17568
  },
  "82bc9e77f67ee0eeb89b9de8c3001f86": {
   "text": "Il y a combien de pièces ?",
@@ -8584,10 +9844,25 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13536
  },
+ "838618f4a5e5924fcaa79bd44e5063c1": {
+  "text": "Il est nécessaire de réserver le samedi soir.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17424
+ },
+ "83b65bfe45770f50208eb7bb251a1b0b": {
+  "text": "Ce bistrot n'ouvre que le soir.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12096
+ },
  "83b74bf6f066f7e951793bd53bbd0d47": {
   "text": "J'aime beaucoup le dé.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "83b76ec119dd36d503bbcf8d3392ebdd": {
+  "text": "En France, le service est compris, mais on peut laisser un petit pourboire.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 23184
  },
  "83bba9ec688982f7d9375aa2b9d27105": {
   "text": "Vous avez de la fièvre ? Il ne faut pas faire de sport.",
@@ -8719,6 +9994,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 14112
  },
+ "853b7ae8c019486c645d55bdb85b72c7": {
+  "text": "Dans le futur, on travaillera moins.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15264
+ },
  "853f51600ebe9db0613493aea472be3f": {
   "text": "début septembre, mi-septembre",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -8768,6 +10048,11 @@
   "text": "Tu n'as pas regardé la télévision ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11664
+ },
+ "85c5b97c4af340fbb70f769ef3bddbc7": {
+  "text": "C'est un régal !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "85c963e47ab7c17e3a5d50141d044706": {
   "text": "le musée",
@@ -8974,6 +10259,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15840
  },
+ "89561bfcfe97d7f1330421157e3c5ce5": {
+  "text": "ne… que",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "8957061fe7f436b190b69613fc66c566": {
   "text": "Ils ont été acteurs pendant dix ans.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -9029,10 +10319,20 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 28080
  },
+ "8a030ca35cab5f2157e616e3c59a9156": {
+  "text": "Tu sauras vite utiliser cette application, elle est simple.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21600
+ },
  "8a06eb671dc48fc0672ed975de11334c": {
   "text": "Septembre, octobre, novembre.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 19296
+ },
+ "8a3207ac039e3b31e82d32529f4e55ee": {
+  "text": "le site Internet",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "8a3c24ae6567fe9bb898548a307710d9": {
   "text": "un chien",
@@ -9074,6 +10374,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "8ab2660270b2ad13a1a30f06e0bf456f": {
+  "text": "Ma voiture est tombée en panne près de Lyon.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15696
+ },
  "8ad1a4731212722191da8e72d5af36a6": {
   "text": "les grands-parents",
   "voice": "fr-FR-HenriNeural",
@@ -9108,6 +10413,11 @@
   "text": "Pendant l'orage, nous sommes restés dans le chalet.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 16128
+ },
+ "8b49318e531cdeaa9570af4e9bc3c9f3": {
+  "text": "le colin",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "8b62979e25951a5b1a9db794b426fa60": {
   "text": "le ventre",
@@ -9144,6 +10454,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 23904
  },
+ "8bc62fef86a9a36b8943a57c7f0c7ad7": {
+  "text": "un appareil",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "8bd13b7696fee564f3dd0d3ba53eac63": {
   "text": "octobre, novembre, décembre",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -9163,6 +10478,11 @@
   "text": "Le studio est petit. par contre, il est très bien situé.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 24768
+ },
+ "8c396984a00cfe94a6bc33b0c540fe80": {
+  "text": "Un jour, il y aura des robots dans toutes les cuisines.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17424
  },
  "8c4dd49f83a3b4db7f96a5773522f373": {
   "text": "Je suis malade.",
@@ -9269,6 +10589,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 14112
  },
+ "8db6740bc08aa046ac7a4f0dbd93dba4": {
+  "text": "une betterave",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "8db90319be8a3e045dfe8f9fc7bb7df2": {
+  "text": "le restaurant étoilé, gastronomique",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17712
+ },
  "8dc98cd2e2c00f7640601e240105baf3": {
   "text": "Une glace à la vanille.",
   "voice": "fr-FR-HenriNeural",
@@ -9369,6 +10699,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "8f03a73af0b1373f554629fb715a8077": {
+  "text": "l'appli",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "8f0733cb184a4dc60318275e07f2739d": {
   "text": "– On est quel jour aujourd'hui ? – On est mercredi.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -9394,6 +10729,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21168
  },
+ "8f7c09a2657fde95fc512696a29c0d35": {
+  "text": "la semoule",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "8f80638efdc0048b812f77324b527ff0": {
   "text": "C'est le vent.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -9403,6 +10743,11 @@
   "text": "je ne peux pas venir",
   "voice": "fr-FR-AlainNeural",
   "bytes": 12096
+ },
+ "8f8ba1e2f87b333b46be27d12c6c1bd1": {
+  "text": "Je suis ravie de cette soirée.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11520
  },
  "8f95925577ab1568384d9e5ef36b05fd": {
   "text": "Ma fille joue de la guitare.",
@@ -9459,6 +10804,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17856
  },
+ "907ce7fd25e3a3c015cd55f8efbaff49": {
+  "text": "Je fais une soupe de lentilles rouges avec des carottes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18576
+ },
  "908f8bd3a1f359a3c667148fe93c2bf4": {
   "text": "faire, finir ses études",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -9468,6 +10818,11 @@
   "text": "Votre lieu de naissance, s'il vous plaît ? – Lyon, en France.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 25488
+ },
+ "90c341b9ce7729037d04a9b364139999": {
+  "text": "fabriquer",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "90c752c01c032e51d0886a7f0d8f9d29": {
   "text": "Ma tante est infirmière.",
@@ -9504,10 +10859,20 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "913586ad04cd95e30bcf5d14ad181cd9": {
+  "text": "Avec ce couscous, les enfants vont se régaler.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18720
+ },
  "918f2d3e52f77d93e605cbb29baf0aeb": {
   "text": "la peinture",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "91a239a34d076431ecb02b0a15808357": {
+  "text": "Avec une imprimante 3D, on fabrique des jouets.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18576
  },
  "91a7d881fd45226aa0279fe5fc35f31d": {
   "text": "Ma sœur a seize ans.",
@@ -9528,6 +10893,11 @@
   "text": "Le dimanche, on joue à des jeux de société.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 17424
+ },
+ "91ccc6b278d402cb47f2ecaaeaa76e65": {
+  "text": "l'avocat",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "91da97aac60ee9e7f15ee22a3ae6fbe0": {
   "text": "par contre",
@@ -9589,15 +10959,35 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 17856
  },
+ "9266b4fbd2e86257d2ed3af0790fff59": {
+  "text": "le smartphone",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "9275190fb7df8831c81cfc54f618e514": {
   "text": "tous les jours, tous les lundis",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 16416
  },
+ "928a317920c2d4757b6b299f22d6c06b": {
+  "text": "Il faut juste une pincée de cannelle sur le gâteau.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16704
+ },
  "92a6b737ddabdfbe0696491d23548918": {
   "text": "C'est anna point nowak arobase exemple point fr.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 21456
+ },
+ "92b8515ef99834299fe2eb7654b27191": {
+  "text": "Nous mangeons sur place, nous avons le temps.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16704
+ },
+ "92cf1fa8ca8bfb6b20421de758407f2d": {
+  "text": "Un jour, il y aura des robots dans chaque maison.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18000
  },
  "92fd9fe259e819fbb7c8ca8a82d129b4": {
   "text": "un jardin",
@@ -9664,6 +11054,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12096
  },
+ "93ebf52398f841af53ca7524eef3b468": {
+  "text": "Il ne mange pas de produits d'origine animale : il est végan.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20592
+ },
  "93f5b29137d8bf0cbc624543723b5e7d": {
   "text": "Paul et moi, nous sommes partis le 2 août.",
   "voice": "fr-FR-DeniseNeural",
@@ -9683,6 +11078,11 @@
   "text": "J'ai un très bon souvenir de mes vacances en Grèce.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 19584
+ },
+ "942b5109da25a1932412910edd71bf1b": {
+  "text": "— Vous prendrez des desserts ? — Oui. C'est quoi, le fondant ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 24048
  },
  "94428fa6e0c7de7449bd48e5af90b3d4": {
   "text": "la pluie",
@@ -9722,6 +11122,16 @@
  "94b82b95fc3d85f68dd804492db0b0c1": {
   "text": "à côté de",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "94c3b8a495343d97a6cf44844806cc69": {
+  "text": "C'est très pratique !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "94ca932d124c08d3310b3be68c6f47b6": {
+  "text": "le confit",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "94cf00f4f6c46e82019e23646262d21c": {
@@ -9774,6 +11184,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "95b6e86c8a7d60ef3098babd1495b5fb": {
+  "text": "une myrtille",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "962bd2695bca62a2354791de7283cb12": {
   "text": "Je suis fille unique.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -9788,6 +11203,11 @@
   "text": "Elle porte une chemise blanche.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12096
+ },
+ "96596741f0b70546e31949545eca984e": {
+  "text": "Coupez les carottes en petits morceaux.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11808
  },
  "965f20d3e21f2fcc0dad13803a601208": {
   "text": "La fête du Travail, c'est le premier mai.",
@@ -9814,6 +11234,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "967cf5faa3f4f3ac3d66e9aae45f0703": {
+  "text": "Dans vingt ans, nous habiterons dans une maison autonome.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19728
+ },
  "967e893c52f1ab49b6f441530a951c47": {
   "text": "salut",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -9829,10 +11254,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12240
  },
+ "97026794141e33b882163da2e7879539": {
+  "text": "Une navette va de l'aéroport au centre-ville.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18288
+ },
  "971ad67742edc880aa2a3ea71e7268ec": {
   "text": "bientôt",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "975a021601dc68032f21e392e7a6404f": {
+  "text": "Dans un avenir proche, les tablettes remplaceront les livres.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19584
  },
  "97a213773be9405e804000746e605031": {
   "text": "Il ne se rase pas tous les jours.",
@@ -9869,6 +11304,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 29088
  },
+ "981c0d606b57006df51bf6ab3a19d805": {
+  "text": "lavez-vous les mains",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "98345e35cf87e55ad33c0cf63f894225": {
   "text": "Je prends le bus 21 à l'arrêt Mairie.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -9894,15 +11334,35 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "98fba51993537f7249b9520c2232a3eb": {
+  "text": "Depuis son voyage en Inde, elle ne cuisine plus que des plats épicés.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 23328
+ },
  "990065fea589253e51491829560c40df": {
   "text": "devoir",
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "991020adb072d260e8324da0ebae7b84": {
+  "text": "Cet appareil ne fonctionne plus, il faut le réparer.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17568
+ },
+ "9927368f8b6d951182cbcc38977a2e67": {
+  "text": "La batterie de ce smartphone dure deux jours.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14976
+ },
  "9955e7967e10c4a98378b9b821e682a9": {
   "text": "Nous sommes partis le 2 août.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 14544
+ },
+ "995de8b0b7ee48f8d17d18abf74eac19": {
+  "text": "Je suis joignable sur mon portable toute la journée.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16272
  },
  "9965dea9bc5fbb2091d04a0720a744b4": {
   "text": "Je vais au Japon. Il vient du Japon.",
@@ -10054,10 +11514,25 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 14688
  },
+ "9b13aef13d10ca2024c21ca933aa3743": {
+  "text": "le mail = l'e-mail = le courriel",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14400
+ },
  "9b154800acc93fc90ed380ac62f11107": {
   "text": "un rhume",
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
+ },
+ "9b4439e2a600ec736033105ce5235d01": {
+  "text": "Nous n'avons que dix minutes pour déjeuner.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14400
+ },
+ "9b5cb358d3c46f61e6407c1829ad75fc": {
+  "text": "Ces petits fruits bleus, ce sont des myrtilles.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17424
  },
  "9b6ba78c68174e5c0927a44312a47f9b": {
   "text": "le neveu",
@@ -10144,6 +11619,16 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 27504
  },
+ "9ccff1336ee481c3ebb8f231f4f196c9": {
+  "text": "Dans le futur, les voitures seront autonomes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19152
+ },
+ "9cd46347518713f3111bab494368ba50": {
+  "text": "l'appareil",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "9cdb106df0dae4eb81373e24cfb9986f": {
   "text": "La station de métro est sur la place.",
   "voice": "fr-FR-BrigitteNeural",
@@ -10184,6 +11669,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "9d43633d80639ff976f9b7a1ba2c68d1": {
+  "text": "J'en ai acheté hier au marché.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12240
+ },
  "9d4b82233282b85b25dd304f280f4e9b": {
   "text": "On part en vacances en août.",
   "voice": "fr-FR-AlainNeural",
@@ -10198,6 +11688,11 @@
   "text": "Je trouve ça joli.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "9d671a2e1384205363326f7d66d15ccc": {
+  "text": "Je vous envoie un courriel avec tous les documents.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16992
  },
  "9d7fa03a1cd142b8e290378fc8cb8a77": {
   "text": "La gare est dans le centre-ville.",
@@ -10284,6 +11779,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 18288
  },
+ "9e3617106528de30d42729e78e6609c8": {
+  "text": "Ce traiteur ne vend pas que des plats à emporter : on peut aussi manger sur place.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25920
+ },
  "9e499b627ef81e37e996a08a59800422": {
   "text": "sur, sous",
   "voice": "fr-FR-BrigitteNeural",
@@ -10319,6 +11819,26 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11952
  },
+ "9ead00a66692bf736bdf6f640a270f6f": {
+  "text": "la téléportation",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "9ebf2359cac262c0e06c52645545ccd0": {
+  "text": "S'il fait beau demain, on mangera dans le jardin.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15552
+ },
+ "9ec3716a643d536b587e4207739384be": {
+  "text": "Quand tu arriveras, je préparerai le dîner.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14832
+ },
+ "9ecc1e443b5b47a13d66bc7e87b63010": {
+  "text": "L'intelligence artificielle peut écrire des textes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17280
+ },
  "9ed86bd9c992a84f7df624ad223f38cf": {
   "text": "Téléphone-moi avant de partir.",
   "voice": "fr-FR-DeniseNeural",
@@ -10349,6 +11869,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "9f367543edb0015a7c0692a9d30cdd36": {
+  "text": "Quand nous serons en vacances, nous éteindrons nos téléphones.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18864
+ },
  "9f47be4b4560930e1afbe4b72f5d77fa": {
   "text": "S'il fait beau demain, nous mangeons sur le balcon.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -10368,6 +11893,16 @@
   "text": "un écrivain, une écrivaine",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 16848
+ },
+ "9f7cf89924717bc7d45f6620881cdda9": {
+  "text": "Ah bon ? Tu n'as plus de smartphone ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15984
+ },
+ "9f823727cc093f4880742aa6c92a2b8e": {
+  "text": "déguster",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "9fb0edae896226cbbdf931f9241b46d3": {
   "text": "C'est fait.",
@@ -10459,6 +11994,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "a11afecd24fbec106cf004c74e2f5ec8": {
+  "text": "Cette découverte est révolutionnaire parce qu'elle protège la planète.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20448
+ },
  "a12eee242b30beb66781618078d7e2c7": {
   "text": "Où est l'arrêt de bus, s'il vous plaît ?",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -10498,6 +12038,16 @@
   "text": "en",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 3888
+ },
+ "a1a2d7d4c623969653cf8dbbfdf95314": {
+  "text": "je ne bois que de l'eau",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "a1d4609b71e670c10867f0098c964d9e": {
+  "text": "l'endive",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "a1db1bea6aa9a1ae1313bab38e6fce98": {
   "text": "En été, elle met une jupe et un tee-shirt.",
@@ -10609,6 +12159,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 14976
  },
+ "a330db595d4fc43ad691294e08669635": {
+  "text": "— Combien de myrtilles faut-il ? — Il en faut deux barquettes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21744
+ },
  "a33bf3c70b9735f1aae1ec4ffd053381": {
   "text": "Je voudrais une glace à la vanille.",
   "voice": "fr-FR-BrigitteNeural",
@@ -10618,6 +12173,11 @@
   "text": "C'est une bonne baguette !",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "a34ab46023ce39a15a96677d93909a41": {
+  "text": "Le houmous est fait avec des pois chiches.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12240
  },
  "a34f77b0f46e7ca96e2d3fa769e0c443": {
   "text": "Il me plaît. ≠ Il ne me plaît pas.",
@@ -10673,6 +12233,11 @@
   "text": "serrer la main",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "a3b4e10a8bd951692535d671c95cb8d3": {
+  "text": "Ce bateau fonctionne à l'énergie solaire : il utilise seulement le soleil.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 23184
  },
  "a3ba82182f81de2e31b45142e6814467": {
   "text": "une chemise",
@@ -10774,6 +12339,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12384
  },
+ "a4c1401025ade2dd16c9b9adcb301062": {
+  "text": "utile ≠ inutile",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11664
+ },
+ "a50366f3fb4d40a627d1726765bd8886": {
+  "text": "Dans ce pays, on mange beaucoup de poisson.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15840
+ },
  "a5067884f89a904d42eacbb4b4b517dc": {
   "text": "Il fait beau, on fait une balade dans le parc ?",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -10794,6 +12369,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 15696
  },
+ "a5794d9ba591e20ff39db3d40eaccd32": {
+  "text": "Mon téléphone est éteint, je ne suis pas joignable ce matin.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21312
+ },
  "a59ecb842b223f3b0dc21666f00841dc": {
   "text": "Il y a un cinéma à Lille ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -10808,6 +12388,16 @@
   "text": "Il a les cheveux gris et courts.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12240
+ },
+ "a5d24ab6376efee8299503bafd00e3da": {
+  "text": "le gratin",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "a5d781e731562791247cd27d06d1dd6e": {
+  "text": "le safran",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "a5ef9307c32ae9ff2fb5dafeb055e2d1": {
   "text": "Il n'y a pas de pain : je vais faire les courses.",
@@ -10854,6 +12444,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "a6add8cf525b95b95b9b37e3a0d99e5e": {
+  "text": "la tartiflette",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "a6addaafac8e03710706728bc5552850": {
   "text": "un chemin",
   "voice": "fr-FR-HenriNeural",
@@ -10863,6 +12458,11 @@
   "text": "Chaque été, nous allions à la mer.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15408
+ },
+ "a6bd14e193e6608f302f6ab31bf53289": {
+  "text": "Demain, je prendrai le train de huit heures.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
  },
  "a6bd1dad20c435c648a93d870d04d191": {
   "text": "un scénariste",
@@ -10878,6 +12478,11 @@
   "text": "un quartier",
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
+ },
+ "a6e69dfc507be5b095b091af8fbacec3": {
+  "text": "Quand nous serons à Paris, nous te téléphonerons.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16992
  },
  "a721d16a74c6a66d5bfb6e937ba5d26f": {
   "text": "quel, quelle, quels, quelles",
@@ -10934,6 +12539,21 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 14256
  },
+ "a81da22cef947e45c0ecb8b8524809ae": {
+  "text": "le pâté",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "a84634b7d9b6fa964c378e3e5e6ba400": {
+  "text": "Le téléphone sonne : tu peux décrocher, s'il te plaît ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21888
+ },
+ "a850764679ddf396d6859ad7c22d549d": {
+  "text": "grignoter",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "a857d3d63ede67ca33ee3c5da5815d8e": {
   "text": "Nous mangeons au restaurant.",
   "voice": "fr-FR-HenriNeural",
@@ -10979,8 +12599,23 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14400
  },
+ "a906b7353d0844e91aa0e8b6c668cb3a": {
+  "text": "le kiwi",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "a9105faa4507086c060cb0b5aead4892": {
+  "text": "Avec cette imprimante 3D, je fabrique des tasses et des jouets.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20448
+ },
  "a9293b2c419b04215549d86d32e2c6b6": {
   "text": "la cuisinière",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "a92d1548d88440686d0c73ceeee48a6b": {
+  "text": "l'invention",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
@@ -10988,6 +12623,16 @@
   "text": "j'adore le cinéma",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 12960
+ },
+ "a9398f56058c9abfa70220c073df516a": {
+  "text": "Mon portable n'a plus de batterie, je ne peux pas t'appeler.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19440
+ },
+ "a983447fd9519da022cbf78a6217f36b": {
+  "text": "la cannelle",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "a98d57f4a3d80a8412039aacd2c65a6b": {
   "text": "Paul est au Brésil.",
@@ -11059,6 +12704,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 13536
  },
+ "aa9380ad25d667a0e824cc54e0c8373c": {
+  "text": "automatique",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "aa94b9da7525262b09ffda122e1f80f0": {
   "text": "Je parle polonais et anglais.",
   "voice": "fr-FR-BrigitteNeural",
@@ -11073,6 +12723,11 @@
   "text": "menteur, menteuse",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12672
+ },
+ "aab86e6c440f06b1cbdfe53625c6f0e7": {
+  "text": "Le dîner est prêt, installez-vous à table !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17136
  },
  "aabe58873cebed24e9585e24fb10ea14": {
   "text": "une annonce immobilière",
@@ -11159,6 +12814,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 20448
  },
+ "ac3d1828848b4e032ed02a3f0b0f1b18": {
+  "text": "la groseille",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "ac674e007475cf8390b221e5d0880672": {
   "text": "Elle prend souvent le métro.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -11179,6 +12839,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 12240
  },
+ "aca1e9789068d46fe0571b87f97c4763": {
+  "text": "un bouquet de menthe",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "acb7a88bfaef796d2a84b1265fca9a81": {
   "text": "sur",
   "voice": "fr-FR-AlainNeural",
@@ -11188,6 +12853,11 @@
   "text": "Ma sœur est blonde. Et la tienne, elle est comment ?",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 26640
+ },
+ "ace55fdc3aa3da31952fef188047736a": {
+  "text": "Cette découverte est très importante pour la planète.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16848
  },
  "aceb97844bfbbcef1bff307680949144": {
   "text": "J'avais horreur de ça !",
@@ -11224,6 +12894,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 16992
  },
+ "ad32f6e9e5d14fd0d367861f67458c8e": {
+  "text": "la ratatouille",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "ad53e30b479005117a559019a9dbc3ca": {
   "text": "un canapé-lit",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -11253,6 +12928,11 @@
   "text": "Désolé, il n'y a pas de croissants aujourd'hui.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 20304
+ },
+ "adc94f3cfc081a04bae70d681bc2b375": {
+  "text": "le traiteur",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "adeb76f59eff4f40a3a78cc35738c0b9": {
   "text": "J'ai compris dès le premier jour.",
@@ -11284,10 +12964,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14112
  },
+ "ae73298a7e34cfa2a8ca8fadbffa23d7": {
+  "text": "— Tu veux du café ? — Oui, j'en veux bien.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
+ },
  "ae789dd11edd37af6ae5255169d6b8e5": {
   "text": "Elle connaît un bon électricien.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 14544
+ },
+ "ae7bd03c92eaba81e0f5c2a5d76da7de": {
+  "text": "quand + futur → futur",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "ae7fd3306caaa87351c2ef0b0d3a421f": {
   "text": "Le camembert et le chèvre sont des fromages français.",
@@ -11307,6 +12997,11 @@
  "aeb2b8268bb2b8afa58161cc6c21f1d4": {
   "text": "inoubliable",
   "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "aed376d478cd12739cdfadb21c2b3e10": {
+  "text": "cuire",
+  "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
  "aee564cd27cd40d63f32abbbeac52989": {
@@ -11329,6 +13024,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 23184
  },
+ "af41246e6e2d26b7dfe714691ccddd68": {
+  "text": "s'il fait beau, nous irons à la plage",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15264
+ },
  "af4cd3da274985d782969d1574f4e0b9": {
   "text": "beaucoup, beaucoup de",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -11348,6 +13048,11 @@
   "text": "tomber amoureux, amoureuse",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13680
+ },
+ "af9195b33f93e69a2dd7e7720c7ddcee": {
+  "text": "— Vous avez choisi ? — Oui, en entrée, je voudrais une soupe.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25488
  },
  "af9276e6e58e407851e1b260d0cd8865": {
   "text": "Mes grands-parents ont quatre petits-enfants.",
@@ -11394,6 +13099,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11808
  },
+ "b005f8e054d49738f2a66b6e0cefd219": {
+  "text": "le clavier",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "b022c7e086031f5a01d348cedfc9ac12": {
   "text": "Vous preniez le bus pour aller à l'école ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -11428,6 +13138,11 @@
   "text": "Elle est envieuse de mes vacances : elle veut partir aussi.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17856
+ },
+ "b08fef3e0b8ace2de69d2ce60bcc089a": {
+  "text": "Je n'ai plus de batterie, mon téléphone va s'éteindre.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17424
  },
  "b0963d67ee316a9bb1ffff591d84ca17": {
   "text": "Il n'a pas de femme : il est célibataire.",
@@ -11467,6 +13182,11 @@
  "b0ff8cef4bbd6bb8b92f1e7274e495a4": {
   "text": "en janvier",
   "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "b110664ac72e230666550a95f5431ab9": {
+  "text": "C'est une honte !",
+  "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
  "b1294b01f4b25ab12d837125c1e126c7": {
@@ -11543,6 +13263,11 @@
   "text": "l'odeur",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "b2338130c2e0cc25420162ec69e11fe0": {
+  "text": "Pour faire un couscous, il faut de la semoule, des légumes et de la viande.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 22896
  },
  "b24b144072d53035eff0a8c7b2c061fa": {
   "text": "J'habite au premier étage.",
@@ -11629,6 +13354,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15552
  },
+ "b3129bf5cdc43efcb19f3efd2261eb5f": {
+  "text": "une feuille de menthe",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "b322e99d69285c73b0ecb638e1197de2": {
   "text": "j'ai fait les courses",
   "voice": "fr-FR-BrigitteNeural",
@@ -11683,6 +13413,11 @@
   "text": "regarder une série, un match",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 13824
+ },
+ "b470cba568c4e075553a64e0e90cba40": {
+  "text": "Je ne suis jamais une recette de cuisine, j'improvise.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17712
  },
  "b49fca4a58245a6b26ad485c3809f011": {
   "text": "faire une visite",
@@ -11779,6 +13514,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
  },
+ "b5a428f637467589a4109191d5e815a0": {
+  "text": "le cumin",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "b5d6dbb0e14760d798a9898f99fc869c": {
   "text": "Mes parents adorent danser.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -11844,6 +13584,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "b672eed6da3820aa0ec29e7219a5cf87": {
+  "text": "Pour la soupe, j'achète trois poireaux et des pommes de terre.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18000
+ },
  "b6e8d4d38b1b4190e040ec46fdb3ec50": {
   "text": "au début, je ne comprenais rien, mais maintenant, ça va.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -11853,6 +13598,16 @@
   "text": "Ne pas manger dans la chambre.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "b6f478cc6b7b86b334e25f0fd8b105e5": {
+  "text": "laver",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "b6f9f077402e23602acbbd23ebe279f3": {
+  "text": "La voiture autonome est une innovation qui va changer nos villes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18720
  },
  "b7028a9689af4b0304de9cafe226a058": {
   "text": "Chez moi, nous sommes quatre.",
@@ -11913,6 +13668,11 @@
   "text": "Le lave-linge est en panne.",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 13536
+ },
+ "b7be7f12013d8a816f6e5da13bddd350": {
+  "text": "maintenant, je ne mange plus que du poisson",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
  },
  "b7ce37edc85bbdf4c42d53469008a8b5": {
   "text": "Il pleut, prends un parapluie !",
@@ -12039,6 +13799,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14688
  },
+ "b9dce6662225e3417a4fcd31c84a894a": {
+  "text": "— Combien de tomates voulez-vous ? — J'en veux un kilo.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17280
+ },
  "b9ea52711d7d7db0c4b9e850acc73f17": {
   "text": "Je pars dans cinq minutes.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -12144,6 +13909,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 20592
  },
+ "bb415fa62123c7465fad538733009ed7": {
+  "text": "contacter quelqu'un",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "bb44f0a5731544511652691d42cedf50": {
   "text": "Notre maison est ancienne, la leur est neuve.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -12158,6 +13928,11 @@
   "text": "Je voudrais six assiettes et six verres, s'il vous plaît.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 17136
+ },
+ "bb7b3769856433069740222ded4d3a34": {
+  "text": "à point, bien cuit, saignant",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14976
  },
  "bb97c536c2d58009c633e7c0ec1a7822": {
   "text": "Ici, les voisins sont moins bruyants que dans mon ancien quartier.",
@@ -12199,6 +13974,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11664
  },
+ "bbfc7cbd6085b2d41814aa8541396a2b": {
+  "text": "je me désabonne",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "bc1d47b3a6eb7fcdaf8210ea147b7d32": {
   "text": "Tu as raison. ≠ Tu as tort.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -12208,6 +13988,11 @@
   "text": "mettre",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "bc4cc2ba40d4f8976b2ca32d2193d01e": {
+  "text": "une barquette de framboises",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12672
  },
  "bc68b31f94166d422014bb9b6e0352c9": {
   "text": "un jean",
@@ -12231,6 +14016,11 @@
  },
  "bc8dca9b007216c006cf12fbc60e624d": {
   "text": "Je suis devenu écrivain.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "bc950d90606b48a36cd6a01a8fdbc8da": {
+  "text": "une boule de glace",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -12258,6 +14048,11 @@
   "text": "Sortir les poubelles le mardi.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "bce5722de70229a31f71078da4952021": {
+  "text": "inventer, l'inventeur, l'inventrice, l'invention",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 24624
  },
  "bce9ce90a3e74a06424152199ea979ec": {
   "text": "Sur la plage, il y avait beaucoup de touristes.",
@@ -12319,10 +14114,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12096
  },
+ "bd8ca99c06ad6204fd919a6992d23fc7": {
+  "text": "D'abord, préchauffez le four à 200 degrés.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 17712
+ },
  "bd9caaa4f8cb4a44f792f18e6c0f58eb": {
   "text": "Un café avec du lait, s'il vous plaît.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 14112
+ },
+ "bdbf8a46dced10b67dfbf4440189ac6c": {
+  "text": "Dans le futur, cette invention permettra de voyager plus vite.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 24480
  },
  "bdd0e84ff01ebfa022c0bdc9df4df64e": {
   "text": "Nous allons déménager à Lille en septembre.",
@@ -12359,6 +14164,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "be0a146f1e275677e32778a4791163d1": {
+  "text": "c'est très utile",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "be25b2c9267ec5d4510a16921afe0df8": {
+  "text": "Vous avez l'obligation de porter un tablier.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16992
+ },
  "be4f2e6c95a1aef69dc6cd01bc9929e4": {
   "text": "un manteau",
   "voice": "fr-FR-HenriNeural",
@@ -12388,6 +14203,11 @@
   "text": "les cheveux gris, bruns, longs, courts",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19440
+ },
+ "bea62636231e66f3510a516641472770": {
+  "text": "Le barszcz est une soupe polonaise à la betterave.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16416
  },
  "bec5b8a0944d8e198de31f97e1e47578": {
   "text": "La maison était petite, mais le jardin était grand.",
@@ -12423,6 +14243,16 @@
   "text": "paresseux, paresseuse",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 15408
+ },
+ "bf2831656a307f20dc2d02a3c78058bf": {
+  "text": "Ça paraît loin, la vie en 2080 !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17712
+ },
+ "bf32f97b213596087d754b6f299da5d7": {
+  "text": "— Ça vous a plu ? — Oui, c'était très bon !",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16560
  },
  "bf39d1641c1573252476fe7db4ae2530": {
   "text": "Interdiction de fumer dans le hall.",
@@ -12479,6 +14309,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 16416
  },
+ "bfdf0f36ffa7be666fdd2b30ce6b3413": {
+  "text": "ajouter",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "bff4775bc09027b1d0f0e71af5654d2c": {
   "text": "Ce soir, nous allons manger au restaurant.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -12498,6 +14333,11 @@
   "text": "Le bureau est à droite du lit.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "c01ac01ddf33aac4696ea14dc989c9d8": {
+  "text": "Ce robot permet de faire le ménage sans effort.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
  },
  "c026aa8d29833837db630d46e568d752": {
   "text": "mercredi",
@@ -12529,6 +14369,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 11232
  },
+ "c0d55eede119e49f019c1527831b9a9e": {
+  "text": "mon téléphone marche bien",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "c0ee157cbb9fddc0afa7c07304437624": {
   "text": "Nous habitons rue Victor Hugo.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -12548,6 +14393,11 @@
   "text": "Ce prix inclut les charges ? – Oui, tout est compris.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21888
+ },
+ "c13a980e7ec947e4aa383b1d16d24263": {
+  "text": "Mon vieux téléphone marche encore bien.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13824
  },
  "c16bde5fa5003ba68184aaa162f0571f": {
   "text": "Je paie mon loyer le premier de chaque mois.",
@@ -12599,6 +14449,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16272
  },
+ "c200a56c8981fa3edcf3a897dc9a20df": {
+  "text": "la choucroute",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "c206b4e383b7e8f0aae1480b50db69e9": {
   "text": "Je n'aime pas beaucoup le sport.",
   "voice": "fr-FR-BrigitteNeural",
@@ -12638,6 +14493,11 @@
   "text": "la Chine – chinois",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "c26660d786fc5ddc0e9e4ce287aface7": {
+  "text": "Tu peux télécharger les photos de la fête sur ce site.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 18576
  },
  "c26dc0bc3faac21396f6653712770376": {
   "text": "Il faut manger des fruits et des légumes tous les jours.",
@@ -12709,6 +14569,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 14544
  },
+ "c32468118220524d91b197ccd9f89e01": {
+  "text": "Elle partage des photos de ses plats sur les réseaux.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14976
+ },
  "c377db56bd8714aec741bd9b3da2c58e": {
   "text": "je ne me lève pas tôt",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -12774,6 +14639,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "c484e2b9fc33e3d98acc5811da936f6b": {
+  "text": "un traiteur",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "c4a15124a03f9259a3d0743ba21cc7dd": {
   "text": "un magasin",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -12819,6 +14689,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 25776
  },
+ "c545ca7448bec05e04455e9459d34a7b": {
+  "text": "le SMS = le texto",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12960
+ },
  "c55ad05ad07d54125ad2875e64122a70": {
   "text": "une exposition",
   "voice": "fr-FR-HenriNeural",
@@ -12833,6 +14708,16 @@
   "text": "Il y a de la salade dans mon assiette.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 16704
+ },
+ "c58a4f87b6629acb15abc12a98d5c487": {
+  "text": "une voiture autonome",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "c58afdaa41c5425958bfb24bace4bd6b": {
+  "text": "la courge",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "c58d5721a0334966cd7b86a2c8316f7b": {
   "text": "Tu aimes le sport ?",
@@ -12853,6 +14738,16 @@
   "text": "J'ai un rhume et je tousse un peu.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "c5c644a326f6b115740c2f1ac013b8b0": {
+  "text": "Demain, tu prendras le bus de sept heures ?",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17856
+ },
+ "c5dc3e619ee2991d02f9a25d91f44aa2": {
+  "text": "Je n'ai pas le temps de cuisiner, j'achète des plats chez le traiteur.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22320
  },
  "c61c2c762a041bdb0c44cd726777e4f0": {
   "text": "Demain, je vais courir, même s'il pleut.",
@@ -12934,6 +14829,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "c70a2e987b37ee9a3efc3095b17a0c72": {
+  "text": "la menthe",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "c7102278b15f484e7689195e1f46e96d": {
   "text": "Pour faire une omelette, tu casses d'abord les œufs, puis tu les bats.",
   "voice": "fr-FR-DeniseNeural",
@@ -12948,6 +14848,11 @@
   "text": "faire le ménage",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11664
+ },
+ "c790b2aa20ebd89c01d8bb2af8f407b8": {
+  "text": "En France, les gens dînent assez tard.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14112
  },
  "c7985204c45e370743919add60f95109": {
   "text": "quand",
@@ -12964,6 +14869,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 20592
  },
+ "c7caf2e6dc0a33d6671929b861cbe343": {
+  "text": "décroche",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "c7db9019cf45c45fa0c7ab155ead778c": {
   "text": "S'il y a un problème, envoie-moi un message.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -12978,6 +14888,11 @@
   "text": "J'achète un sirop contre la toux à la pharmacie.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 15696
+ },
+ "c7f15ee5e473e00d8e20a0f4edadb21e": {
+  "text": "être, tomber en panne",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12384
  },
  "c80713d9b7750ccff9de1940663fc3aa": {
   "text": "faire une randonnée, une via ferrata",
@@ -13029,6 +14944,16 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 22320
  },
+ "c8bc4dcb058dd41041deaf26898c4dbe": {
+  "text": "Avec l'énergie solaire, nous payons moins d'électricité.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21600
+ },
+ "c8bca711eb09e5632e0f7b12a74fdf2e": {
+  "text": "je n'en mange jamais",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "c8c834a02674d79a222aa843ddddc87b": {
   "text": "deux euros",
   "voice": "fr-FR-AlainNeural",
@@ -13069,6 +14994,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "c90a86e4e95b7da300a2a647e74c434c": {
+  "text": "Si tu viens samedi, nous irons au salon des innovations.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19152
+ },
  "c90fd34432dfbd870a6c29d2820911fb": {
   "text": "avoir",
   "voice": "fr-FR-BrigitteNeural",
@@ -13101,6 +15031,11 @@
  },
  "c9b0decacb92a3ae9e3408fbe3d775ed": {
   "text": "Je préfère la mer.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "c9ca0bbd8a3d987eeeb19ebbb9dfb3a4": {
+  "text": "la banane",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -13189,6 +15124,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 16848
  },
+ "cb27ee5cadc384671ed15418b0607049": {
+  "text": "gourmet",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "cb2844e06ecc5ce2a723aa6cc68ff410": {
   "text": "le Vietnam – vietnamien",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -13199,10 +15139,20 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 15264
  },
+ "cb34f45e88b591d94132d13636ae425a": {
+  "text": "un steak saignant",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "cb3b097626c6195cfb66704626d360fa": {
   "text": "Il est arrivé à la fin de la réunion, quand tout le monde partait.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 25776
+ },
+ "cb55ed7b33554b27092fa5e9fbf1af0d": {
+  "text": "Il est indispensable de réserver une table le samedi soir.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18576
  },
  "cb5bdd8a95815277538529f2b6b22110": {
   "text": "J'habite au Japon.",
@@ -13214,10 +15164,25 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 13824
  },
+ "cb7d1fa77152191734d27cb86a6c8275": {
+  "text": "bien cuit",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "cb883a096b2fff875b3f73b8a0df6d40": {
   "text": "Il pleut : on joue à un jeu de société ?",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16992
+ },
+ "cb8ed92deb8abd463fb7368efbedd4d7": {
+  "text": "Mon frère est très gourmand : il prend toujours deux desserts.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20304
+ },
+ "cb970010a9a822ef25d392293a7ece90": {
+  "text": "Cet appareil ne sert à rien, il est complètement inutile.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21600
  },
  "cbc0f0ba67bd12970f3995eafe561b6b": {
   "text": "Tu as habité longtemps à Paris ? — Oui, pendant dix ans.",
@@ -13304,6 +15269,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 12384
  },
+ "cc851a2393b8844e5d333e536158d21c": {
+  "text": "Quoi ? Tu pars demain ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "cc967d728d2f9c0a7c011b09e372819a": {
   "text": "À la fête, je n'ai parlé à personne : j'étais trop timide.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -13322,6 +15292,11 @@
  "ccc4b09a02f43e41948b4981cde29f49": {
   "text": "tu veux un café ?",
   "voice": "fr-FR-AlainNeural",
+  "bytes": 11232
+ },
+ "ccc4e2904c3562a39cafd814179dd7b3": {
+  "text": "oui, j'en ai un",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "ccca2453004cb3645fe263232cf20e98": {
@@ -13364,8 +15339,18 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21600
  },
+ "cd2069d08c8aa9dcfcd8571117844239": {
+  "text": "Je ne peux pas imprimer : l'imprimante est en panne.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16992
+ },
  "cd35a836ec151b7076e9122056c3f219": {
   "text": "envieux",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "cd39eb7524426674e17ccc97e72559a5": {
+  "text": "je n'ai plus de batterie",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -13384,6 +15369,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 21456
  },
+ "cd5f75c85f8c9ad3d434ccc09e44fa3b": {
+  "text": "télécharger",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "cd73431334a03259e1e9bb9f7bc93e14": {
   "text": "En France, on paie à la fin du repas.",
   "voice": "fr-FR-DeniseNeural",
@@ -13398,6 +15388,11 @@
   "text": "les enfants",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "cdcbe53007624d5549a9886549bd9652": {
+  "text": "Pendant mes vacances, je serai joignable seulement par courriel.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22896
  },
  "cde2760ed5c97e33f07d99af27610f9f": {
   "text": "Nous ne connaissons pas encore la ville.",
@@ -13419,10 +15414,20 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12528
  },
+ "ce0938c93f2d2ecbd8818560a468623f": {
+  "text": "se régaler",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "ce106b16bbbfb54aa57563a93085fcf5": {
   "text": "J'achète le poisson.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 13248
+ },
+ "ce18bdfa079d91c012ecf5cc5de77075": {
+  "text": "la myrtille",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "ce1bec1571f6bd3383aef5d849d9e084": {
   "text": "équipé",
@@ -13514,6 +15519,16 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19872
  },
+ "cf584e5d73a8e3950f4211309c9a9146": {
+  "text": "Dans cette cuisine, vous avez l'obligation de porter un tablier.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 22608
+ },
+ "cf588b94f2326902023fabac36c8444f": {
+  "text": "C'est le bras.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "cf7b1bdd7c186497d336f916448c485b": {
   "text": "le Japon – japonais",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -13564,6 +15579,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 19872
  },
+ "d060cf20b25df0e552ad8968c3f1b277": {
+  "text": "il est défendu de, vous ne devez pas + infinitif",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 19728
+ },
+ "d0626f291512eac372501d53e7113687": {
+  "text": "en Pologne, on mange beaucoup de soupe",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
+ },
  "d0772030b4e74ef36407da091c70b6d3": {
   "text": "Le musée est ouvert du mardi au dimanche.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -13578,6 +15603,11 @@
   "text": "rond, ronde",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12240
+ },
+ "d0da483068dab6e7590c2d81ca4ba20b": {
+  "text": "Vous ne devez pas entrer dans la cuisine sans tablier.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 15696
  },
  "d0f753642f181ca508fbb2f88456d56e": {
   "text": "gentil, gentille ≠ méchant, méchante",
@@ -13604,6 +15634,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 41472
  },
+ "d15d5a8941261719a9a21b293d4f3f2b": {
+  "text": "le gingembre",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "d167d6ff7ebbc32da61fceb1ff98cbcb": {
   "text": "Ils ont un compte Instagram.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -13628,6 +15663,11 @@
   "text": "Il fait laid.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "d1aeac0f1de7dcce371e45c272712cca": {
+  "text": "Une tablette est très utile pour les étudiants.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16416
  },
  "d1d6bb42e7893a065092a8e1ff0240eb": {
   "text": "une boulangerie",
@@ -13719,6 +15759,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 15264
  },
+ "d3560a4377aac86e627602ef3016a818": {
+  "text": "allergique",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "d3667c783607fa43c9cc6bcbe3f726b0": {
   "text": "j'ai un frère et une sœur",
   "voice": "fr-FR-DeniseNeural",
@@ -13729,15 +15774,30 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 19440
  },
+ "d37b99229778807f8634e839532a439b": {
+  "text": "se désabonner",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "d38e1b688d5eae810c757ec0848bd9d7": {
   "text": "Pour la quiche, j'achète deux courgettes et des tomates.",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 18000
  },
+ "d3b0c46e35da0019dedabce411c425aa": {
+  "text": "il faut réserver une table",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11808
+ },
  "d3b13491394f674af77f7c378b4cdf2b": {
   "text": "Nos robes sont pareilles.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 13680
+ },
+ "d3b313a471809a23723b2d8a7fbd3c1a": {
+  "text": "une imprimante 3D",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "d3bc98fbbbdb2f4848f80e18ea734870": {
   "text": "Elle achète des légumes chez l'épicier.",
@@ -13784,10 +15844,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "d44c6094f457f9acbad515ce5cd9d11f": {
+  "text": "le pronom en + quantité",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13104
+ },
  "d452798adf2263d2b2fb3b2e0234bac8": {
   "text": "Dans cette famille, chaque enfant a un caractère différent.",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 24624
+ },
+ "d45a0ede8e4a20c89b2f17673c9a313a": {
+  "text": "J'ai eu un coup de cœur pour ce petit bistrot.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 15408
  },
  "d45f886a3b38bd911ddb65a064342b7e": {
   "text": "Marc est célibataire, mais Léa est en couple.",
@@ -13803,6 +15873,11 @@
   "text": "où",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "d48fa9cc4927a7d7c6dec3646bc2fe3b": {
+  "text": "Ce soir, je prépare une soupe de lentilles.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16128
  },
  "d4906f91d45238ef04e63dca7b9b2100": {
   "text": "Au supermarché, j'achète un pot de crème.",
@@ -13904,6 +15979,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19728
  },
+ "d5f1881e95b79fca57197864f6644ca5": {
+  "text": "C'est trop.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "d605d6b24f1e92c9122f009f7753a1fc": {
   "text": "Il fait froid, mettez un manteau !",
   "voice": "fr-FR-DeniseNeural",
@@ -13929,6 +16009,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12240
  },
+ "d66ceaa5998ba878b6103057c0cbc7d0": {
+  "text": "Il est nécessaire de laver les légumes avant de les couper.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19152
+ },
  "d6718541c5f04e80da95b0c517157041": {
   "text": "Léa est étudiante à l'université de Lyon.",
   "voice": "fr-FR-BrigitteNeural",
@@ -13938,6 +16023,11 @@
   "text": "J'ai l'intention de changer de métier.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 16272
+ },
+ "d6a7f661ea75ae0fa8a7d58d11eb2828": {
+  "text": "— Votre steak, vous le voulez comment ? — À point, s'il vous plaît.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 23904
  },
  "d6a83dde8fda08522d409621be8df16a": {
   "text": "obtenir un diplôme",
@@ -13949,6 +16039,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 13392
  },
+ "d6e6fcdee874e9ab4ea8743a5b918e03": {
+  "text": "Le GPS est très utile quand on ne connaît pas la ville.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16992
+ },
  "d6ff8fd71dcc6b9790bb2a900921e363": {
   "text": "le nuage",
   "voice": "fr-FR-AlainNeural",
@@ -13958,6 +16053,11 @@
   "text": "Je mange du pain avec du beurre.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 13104
+ },
+ "d7543017ec1a1102f1c685d826116f17": {
+  "text": "les pois chiches",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "d75ba75981e8ae8ca0704f7816cbd7ae": {
   "text": "faire une compétition de…",
@@ -14014,6 +16114,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 12816
  },
+ "d87809fc0dfbadf204eb702af7f3c684": {
+  "text": "Mélangez la farine avec les œufs.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13536
+ },
  "d88324dd9f6dc0b46458650ad088bd9d": {
   "text": "rouge",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14039,6 +16144,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 13680
  },
+ "d900c5549be976820933d14ddd46e633": {
+  "text": "le tablier",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "d906b08bfe8e79cbb74ce7e3bbf06336": {
   "text": "Dans le centre-ville, il y a la mairie, l'église et la poste.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14047,6 +16157,11 @@
  "d92822a17182c23ec0d5fad4d52042b6": {
   "text": "j'ai acheté un canapé",
   "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "d942b0f2572c8071096d77b033bcf773": {
+  "text": "le moteur",
+  "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
  "d9604ecb3683481f3094ce6f21c67569": {
@@ -14069,6 +16184,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11520
  },
+ "d9a8af3d4a5538dd3b62be32e01dbdc9": {
+  "text": "le restaurant végan",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "d9f263592f0776cf46a233557d70f782": {
   "text": "la poste",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -14089,10 +16209,20 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
  },
+ "da327b2acc2edbc61179d477a79dadcd": {
+  "text": "Le service était parfait, j'ai laissé un bon pourboire.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18000
+ },
  "da55994e8aa90714e88fe2ca1bd1ae40": {
   "text": "On va d'abord au musée, et après on mange au restaurant.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 19872
+ },
+ "da6f1e2a7329d3ab30d22fa768da7449": {
+  "text": "Ce logiciel utilise l'intelligence artificielle pour traduire les textes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 26928
  },
  "da80a3855b55cc1b3760a5fb14183d56": {
   "text": "la marche, marcher",
@@ -14199,6 +16329,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 22608
  },
+ "dbc2873c34dd70f1c0ef7d5aa65e307c": {
+  "text": "Au salon de la technologie, on peut voir les dernières innovations.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21600
+ },
  "dbc356d9dc15298c5a89dcf5324463d1": {
   "text": "il n'a pas bu de café",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -14223,6 +16358,11 @@
   "text": "On mange la salade avec une fourchette.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15696
+ },
+ "dc0759747330a90e87458a9f1f907c11": {
+  "text": "Mon grand-père a inventé une machine pour couper le pain.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16560
  },
  "dc0a34365ad86a7f96ac6546feced660": {
   "text": "Le vendredi, nous mangeons du poisson.",
@@ -14289,10 +16429,20 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 14400
  },
+ "dd4d4ceb47bf83ae406f5e3a75a596bb": {
+  "text": "En Pologne, on fait une soupe rouge avec des betteraves.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18432
+ },
  "dd51888b2f1ce30aa40a81def582331d": {
   "text": "Je t'ai pourtant dit de prendre un parapluie !",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 18432
+ },
+ "dd5b87c42be55c97dd2959edd83399b3": {
+  "text": "Il est sept heures, levons-nous !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 12960
  },
  "dd6857aeac4860ba41279fb0f52391e5": {
   "text": "Je viens de me réveiller.",
@@ -14324,6 +16474,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "de473fa9f54a018c4e43ce2457519112": {
+  "text": "Il est défendu de fumer dans la salle.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12528
+ },
+ "de5a665223fb3182a178abbead79e81d": {
+  "text": "Il est fait.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "de82eb5eec62d099b997698a65a38792": {
   "text": "Pendant la réunion, le chef nous écoute, mes collègues et moi.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14333,6 +16493,11 @@
   "text": "Excusez-moi, où est l'arrêt de bus, s'il vous plaît ?",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 19440
+ },
+ "de91cfc45d59dc05fa018e1820cdc4b9": {
+  "text": "le bistrot = la brasserie",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13680
  },
  "dea47d2d0206b25b1991f58370022345": {
   "text": "Nous n'allons jamais au centre-ville en voiture.",
@@ -14579,6 +16744,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 18432
  },
+ "e19218741ce22d1ab0d644fdd3c05bfb": {
+  "text": "le céleri",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "e1ba4ebecb065d8a999fb7110bb06f56": {
   "text": "Quand elle sourit, elle a une fossette.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14589,6 +16759,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "e1d4b5de0f165dc8db22543b8446d73b": {
+  "text": "je me suis régalée",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "e1d9211158beb59168415c90200adf7f": {
   "text": "le petit déjeuner compris",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14597,6 +16772,21 @@
  "e1db94d452cbcb30e2c0a21e71926632": {
   "text": "Je pense que c'est bien.",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "e2077a97c5833df0f32ee5ea0dbc4b71": {
+  "text": "la découverte",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "e21f06df163e8112174282c460c24478": {
+  "text": "Vous avez l'obligation de porter un tablier en cuisine.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19872
+ },
+ "e2230c6e85f612e6bddb6c5e8bd6530b": {
+  "text": "la navette",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "e22b7d7823efc01f9aa43802e93fc297": {
@@ -14644,6 +16834,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "e2efab93eefd7217bc76ed13e3c37457": {
+  "text": "le couscous",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "e2f830398a85757b37dadf9b98450de1": {
   "text": "Je n'aime pas nager.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14684,6 +16879,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 15120
  },
+ "e380ed97fc991ba81f907cfba8808e49": {
+  "text": "une pincée de",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "e38668bdad8cb7745162b5b16b3b3194": {
   "text": "Il y a trois coussins bleus sur le canapé.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14714,6 +16914,11 @@
   "voice": "fr-FR-AlainNeural",
   "bytes": 12528
  },
+ "e41c8475b8ddf9a9c3816c20138bf77c": {
+  "text": "Faites cuire pendant vingt minutes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13680
+ },
  "e433edebd4a8d9979244d925c85a00a3": {
   "text": "Je ne veux ni café ni thé",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -14723,6 +16928,11 @@
   "text": "12 h 30 : il est midi et demi.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 17136
+ },
+ "e463b18305b419541861d0b1a6dadc09": {
+  "text": "une navette",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "e46707723ff3544c45c95c39c9a32583": {
   "text": "être en couple",
@@ -14834,6 +17044,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "e5f6404c4805950ad7636c7b4cd1af04": {
+  "text": "l'année prochaine, nous habiterons à Paris",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17280
+ },
  "e601710f31eb6e5c7053ac220b56c237": {
   "text": "Vous allez recommencer cette randonnée ?",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -14883,6 +17098,11 @@
   "text": "Il a reçu une lettre de l'université.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16128
+ },
+ "e6b0d7f7282a2b5539257dded149c5e7": {
+  "text": "Ajoutez une pincée de sel.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "e6c1ab5e70a5729d7403c280adad9e78": {
   "text": "Tu vas à Nice ? – Oui, j'y vais.",
@@ -14943,6 +17163,16 @@
   "text": "un étage",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "e7492cced0bc852ecc9dd91ef487f708": {
+  "text": "Un jour, des navettes spatiales iront sur Mars tous les mois.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 20736
+ },
+ "e754622b60a4e0bddd96aabb83bed8a2": {
+  "text": "Je me suis désabonnée de ce site : je recevais trop de mails.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18144
  },
  "e779cd08d043f107552e25753e494ef4": {
   "text": "Un ticket de métro, s'il vous plaît.",
@@ -15059,8 +17289,18 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 23040
  },
+ "e8d38e69358a985d958e8303fa4a1d69": {
+  "text": "— Il reste du lait ? — Oui, il y en a deux litres.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18576
+ },
  "e8f11afd7b98c44effc69fdc9740410c": {
   "text": "un souvenir d'enfance",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "e90dcfbcbc36b9e0c4f920e7852dbc58": {
+  "text": "futuriste",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -15134,6 +17374,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 19872
  },
+ "e9dcec3f5666a4cefdf803e7c144bab1": {
+  "text": "acide",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "e9dfd94cab651d53985215ac95c109a9": {
   "text": "Elle est toujours étudiante ? — Oui, elle finit son master en juin.",
   "voice": "fr-FR-AlainNeural",
@@ -15199,6 +17444,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "eabf1b81703321b7c45ca362e2959e9e": {
+  "text": "Avant, elle buvait du café ; maintenant, elle ne boit plus que du thé.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25776
+ },
  "eac6342c2a3d2de9e3ab63ed3376c27c": {
   "text": "On se promène après le déjeuner.",
   "voice": "fr-FR-BrigitteNeural",
@@ -15223,6 +17473,11 @@
   "text": "le, la docteur",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11520
+ },
+ "eb24cf4d5fa1618967decdb924e0130c": {
+  "text": "la souris",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "eb3b2f295490c8be5f2e286d12191a64": {
   "text": "J'ai un rhume.",
@@ -15389,6 +17644,11 @@
   "voice": "fr-FR-HenriNeural",
   "bytes": 15120
  },
+ "ed362705f590203d068578155f769264": {
+  "text": "le mouton",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "ed6da29b3f24e1f03f8173fd01f1d7bd": {
   "text": "Ce matin, j'ai fait une heure de vélo.",
   "voice": "fr-FR-BrigitteNeural",
@@ -15554,6 +17814,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
  },
+ "f0baebecc299e949bcd335844b100ca4": {
+  "text": "Je voudrais une salade aux crevettes.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 13392
+ },
  "f0c350acc2256f606a130b0759a06182": {
   "text": "Mes chaussures sont sous le lit.",
   "voice": "fr-FR-DeniseNeural",
@@ -15563,6 +17828,21 @@
   "text": "le télétravail, faire du télétravail",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 18000
+ },
+ "f0d2e21798bb2c1e4eb368d38d3d96eb": {
+  "text": "— Quel est le plat du jour ? — Le plat du jour est un poulet aux légumes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21744
+ },
+ "f0e157dd5d8e77a1ce8066cf8a1c0c7b": {
+  "text": "— Tu bois du thé le matin ? — Oui, j'en bois tous les jours.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21744
+ },
+ "f0e762aa53e9aca028b1f5b440c76c85": {
+  "text": "la muscade",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "f0eb5b2107d74066cef39198c7f6fb9a": {
   "text": "Nous dormons sous la tente.",
@@ -15574,10 +17854,25 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "f0ffb4a5f28d951df070e6484a156ff0": {
+  "text": "amer, amère",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "f1577211295bc310382cc346c8c59f1d": {
   "text": "C'est dessous.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
+ },
+ "f157951880021a376a4d59c20269e1b9": {
+  "text": "L'année prochaine, nous habiterons dans un appartement plus grand.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 21744
+ },
+ "f15acc9a7bf1b6bd646a27bda4f5a5b4": {
+  "text": "— Tu as un vélo ? — Oui, j'en ai un.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 16704
  },
  "f15f5058f3b87005376a65476428b0c3": {
   "text": "Le chat est sur la table.",
@@ -15596,6 +17891,21 @@
  },
  "f1cc3788d7417ab60d6219e358921747": {
   "text": "je suis allé chez le médecin",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "f1ce7ddd912f1a3fdb8652668a0d5bd1": {
+  "text": "C'est pas vrai ! Il a gagné ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 13104
+ },
+ "f1ecdb99d49845072526e7efe99c0164": {
+  "text": "L'été prochain, j'irai en Bretagne avec mes cousins.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 19728
+ },
+ "f1effe554f53d8385f006f4328bacef7": {
+  "text": "le service",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
@@ -15624,6 +17934,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 18144
  },
+ "f21740463b8dfc0f3ab3aae7a5771854": {
+  "text": "Notre maison fonctionne à l'énergie solaire.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 17280
+ },
  "f217a0c3b48c57b469558c523040d849": {
   "text": "La place Bellecour, c'est le centre-ville de Lyon.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -15633,6 +17948,11 @@
   "text": "Je mesure 1,68 m.",
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 16848
+ },
+ "f226e2934d41e6a399c48ae4944275dc": {
+  "text": "Grâce à l'intelligence artificielle, ce robot comprend ce qu'on lui dit.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25344
  },
  "f23889585245db3037a6021d17a38622": {
   "text": "l'itinéraire",
@@ -15714,6 +18034,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "f3780872e5cede2f386402edcb1d6f8c": {
+  "text": "la navette spatiale",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "f39d13830784dc27b85b20bd2ab6dbc5": {
   "text": "Non, nous n'y allons pas.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -15789,6 +18114,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "f52a8b17b7b047670694af6e09ea199d": {
+  "text": "Avec mes collègues, on déjeune ensemble à midi.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16272
+ },
  "f52dd70dfbad2a519837973de68fd388": {
   "text": "Tu travailles toujours chez Renault ?",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -15798,6 +18128,11 @@
   "text": "la surface",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
+ },
+ "f543d51431ae27a4b4ed37eebe8a9548": {
+  "text": "Cette application sert à apprendre les langues.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
  },
  "f55ade999e796d61b7c04eae12e42d20": {
   "text": "une table de chevet",
@@ -15822,6 +18157,11 @@
  "f5d2f04434d5d16123f24bbd85d81aa0": {
   "text": "la main",
   "voice": "fr-FR-HenriNeural",
+  "bytes": 11232
+ },
+ "f5d63c702eac59dc2d3ef9ff0237061c": {
+  "text": "préparer",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "f5de1828801c97ef82ee5c48f53ed953": {
@@ -15924,6 +18264,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12816
  },
+ "f70803c8ce62baa66cbb32fd6a6c5284": {
+  "text": "le futur simple : infinitif + -ai, -as, -a, -ons, -ez, -ont",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 37440
+ },
  "f717d6d0cbb81f872a0d9aad412e935c": {
   "text": "J'habite à Lyon depuis trois mois.",
   "voice": "fr-FR-DeniseNeural",
@@ -15938,6 +18283,11 @@
   "text": "– Salut, ça va ? – Ça va, et toi ?",
   "voice": "fr-FR-DeniseNeural",
   "bytes": 25920
+ },
+ "f72497debc594b3372895658cf9931d1": {
+  "text": "Pour la fête, nous avons commandé les plats chez un traiteur.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18864
  },
  "f72b33d125bc4ab0346f0b58eceda59e": {
   "text": "Elle ne vient pas, car elle travaille.",
@@ -15974,10 +18324,25 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 20016
  },
+ "f7886aaf9300c882bb7324ec0a01929c": {
+  "text": "Si on a faim, on mange.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11664
+ },
  "f794aa758ce78a17d43aa3f1f677e5a9": {
   "text": "Elle a des bottes noires.",
   "voice": "fr-FR-AlainNeural",
   "bytes": 12384
+ },
+ "f7a7f0722f54733aad63ad113310c5ab": {
+  "text": "faire une visio",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "f7b3446eb1c6c3b981e8c89a28b7d35c": {
+  "text": "être joignable",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
  },
  "f7d0aec14a47518ea4f2c3bf3c6b35e4": {
   "text": "tout, toute, tous, toutes + déterminant + nom ; tout",
@@ -15994,6 +18359,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "f8011f65a6eb8685debcb7e6df3b6507": {
+  "text": "On prépare le houmous avec des pois chiches et du citron.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 16272
+ },
  "f81653528091e09a2ec3eea6445f407e": {
   "text": "merci de, prière de + infinitif",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -16003,6 +18373,11 @@
   "text": "Dans mon quartier, il y a un restaurant italien.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 20880
+ },
+ "f8510aa1d323f1d1fe742f1b2271e2d2": {
+  "text": "— Tu as acheté des œufs ? — Non, je n'en ai pas acheté.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 18864
  },
  "f855459d4a69c8f6994583b24013d5c4": {
   "text": "le ciel",
@@ -16044,6 +18419,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 11232
  },
+ "f8c142bb1abdcc0337d31d76ba17e20e": {
+  "text": "le curcuma",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "f8ca502dd3346e4d7d3bc3607e732e91": {
   "text": "Mon oncle est plombier : il répare les fuites d'eau.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -16067,6 +18447,16 @@
  "f9448db57365e95adf2488cec05ec862": {
   "text": "la prairie",
   "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
+ "f946c0c659ea81385a5f2f68015ce1be": {
+  "text": "Le service est trop lent.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "f94f1be838a72460511e30e16b379875": {
+  "text": "mets la pizza au four",
+  "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
  "f98e543a678bcb777ddcea0d8daf91f1": {
@@ -16159,6 +18549,11 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "faafb8f052dfe449e1727bf6528668d5": {
+  "text": "le pourboire",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "facfc569fdc100cf8fe5bb43d7d1ed88": {
   "text": "Je travaille autant que mon frère.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -16214,6 +18609,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 12960
  },
+ "fb7cc59ae376da8c74ba7137eb09ea0a": {
+  "text": "le téléphone fixe",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
  "fb89d5d36081d83d97c0123a51eb53ac": {
   "text": "L'ascenseur est en panne : merci de prendre l'escalier.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -16228,6 +18628,11 @@
   "text": "l'addition",
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
+ },
+ "fbbe164524c4b2335cc1fce917cc747a": {
+  "text": "Avant, il buvait du café ; maintenant, il ne boit plus que du thé.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 25344
  },
  "fbd4f1a3ad386bfa6f125900747566a8": {
   "text": "J'ai mal à la jambe.",
@@ -16269,6 +18674,16 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 14112
  },
+ "fc5e61a8812b63d3818bad62b9daeaac": {
+  "text": "le pot-au-feu",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "fc6f51b491ffeaac517c7cd24e3a7e1e": {
+  "text": "l'innovation",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "fc798c989d434e48548bd50d468a25e4": {
   "text": "Vous êtes la chance de ma journée.",
   "voice": "fr-FR-RemyMultilingualNeural",
@@ -16303,6 +18718,11 @@
   "text": "même si + verbe",
   "voice": "fr-FR-HenriNeural",
   "bytes": 13536
+ },
+ "fcb1ed029da8e3e569cf4c180c1d1ab1": {
+  "text": "la nappe",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
  },
  "fcb87394a0c6300ebc05c0ac0b6e9cf7": {
   "text": "voir des amis",
@@ -16339,6 +18759,11 @@
   "voice": "fr-FR-DeniseNeural",
   "bytes": 11232
  },
+ "fd1a895a756912c1080277b5296a0fa9": {
+  "text": "Les lentilles sont des légumes secs : il faut les faire cuire vingt minutes.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 21456
+ },
  "fd2302a7580844c3cc0243a0b8c00f41": {
   "text": "le bras",
   "voice": "fr-FR-AlainNeural",
@@ -16359,6 +18784,11 @@
   "voice": "fr-FR-BrigitteNeural",
   "bytes": 11232
  },
+ "fd71047f499d5b45b16b478990b6f268": {
+  "text": "Si tu laisses ton téléphone à la maison, tu seras plus libre.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 20880
+ },
  "fd728e779a61d735060897683205c396": {
   "text": "Cette semaine, nous avons beaucoup de réunions.",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -16373,6 +18803,21 @@
   "text": "le boucher, la bouchère",
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 12672
+ },
+ "fdb57afbeb494bd0b887a4a3cffda1d4": {
+  "text": "saignant",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 11232
+ },
+ "fdb820bb03e6285799432346d7d938bb": {
+  "text": "Sérieux ? Tu as fait ça tout seul ?",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14256
+ },
+ "fdc9ec8868904ea6c6aaadd1d4771723": {
+  "text": "J'ajoute des myrtilles dans mon yaourt.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 12384
  },
  "fdeed24f860fd2ae3651d117ec372294": {
   "text": "sans",
@@ -16404,6 +18849,16 @@
   "voice": "fr-FR-VivienneMultilingualNeural",
   "bytes": 11232
  },
+ "fe927b06ab2f32ef15480252ad7b901a": {
+  "text": "à emporter ≠ sur place",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 14544
+ },
+ "fe958a41898fd76052a1d750462d94b7": {
+  "text": "Le salon présente les innovations de l'année.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14688
+ },
  "fe997a61d7ad7ce4c1abf5de02a31842": {
   "text": "les appareils électroménagers",
   "voice": "fr-FR-VivienneMultilingualNeural",
@@ -16413,6 +18868,11 @@
   "text": "Je bois un café avant le cours.",
   "voice": "fr-FR-HenriNeural",
   "bytes": 15696
+ },
+ "fecdc8ac843db8dc8aaabc647a6b1fa5": {
+  "text": "— Il y a assez de lait pour la recette ? — Oui, il y en a assez.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 23328
  },
  "fede919f84823e38807e2f8641d93a3a": {
   "text": "Je viens de Pologne, mais j'habite en France.",
@@ -16469,6 +18929,11 @@
   "voice": "fr-FR-RemyMultilingualNeural",
   "bytes": 15408
  },
+ "ff8b0632121018001265a3d5ba195922": {
+  "text": "le selfie",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "bytes": 11232
+ },
  "ff928872a195236cbd2b7b3ec3a5a135": {
   "text": "des écouteurs",
   "voice": "fr-FR-DeniseNeural",
@@ -16483,6 +18948,11 @@
   "text": "une station",
   "voice": "fr-FR-HenriNeural",
   "bytes": 11232
+ },
+ "ffb89cb627daa2aa219df1131583e90f": {
+  "text": "Un café à emporter, s'il vous plaît.",
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "bytes": 14112
  },
  "ffca7a8fb17eac2064d5b0850b4fe496": {
   "text": "Un ticket de métro coûte 2,15 euros.",
